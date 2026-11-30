@@ -1,0 +1,12 @@
+# Never commit secrets: API keys, tokens, passwords and env files stay off GitHub
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+config.local.*
+.netlify/
+node_modules/
+.DS_Store
+Thumbs.db
