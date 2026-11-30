@@ -469,16 +469,27 @@ details[open] summary i::after{transform:rotate(0)}
 @media (max-width:760px){.mbar{display:flex}.foot{padding-bottom:110px}}
 
 /* currency picker */
-.cur-pick{position:relative;display:inline-flex;align-items:center;height:44px;border-radius:999px;background:var(--surface-2);box-shadow:0 0 0 1px var(--line) inset;transition:box-shadow .2s}
-.cur-pick:hover{box-shadow:0 0 0 1px var(--line-2) inset}
-.cur-pick:focus-within{box-shadow:0 0 0 2px var(--accent-2) inset}
-.cur-pick svg{position:absolute;left:12px;width:18px;height:18px;color:var(--accent-text);pointer-events:none}
-.cur-pick select{all:unset;box-sizing:border-box;height:auto;line-height:1.2;padding:12px 30px 12px 38px;font:inherit;font-size:.95rem;font-weight:500;color:var(--ink);cursor:pointer;border-radius:999px}
-.cur-pick select option{background:var(--surface);color:var(--ink)}
-.cur-pick::after{content:"";position:absolute;right:14px;top:50%;width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.cur{position:relative}
+.cur-btn{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 14px 0 6px;border-radius:999px;background:var(--surface-2);box-shadow:0 0 0 1px var(--line) inset;cursor:pointer;font-weight:500;font-size:.95rem;color:var(--ink);transition:box-shadow .2s,background-color .2s}
+.cur-btn:hover{background:var(--surface-3)}
+.cur-btn:focus-visible{box-shadow:0 0 0 2px var(--accent-2) inset}
+.cur-sym{display:grid;place-items:center;min-width:32px;height:32px;padding:0 6px;box-sizing:border-box;border-radius:999px;background:var(--accent);color:#fff;font-weight:800;font-size:.85rem;letter-spacing:-.02em;box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}
+.cur-btn svg{width:14px;height:14px;color:var(--muted);transition:transform .25s var(--snap)}
+.cur-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.cur-menu{position:absolute;right:0;top:calc(100% + 10px);z-index:60;min-width:280px;margin:0;padding:6px;list-style:none;border-radius:16px;background:var(--surface);box-shadow:0 0 0 1px var(--line-2),0 30px 60px -20px #000;opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .18s,transform .22s var(--snap)}
+.cur.open .cur-menu{opacity:1;transform:none;pointer-events:auto}
+.cur-menu li{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;cursor:pointer;font-size:.95rem;color:var(--muted);outline:none}
+.cur-menu li b{display:grid;place-items:center;min-width:38px;height:28px;border-radius:8px;background:var(--surface-2);color:var(--ink);font-size:.8rem;font-weight:800}
+.cur-menu li span{flex:1;white-space:nowrap}
+.cur-menu li small{font-size:.75rem;color:var(--muted);letter-spacing:.04em}
+.cur-menu li:hover,.cur-menu li.focus{background:var(--surface-2);color:var(--ink)}
+.cur-menu li[aria-selected="true"]{color:var(--ink)}
+.cur-menu li[aria-selected="true"] b{background:var(--accent);color:#fff}
+.cur-menu .cur-foot{display:block;padding:10px 12px 6px;margin-top:4px;border-top:1px solid var(--line);font-size:.75rem;color:var(--muted);cursor:default}
+.cur-menu .cur-foot:hover{background:none}
+@media (max-width:420px){.cur-btn{padding:0 10px 0 6px;gap:6px}.cur-code{display:none}.cur-menu{right:-52px}}
 .cur-note{margin:-8px 0 22px;font-size:var(--step-small);color:var(--muted)}
 .cur-note[hidden]{display:none}
-@media (max-width:420px){.cur-pick select{padding:0 26px 0 34px;font-size:.9rem}.cur-pick svg{left:10px}}
 
 /* videos */
 .vids{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -531,18 +542,13 @@ details[open] summary i::after{transform:rotate(0)}
       <li class="only-phone-li"><a href="#contact">Get a free quote</a></li>
     </ul>
     <div class="nav-end">
-      <label class="cur-pick" title="Show prices in your currency">
-        <span class="sr-only">Show prices in</span>
-        <svg aria-hidden="true"><use href="#i-globe"/></svg>
-        <select id="cur-select" aria-label="Currency">
-          <option value="GBP">£ GBP</option>
-          <option value="USD">$ USD</option>
-          <option value="EUR">€ EUR</option>
-          <option value="CAD">CA$ CAD</option>
-          <option value="AUD">A$ AUD</option>
-          <option value="NZD">NZ$ NZD</option>
-        </select>
-      </label>
+      <div class="cur" id="cur">
+        <button class="cur-btn" id="cur-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="cur-menu" title="Show prices in your currency">
+          <span class="cur-sym" id="cur-sym">£</span><span class="cur-code" id="cur-code">GBP</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="cur-menu" id="cur-menu" role="listbox" aria-label="Show prices in" tabindex="-1"></ul>
+      </div>
       <a class="nav-tel" href="tel:+447865606629">07865 606629</a>
       <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
       <a class="btn btn-accent nav-cta" href="#contact">Get a free quote</a>
@@ -604,7 +610,7 @@ details[open] summary i::after{transform:rotate(0)}
     <div class="stat"><b><span data-gbp="12" data-split>£<em>12</em></span></b><p>a month, with hosting and updates included</p></div>
     <div class="stat"><b>~3<span>d</span></b><p>to get a one-page site live</p></div>
     <div class="stat"><b>24<span>h</span></b><p>to get a fixed price from me</p></div>
-    <div class="stat"><b>115k<span>+</span></b><p>monthly views on my own content, so I know what grabs attention</p></div>
+    <div class="stat"><b>60<span>s</span></b><p>short videos for Shorts, TikTok and Reels to show your business off</p></div>
   </div>
 </section>
 
@@ -737,7 +743,7 @@ details[open] summary i::after{transform:rotate(0)}
 <section class="sec wrap" id="videos" aria-labelledby="vid-h" style="padding-top:0">
   <div class="s-head reveal">
     <div><p class="kicker">Short videos</p><h2 id="vid-h">60 seconds.<br>Made to be watched.</h2></div>
-    <p class="lead muted">I make short vertical videos for YouTube Shorts, TikTok and Reels. My own content pulls in 115k+ views a month, so I know what keeps people from scrolling past.</p>
+    <p class="lead muted">I make short vertical videos for YouTube Shorts, TikTok and Reels. Each one is cut to grab attention in the first couple of seconds and get your point across in under a minute.</p>
   </div>
   <ul class="vids" style="list-style:none;padding:0;margin:0">
     <li class="vid reveal"><span class="phone-mock" aria-hidden="true"><i></i></span><div><b>Website showcase</b><p>A quick walkthrough of your new site, so people actually go and look at it. Works well alongside any website plan.</p></div></li>
@@ -782,7 +788,7 @@ details[open] summary i::after{transform:rotate(0)}
       <p class="lead">I'm nshinji, a web designer from Porthcawl. I build websites for small businesses and creators, keep looking after them once they're live, and make short videos to show them off.</p>
       <p class="muted">I also make content myself, so I spend a lot of time thinking about what makes people stop scrolling and actually click. I bring that into every site I build, so your page is clear, quick to load and easy for customers to act on.</p>
       <ul class="facts-list">
-        <li><span class="n">115k+</span><span><b>monthly views</b> on my own YouTube and social content</span></li>
+        <li><span class="n">60s</span><span><b>short videos</b> to show off your new site or your business</span></li>
         <li><span class="n">Live</span><span><b>client work</b> you can check yourself, like sg0hann.online</span></li>
         <li><span class="n">1 to 1</span><span><b>You message me directly</b> on WhatsApp, by phone or by email</span></li>
       </ul>
@@ -937,9 +943,32 @@ function paintMoney(){
   else { note.hidden=false; note.textContent=`Showing prices in ${NAME[state.cur]} as a guide. My prices are set in pounds, so the exact amount can move a little with the exchange rate.`; }
   document.getElementById('cur-field').value=state.cur;
 }
-const curSel=document.getElementById('cur-select');
-curSel.value=state.cur;
-curSel.addEventListener('change',()=>{ state.cur=curSel.value; store.set('nsh-cur',state.cur); render(); paintMoney(); });
+const LABEL = {GBP:'British pound',USD:'US dollar',EUR:'Euro',CAD:'Canadian dollar',AUD:'Australian dollar',NZD:'New Zealand dollar'};
+const curWrap=document.getElementById('cur'), curBtn=document.getElementById('cur-btn'), curMenu=document.getElementById('cur-menu');
+curMenu.innerHTML = Object.keys(SYM).map(k=>`<li role="option" id="cur-${k}" data-cur="${k}" aria-selected="false"><b>${SYM[k]}</b><span>${LABEL[k]}</span><small>${k}</small></li>`).join('')
+  + '<li class="cur-foot" role="presentation">Prices are set in pounds. Others are a guide.</li>';
+const curOpts=[...curMenu.querySelectorAll('[data-cur]')];
+let curFocus=0;
+function syncCur(){
+  document.getElementById('cur-sym').textContent=SYM[state.cur];
+  document.getElementById('cur-code').textContent=state.cur;
+  curBtn.setAttribute('aria-label',`Prices shown in ${NAME[state.cur]}. Change currency`);
+  curOpts.forEach(o=>o.setAttribute('aria-selected',String(o.dataset.cur===state.cur)));
+}
+function focusOpt(i){ curFocus=(i+curOpts.length)%curOpts.length; curOpts.forEach((o,j)=>o.classList.toggle('focus',j===curFocus)); curMenu.setAttribute('aria-activedescendant',curOpts[curFocus].id); }
+function openCur(o){ curWrap.classList.toggle('open',o); curBtn.setAttribute('aria-expanded',String(o)); if(o){ focusOpt(curOpts.findIndex(x=>x.dataset.cur===state.cur)); curMenu.focus({preventScroll:true}); } }
+function pickCur(k){ state.cur=k; store.set('nsh-cur',k); syncCur(); render(); paintMoney(); openCur(false); curBtn.focus(); }
+curBtn.addEventListener('click',()=>openCur(!curWrap.classList.contains('open')));
+curMenu.addEventListener('click',e=>{ const li=e.target.closest('[data-cur]'); if(li) pickCur(li.dataset.cur); });
+curMenu.addEventListener('mousemove',e=>{ const li=e.target.closest('[data-cur]'); if(li) focusOpt(curOpts.indexOf(li)); });
+curMenu.addEventListener('keydown',e=>{
+  if(e.key==='ArrowDown'){ e.preventDefault(); focusOpt(curFocus+1); }
+  else if(e.key==='ArrowUp'){ e.preventDefault(); focusOpt(curFocus-1); }
+  else if(e.key==='Enter'||e.key===' '){ e.preventDefault(); pickCur(curOpts[curFocus].dataset.cur); }
+  else if(e.key==='Escape'||e.key==='Tab'){ openCur(false); if(e.key==='Escape') curBtn.focus(); }
+});
+document.addEventListener('click',e=>{ if(!curWrap.contains(e.target)) openCur(false); });
+syncCur();
 // live rates, cached for 12 hours
 (async()=>{
   try{
