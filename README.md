@@ -27,7 +27,7 @@ A fast, static site written in plain HTML, CSS and JavaScript, with no framework
 
 ```
 css/style.css     shared styles
-js/main.js        shared scripts (theme, menus, plans, forms)
+js/main.js        shared scripts (plans, currency, forms, animations)
 img/              screenshots of client work
 thumbnails/       thumbnail images shown on thumbnails.html
 CNAME             custom domain (byco.dev)
