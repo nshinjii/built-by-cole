@@ -300,7 +300,7 @@ document.documentElement.classList.add("js");
       items: [
         "Everything in Business",
         "Up to 10 pages",
-        "Online booking calendar (Square or Cal.com), set up for you",
+        "Booking request form that goes straight to your email",
         "Blog or news section",
         "Google Business profile help",
         "Monthly visitor stats",
