@@ -335,41 +335,12 @@ document.documentElement.classList.add("js");
       } catch (_) {}
     },
   };
+  // Always start in pounds. Lots of UK computers are set to US English, so guessing
+  // from the browser language showed dollars to people in Porthcawl. Visitors can
+  // still pick another currency and it'll be remembered.
   function guessCur() {
     const saved = store.get("nsh-cur");
-    if (saved && SYM[saved]) return saved;
-    const EURO = [
-      "AT",
-      "BE",
-      "CY",
-      "DE",
-      "EE",
-      "ES",
-      "FI",
-      "FR",
-      "GR",
-      "HR",
-      "IE",
-      "IT",
-      "LT",
-      "LU",
-      "LV",
-      "MT",
-      "NL",
-      "PT",
-      "SI",
-      "SK",
-    ];
-    for (const l of navigator.languages || [navigator.language || ""]) {
-      const r = (l.split("-")[1] || "").toUpperCase();
-      if (r === "GB") return "GBP";
-      if (r === "US") return "USD";
-      if (r === "CA") return "CAD";
-      if (r === "AU") return "AUD";
-      if (r === "NZ") return "NZD";
-      if (EURO.includes(r)) return "EUR";
-    }
-    return "GBP";
+    return saved && SYM[saved] ? saved : "GBP";
   }
   state.cur = guessCur();
   const conv = (n) => {
