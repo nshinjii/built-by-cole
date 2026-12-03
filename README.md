@@ -8,7 +8,7 @@ The website for **Built by Cole**: websites and 60-second videos for small busin
 
 ## About
 
-A fast, static site written in plain HTML, CSS and JavaScript, with no frameworks and no build step. It has a dark theme with a light mode, works on any screen size, and is set up for local search (page titles, descriptions, sitemap and business info for Google).
+A fast, static site written in plain HTML, CSS and JavaScript, with no frameworks and no build step. It has a dark purple-and-black design, works on any screen size, and is set up for local search (page titles, descriptions, sitemap and business info for Google).
 
 ## Pages
 
