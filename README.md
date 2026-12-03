@@ -1,6 +1,6 @@
 # nshinjiPortfolio
 
-Personal portfolio of nshinjii.
+Built by Cole (byco.dev): websites and short videos, Porthcawl.
 
 ## Pages
 - `index.html` – main site (websites, pricing, contact)
