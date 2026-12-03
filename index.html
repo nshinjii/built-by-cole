@@ -1,1123 +1,568 @@
 <!doctype html>
 <html lang="en-GB">
-<head>
-<meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formsubmit.co https://open.er-api.com https://abacus.jasoncameron.dev; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Website Design for Small Businesses in Porthcawl &amp; South Wales | from £12/month | Built by Cole</title>
-<meta name="description" content="Websites for small businesses and creators in Porthcawl, Bridgend, South Wales and beyond, with bookings and enquiries built in. Plus 60-second videos for Shorts, TikTok and Reels. From £12 a month after a £99 setup. Free quote within 24 hours.">
-<link rel="canonical" href="https://byco.dev/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Built by Cole">
-<meta property="og:title" content="Websites for small businesses from £12/month · Built by Cole">
-<meta property="og:description" content="Websites that work on every phone and show up on Google. Built, hosted and kept updated for you. Free quote within 24 hours.">
-<meta property="og:url" content="https://byco.dev/">
-<meta property="og:image" content="https://byco.dev/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Built by Cole: websites built brick by brick">
-<meta name="twitter:card" content="summary_large_image">
-<meta property="og:locale" content="en_GB">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Built by Cole",
-  "description": "Website design for small businesses and creators, with bookings and enquiry forms, plus short-form video (60-second Shorts, TikToks and Reels). Hosting and updates included.",
-  "url": "https://byco.dev/",
-  "image": "https://byco.dev/og-image.png",
-  "logo": "https://byco.dev/apple-touch-icon.png",
-  "email": "hello@byco.dev",
-  "telephone": "+447865606629",
-  "priceRange": "££",
-  "address": {"@type": "PostalAddress", "addressLocality": "Porthcawl", "addressRegion": "Wales", "addressCountry": "GB"},
-  "areaServed": [{"@type": "Place", "name": "Porthcawl"}, {"@type": "Place", "name": "Bridgend"}, {"@type": "Place", "name": "South Wales"}, {"@type": "Country", "name": "United Kingdom"}],
-  "sameAs": ["https://www.youtube.com/@nshinjiiii", "https://www.tiktok.com/@nshinjii", "https://www.instagram.com/nshinjiii", "https://nshinjimedia.co.uk"],
-  "makesOffer": [
-    {"@type": "Offer", "name": "Business website, Starter", "priceCurrency": "GBP", "price": "12", "description": "One-page business website with hosting and upkeep, per month, plus a £99 one-off setup"},
-    {"@type": "Offer", "name": "Business website, Business plan", "priceCurrency": "GBP", "price": "23", "description": "Up to 5 pages with your own domain and basic SEO, per month, plus a £149 one-off setup"}
-  ]
-}
-</script>
-
-<meta name="theme-color" content="#09080c">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#08070b; --bg-2:#0e0c14; --surface:#13111a; --surface-2:#1b1824; --surface-3:#262232;
-  --ink:#f4f2f8; --muted:#a39eb2; --line:#2c2838; --line-2:#3a3548;
-  --accent:#7c3aed; --accent-2:#9b5cff; --accent-text:#c4a8ff; --accent-ink:#fff; --glow:rgba(124,58,237,.45);
-  --wa:#25d366; --err:#ff8f8f;
-  --step-small:clamp(.875rem,.85rem + .1vw,.9375rem);
-  --step-body:clamp(1.0625rem,1rem + .25vw,1.1875rem);
-  --step-lead:clamp(1.2rem,1.05rem + .6vw,1.5rem);
-  --step-h2:clamp(2.25rem,1.3rem + 3.6vw,4.5rem);
-  --step-hero:clamp(2.9rem,1.1rem + 6.4vw,7rem);
-  --m:clamp(20px,4vw,56px);
-  --max:1280px;
-  --ease:cubic-bezier(.16,1,.3,1);
-  --snap:cubic-bezier(.2,.9,.25,1.35);
-  --r:14px;
-  color-scheme:dark;
-  font-family:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
-  font-optical-sizing:auto;
-}
-*,*::before,*::after{box-sizing:border-box}
-[hidden]{display:none!important}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scrollbar-color:#3a3545 var(--bg)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font-size:var(--step-body);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-::selection{background:var(--accent);color:#fff}
-img,svg{display:block;max-width:100%}
-a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1.5px}
-:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px;border-radius:6px}
-h1,h2,h3,p{margin:0}
-p,li,.ans{text-wrap:pretty}
-:root{interpolate-size:allow-keywords}
-h1,h2,h3{font-weight:800;letter-spacing:-.04em;line-height:.92;text-wrap:balance}
-ul,ol{margin:0;padding:0;list-style:none}
-.wrap{width:100%;max-width:calc(var(--max) + 2*var(--m));margin-inline:auto;padding-left:max(var(--m),env(safe-area-inset-left,0px));padding-right:max(var(--m),env(safe-area-inset-right,0px))}
-.muted{color:var(--muted)}
-.small{font-size:var(--step-small)}
-.lead{font-size:var(--step-lead);line-height:1.35;letter-spacing:-.01em}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.skip{position:absolute;left:var(--m);top:-60px;background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;font-weight:500;z-index:100}
-.skip:focus{top:12px}
-section{scroll-margin-top:72px}
-.hl{color:var(--accent-text)}
-.kicker{display:inline-flex;align-items:center;gap:10px;font-size:var(--step-small);font-weight:500;color:var(--accent-text);text-transform:uppercase;letter-spacing:.12em;margin-bottom:18px}
-.kicker::before{content:"";width:18px;height:10px;border-radius:2px;background:var(--accent);box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font:inherit;font-size:1rem;font-weight:500;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .35s var(--snap),background-color .2s,box-shadow .3s,color .2s}
-.btn svg{width:18px;height:18px;flex:none}
-.btn:active,.btn-accent:active,.btn-quiet:active,.btn-wa:active{transform:scale(.97);transition-duration:150ms}
-.btn-accent{background:var(--accent);color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 10px 30px -10px var(--glow)}
-.btn-accent:hover{background:var(--accent-2);box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 14px 40px -8px var(--glow);transform:translateY(-2px)}
-.btn-accent svg{transition:transform .35s var(--snap)}
-.btn-accent:hover svg{transform:translateX(4px)}
-.btn-quiet{background:var(--surface-2);color:var(--ink);box-shadow:0 0 0 1px var(--line) inset}
-.btn-quiet:hover{background:var(--surface-3);transform:translateY(-2px)}
-.btn-wa{background:rgba(37,211,102,.12);color:#5ff09a;box-shadow:0 0 0 1px rgba(37,211,102,.35) inset}
-.btn-wa:hover{background:rgba(37,211,102,.2);transform:translateY(-2px)}
-.btn-big{min-height:58px;padding:0 30px;font-size:1.0625rem}
-
-/* nav */
-.top{position:sticky;top:0;z-index:50;transition:background-color .3s,box-shadow .3s,backdrop-filter .3s}
-.top.scrolled{background:rgba(8,7,11,.72);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
-.mark{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;letter-spacing:-.03em;text-decoration:none}
-.mark i{position:relative;display:grid;place-items:center;width:34px;height:30px;border-radius:6px;background:var(--accent);color:#fff;font-style:normal;font-size:1rem;box-shadow:inset 0 -4px 0 rgba(0,0,0,.25)}
-.mark i::before,.mark i::after{content:"";position:absolute;top:-5px;width:10px;height:6px;border-radius:3px 3px 0 0;background:var(--accent)}
-.mark i::before{left:5px}.mark i::after{right:5px}
-#nav-links{display:flex;gap:4px}
-#nav-links a{display:block;padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:500;font-size:.975rem;color:var(--muted);transition:color .2s,background-color .2s}
-#nav-links a:hover{color:var(--ink);background:var(--surface-2)}
-.nav-end{display:flex;align-items:center;gap:10px}
-.nav-tel{font-weight:500;text-decoration:none;font-size:.975rem;color:var(--muted)}
-.nav-tel:hover{color:var(--ink)}
-.mark{white-space:nowrap;flex-shrink:0}#nav-links a,.nav-tel{white-space:nowrap}
-@media (max-width:1340px){.nav-tel{display:none}}
-.nav .btn{min-height:44px;padding:0 18px}
-.menu-btn{all:unset;box-sizing:border-box;display:none;width:44px;height:44px;place-items:center;border-radius:999px;background:var(--surface-2);cursor:pointer}
-.menu-btn svg{width:22px;height:22px}
-.only-phone-li{display:none}
-@media (max-width:1120px){
-  .nav-tel{display:none}
-  .menu-btn{display:grid}
-  #nav-links{position:absolute;top:72px;left:var(--m);right:var(--m);flex-direction:column;gap:2px;padding:10px;border-radius:var(--r);background:var(--surface);box-shadow:0 0 0 1px var(--line),0 30px 60px -20px #000;opacity:0;transform:scale(.97);transform-origin:top right;pointer-events:none;transition:opacity .2s,transform .25s cubic-bezier(.32,.72,0,1)}
-  .nav.open #nav-links{opacity:1;transform:none;pointer-events:auto}
-  #nav-links a{padding:14px 16px;font-size:1.0625rem;color:var(--ink)}
-  .only-phone-li{display:block}
-}
-@media (max-width:520px){.nav .nav-cta{display:none}}
-
-/* background */
-.bg-grid{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-.bg-grid::before{content:"";position:absolute;inset:-1px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:.35;mask-image:radial-gradient(ellipse 70% 60% at 60% 30%,#000 10%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 60% 30%,#000 10%,transparent 75%)}
-.bg-grid::after{content:"";position:absolute;width:900px;height:900px;right:-200px;top:-300px;background:radial-gradient(circle,rgba(124,58,237,.35),transparent 60%);filter:blur(20px)}
-
-/* hero */
-.hero{position:relative;isolation:isolate;margin-top:-72px;padding-top:72px}
-.hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center;padding-block:clamp(48px,8vw,110px) clamp(56px,8vw,100px)}
-.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border-radius:999px;background:var(--surface);box-shadow:0 0 0 1px var(--line) inset;font-size:var(--step-small);font-weight:500;margin-bottom:28px}
-.pill b{width:9px;height:9px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:ping 2s infinite}
-@keyframes ping{70%{box-shadow:0 0 0 8px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
-.hero h1{font-size:var(--step-hero);margin-bottom:26px}
-.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
-.hero h1 .line span{display:inline-block}
-.js .hero h1 .line span{transform:translateY(105%);animation:rise 1s var(--ease) forwards}
-.js .hero h1 .line:nth-child(2) span{animation-delay:.08s}
-.js .hero h1 .line:nth-child(3) span{animation-delay:.16s}
-@keyframes rise{to{transform:none}}
-.brick-word{position:relative;color:var(--accent-text)}
-.hero-sub{font-size:var(--step-lead);line-height:1.35;color:var(--muted);max-width:30ch;margin-bottom:34px}
-.hero-sub strong{color:var(--ink);font-weight:800}
-.hero-acts{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
-.trust{display:grid;grid-template-columns:repeat(2,max-content);gap:10px 26px;font-size:var(--step-small);color:var(--muted)}
-.trust li{display:flex;align-items:center;gap:9px}
-.trust li::before{content:"";width:16px;height:16px;flex:none;border-radius:4px;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2 6.8 11 12 5.5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/12px no-repeat}
-@media (max-width:440px){.trust{grid-template-columns:1fr}}
-
-/* hero visual */
-.stage{position:relative;perspective:1400px;aspect-ratio:1/0.92}
-.stage-in{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(-14deg) rotateX(6deg);transition:transform .8s var(--ease)}
-.win{position:absolute;border-radius:12px;overflow:hidden;background:var(--surface);box-shadow:0 0 0 1px rgba(255,255,255,.08),0 40px 80px -30px #000,0 0 80px -30px var(--glow)}
-.win .bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#17141f;border-bottom:1px solid var(--line)}
-.win .bar i{width:9px;height:9px;border-radius:50%;background:#3a3548}
-.win .bar em{margin-left:10px;font-style:normal;font-size:.72rem;color:var(--muted);background:var(--bg);padding:3px 10px;border-radius:999px}
-.win img{width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}
-.win-a{left:0;top:6%;width:84%;transform:translateZ(20px)}
-.win-b{right:0;bottom:2%;width:58%;transform:translateZ(90px)}
-.win a{display:block;text-decoration:none}
-.chip{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;background:rgba(27,24,36,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 0 0 1px var(--line-2) inset,0 20px 40px -16px #000;font-size:.875rem;font-weight:500;white-space:nowrap}
-.chip small{display:block;color:var(--muted);font-weight:400;font-size:.75rem}
-.chip .ic{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:var(--accent);flex:none}
-.chip .ic svg{width:17px;height:17px}
-.chip-1{left:-4%;bottom:14%;transform:translateZ(140px);animation:bob 6s ease-in-out infinite}
-.chip-2{right:-2%;top:0;transform:translateZ(120px);animation:bob 7s ease-in-out -2s infinite}
-.chip-2 .ic{background:#1f7a46}
-@keyframes bob{50%{translate:0 -10px}}
-@media (max-width:960px){
-  .hero-in{grid-template-columns:1fr}
-  .stage{max-width:620px;width:100%;margin-inline:auto}
-  .stage-in{transform:rotateY(-8deg) rotateX(4deg)}
-}
-@media (max-width:520px){.chip{font-size:.8rem;padding:8px 10px}.chip .ic{width:26px;height:26px}.chip-1{left:0}.chip-2{right:0}}
-
-/* marquee */
-.marquee{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;background:var(--bg-2)}
-.marquee ul{display:flex;gap:44px;width:max-content;animation:slide 40s linear infinite}
-.marquee li{display:flex;align-items:center;gap:44px;font-weight:800;font-size:clamp(1.25rem,1rem + 1vw,1.75rem);letter-spacing:-.03em;color:var(--muted)}
-.marquee li::after{content:"";width:14px;height:8px;border-radius:2px;background:var(--accent)}
-@keyframes slide{to{transform:translateX(-50%)}}
-
-/* sections */
-.sec{padding-block:clamp(80px,11vw,150px)}
-.s-head{display:grid;grid-template-columns:1.2fr 1fr;gap:24px 48px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
-.s-head h2{font-size:var(--step-h2)}
-.s-head .lead{max-width:44ch}
-@media (max-width:860px){.s-head{grid-template-columns:1fr}}
-.reveal{transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.js .reveal:not(.in){opacity:0;transform:translateY(28px)}
-
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-radius:var(--r);overflow:hidden;box-shadow:0 0 0 1px var(--line)}
-.stat{background:var(--bg);padding:clamp(20px,3vw,34px)}
-.stat b{display:block;font-size:clamp(2rem,1.4rem + 2.2vw,3.25rem);font-weight:800;letter-spacing:-.04em;line-height:1;margin-bottom:10px}
-.stat b span em{font-style:normal;color:var(--ink)}
-.stat b span{color:var(--accent-text)}
-.stat p{color:var(--muted);font-size:var(--step-small);line-height:1.4}
-@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}}
-
-/* before / after */
-.ba{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 0 0 1px var(--line-2),0 50px 100px -40px #000;--x:50%;user-select:none;touch-action:pan-y}
-.ba .side{position:absolute;inset:0}
-.ba .new{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
-.ba .handle{position:absolute;inset:0;translate:var(--x) 0;pointer-events:none;will-change:translate}
-.ba .handle::before{content:"";position:absolute;top:0;bottom:0;left:-1px;width:2px;background:#fff;box-shadow:0 0 20px rgba(0,0,0,.5)}
-.ba .handle::after{content:"";position:absolute;top:50%;left:0;width:52px;height:52px;translate:-50% -50%;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6 3 12l6 6M15 6l6 6-6 6' fill='none' stroke='%237c3aed' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/26px no-repeat;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
-.ba input:focus-visible ~ .handle::after{outline:3px solid var(--accent-2);outline-offset:3px}
-.ba .tag{position:absolute;bottom:16px;padding:6px 12px;border-radius:999px;font-size:.8rem;font-weight:500;z-index:2;pointer-events:none}
-.ba .tag-old{right:16px;background:#fff;color:#333}
-.ba .tag-new{left:16px;background:var(--accent);color:#fff}
-.ba-note{margin-top:16px;color:var(--muted);font-size:var(--step-small);text-align:center}
-/* old mock */
-.old{background:#d9d9d9;font-family:"Times New Roman",Times,serif;color:#000;container-type:inline-size}
-.old .o-head{background:linear-gradient(#3a63c9,#1d3c8c);color:#ff0;text-align:center;padding:3.2cqi 2cqi 2.4cqi;font-size:4.4cqi;font-weight:700;text-shadow:2px 2px #000;font-style:italic}
-.old .o-nav{background:#c0c0c0;border-block:2px outset #fff;text-align:center;padding:.8cqi;font-size:1.6cqi}
-.old .o-nav a{color:#00e;margin:0 1.2cqi}
-.old .o-body{display:grid;grid-template-columns:1fr 2fr;gap:2cqi;padding:2.4cqi 3cqi}
-.old .o-img{background:#aaa;border:2px inset #fff;aspect-ratio:4/3;display:grid;place-items:center;font-size:1.4cqi;color:#555;font-family:Arial,sans-serif}
-.old h3{font-family:inherit;letter-spacing:0;font-size:2.6cqi;color:#800;margin-bottom:1cqi;line-height:1.1}
-.old p{font-size:1.55cqi;line-height:1.35;margin-bottom:1cqi}
-.old .o-foot{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:1.3cqi;padding:1cqi;background:#c0c0c0;font-family:Arial,sans-serif}
-.old blink{color:red;font-weight:700}
-/* new mock */
-.newmock{display:flex;flex-direction:column;background:#0c0b10;color:#f4f2f8;container-type:inline-size;font-family:"Bricolage Grotesque",sans-serif}
-.newmock::before{content:"";position:absolute;width:60cqi;height:60cqi;right:-15cqi;top:-25cqi;background:radial-gradient(circle,rgba(124,58,237,.45),transparent 60%)}
-.newmock .n-nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding:2.6cqi 4cqi;font-size:1.5cqi;color:#bbb}
-.newmock .n-nav b{color:#fff;font-size:2cqi;letter-spacing:-.03em}
-.newmock .n-nav span{display:flex;gap:2.4cqi}
-.newmock .n-nav em{font-style:normal;background:#7c3aed;color:#fff;padding:.9cqi 2cqi;border-radius:99px}
-.newmock .n-hero{flex:1;position:relative;display:grid;grid-template-columns:1.2fr 1fr;gap:3cqi;padding:3cqi 4cqi;align-items:center}
-.newmock h3{font-size:6.6cqi;line-height:.9;letter-spacing:-.05em;margin-bottom:2cqi}
-.newmock h3 i{font-style:normal;color:#c4a8ff}
-.newmock p{font-size:1.6cqi;color:#aaa;margin-bottom:2.6cqi;max-width:34ch}
-.newmock .n-btns{display:flex;gap:1.2cqi}
-.newmock .n-btns span{font-size:1.5cqi;padding:1.3cqi 2.4cqi;border-radius:99px;background:#7c3aed;font-weight:500}
-.newmock .n-btns span+span{background:#1c1a24;box-shadow:0 0 0 1px #333 inset}
-.newmock .n-card{background:#16141d;border-radius:1.6cqi;padding:2.4cqi;box-shadow:0 0 0 1px #2c2838 inset}
-.newmock .n-card b{display:block;font-size:1.7cqi;margin-bottom:1.4cqi}
-.newmock .n-row{display:flex;justify-content:space-between;font-size:1.45cqi;padding:1cqi 0;border-top:1px solid #2c2838;color:#ccc}
-.newmock .n-row strong{color:#fff}
-.newmock .n-open{display:inline-flex;align-items:center;gap:.8cqi;font-size:1.3cqi;color:#5ff09a;margin-top:1.4cqi}
-.newmock .n-open::before{content:"";width:1cqi;height:1cqi;border-radius:50%;background:#3ddc84}
-@media (max-width:640px){.ba{aspect-ratio:4/3.4}}
-
-/* work */
-.work{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
-.case{grid-column:span 6;position:relative;border-radius:18px;overflow:hidden;background:var(--surface);box-shadow:0 0 0 1px var(--line);text-decoration:none;display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .4s}
-.case:hover{transform:translateY(-6px);box-shadow:0 0 0 1px var(--line-2),0 40px 80px -40px var(--glow)}
-.case .shot{overflow:hidden;background:#000}
-.case .shot{display:block}
-.case img{width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;transition:transform 1.2s var(--ease)}
-.case:hover img{transform:scale(1.04)}
-.case .meta{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:22px 24px 24px}
-.case h3{font-size:1.6rem;margin-bottom:6px}
-.case .tagline{color:var(--muted);font-size:var(--step-small)}
-.case .go{width:46px;height:46px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--surface-3);transition:background-color .3s,transform .4s var(--snap)}
-.case .go svg{width:18px;height:18px;transform:rotate(-45deg)}
-.case:hover .go{background:var(--accent);transform:rotate(45deg)}
-.case .lbl{position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;font-size:.78rem;font-weight:500;background:rgba(8,7,11,.75);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 0 0 1px var(--line-2) inset}
-.next{grid-column:span 12;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:clamp(26px,4vw,44px);border-radius:18px;background:linear-gradient(120deg,#1d1330,#120f1a 60%);box-shadow:0 0 0 1px #3b2a5c inset;position:relative;overflow:hidden}
-.next::after{content:"";position:absolute;right:-60px;bottom:-120px;width:340px;height:340px;background:radial-gradient(circle,var(--glow),transparent 65%)}
-.next h3{font-size:clamp(1.6rem,1.2rem + 1.6vw,2.5rem);margin-bottom:10px}
-.next p{color:var(--muted);max-width:52ch}
-.next .btn{position:relative;z-index:1}
-@media (max-width:760px){.case{grid-column:span 12}.next{grid-template-columns:1fr}}
-
-/* included */
-.incl{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.inc{padding:26px;border-radius:var(--r);background:var(--surface);box-shadow:0 0 0 1px var(--line) inset;transition:transform .4s var(--ease),background-color .3s}
-.inc:hover{transform:translateY(-4px);background:var(--surface-2)}
-.inc .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(124,58,237,.16);color:var(--accent-text);margin-bottom:20px}
-.inc .ic svg{width:22px;height:22px}
-.inc b{display:block;font-size:1.125rem;margin-bottom:6px;letter-spacing:-.01em}
-.inc p{color:var(--muted);font-size:var(--step-small);line-height:1.45}
-@media (max-width:1000px){.incl{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.incl{grid-template-columns:1fr;gap:10px}.inc{display:grid;grid-template-columns:40px 1fr;column-gap:14px;padding:18px}.inc .ic{grid-row:span 2;width:40px;height:40px;margin:0}.inc b{margin-bottom:2px}}
-
-/* pricing */
-.pricing .s-head{margin-bottom:28px}
-.seg{position:relative;display:inline-flex;padding:5px;border-radius:999px;background:var(--surface);box-shadow:0 0 0 1px var(--line) inset;margin-bottom:28px}
-.seg button{all:unset;position:relative;z-index:1;display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:0 20px;border-radius:999px;cursor:pointer;font-weight:500;font-size:.975rem;color:var(--muted);transition:color .25s}
-.seg button[aria-pressed="true"]{color:#fff}
-.seg button:focus-visible{outline:3px solid var(--accent-2)}
-.seg .thumb{position:absolute;top:5px;bottom:5px;left:0;border-radius:999px;background:var(--accent);transition:transform .45s var(--snap),width .45s var(--snap)}
-.seg .tip{margin-left:6px;font-size:.75rem;padding:2px 7px;border-radius:999px;background:rgba(61,220,132,.15);color:#5ff09a}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch;min-height:640px}
-.plan{position:relative;display:flex;flex-direction:column;padding:30px;border-radius:20px;background:var(--surface);box-shadow:0 0 0 1px var(--line) inset;transition:transform .45s var(--ease)}
-.plan:hover{transform:translateY(-4px)}
-.plan.hot{background:linear-gradient(180deg,#1f1533,#15111e 55%);box-shadow:0 0 0 1.5px var(--accent) inset,0 40px 90px -40px var(--glow)}
-.badge{position:absolute;top:-13px;left:30px;padding:5px 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:.78rem;font-weight:500}
-.plan-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px}
-.plan h3{font-size:1.75rem;margin-bottom:4px}
-.stack{display:grid;grid-template-columns:repeat(4,12px);gap:3px;direction:rtl}
-.stack i{height:8px;border-radius:2px;background:var(--accent)}
-.who{color:var(--muted);font-size:var(--step-small);min-height:3em;margin-bottom:22px}
-.price{padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid var(--line)}
-.big{display:flex;align-items:baseline;gap:4px;margin-bottom:8px}
-.big .num,.stat b,.facts b,.addons b,.n-row strong{font-variant-numeric:tabular-nums}
-.big .num{font-size:3.4rem;font-weight:800;letter-spacing:-.05em;line-height:1}
-.big .per{color:var(--muted)}
-.note{color:var(--muted);font-size:.875rem}
-.save{display:inline-block;margin-top:10px;padding:4px 10px;border-radius:999px;font-size:.8rem;font-weight:500;background:rgba(61,220,132,.14);color:#5ff09a}
-.ticks{display:grid;gap:11px;margin-bottom:24px;flex:1}
-.ticks li{display:flex;gap:11px;font-size:.975rem;line-height:1.35}
-.ticks li::before{content:"";width:18px;height:18px;flex:none;margin-top:1px;border-radius:50%;background:rgba(124,58,237,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2 7 10.6 11.5 5.6' fill='none' stroke='%23c4a8ff' stroke-width='2'/%3E%3C/svg%3E") center/13px no-repeat}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px;border-radius:12px;background:rgba(255,255,255,.03);margin-bottom:18px}
-.facts span{display:block;font-size:.75rem;color:var(--muted)}
-.facts b{font-size:.95rem}
-.acts .btn{width:100%}
-.jump{display:none}
-.other{display:grid;grid-template-columns:1fr 1fr auto;gap:24px;align-items:center;margin-top:18px;padding:22px 26px;border-radius:16px;background:var(--surface);box-shadow:0 0 0 1px var(--line) inset;font-size:var(--step-small)}
-.other b{color:var(--ink)}
-.other p{color:var(--muted)}
-.link-arrow{display:inline-flex;align-items:center;gap:8px;font-weight:500;color:var(--accent-text);white-space:nowrap}
-.link-arrow svg{width:16px;height:16px}
-details.extras{margin-top:12px;border-radius:16px;background:var(--surface);box-shadow:0 0 0 1px var(--line) inset}
-details.extras summary,.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;list-style:none;padding:20px 26px;font-weight:500}
-details summary::-webkit-details-marker{display:none}
-details::details-content{block-size:0;overflow:clip;transition:block-size 250ms cubic-bezier(.77,0,.175,1),content-visibility 250ms allow-discrete}
-details[open]::details-content{block-size:auto}
-details summary i{position:relative;width:14px;height:14px;flex:none}
-details summary i::before,details summary i::after{content:"";position:absolute;left:0;right:0;top:6px;height:2px;background:currentColor;border-radius:2px;transition:transform .35s var(--snap)}
-details summary i::after{transform:rotate(90deg)}
-details[open] summary i::after{transform:rotate(0)}
-.addons{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;padding:0 26px 18px}
-.addons li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:var(--step-small)}
-.addons span{color:var(--muted)}
-@media (max-width:960px){
-  .plans{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1*var(--m));padding:16px var(--m) 8px;scrollbar-width:none}
-  .plans::-webkit-scrollbar{display:none}
-  .plan{flex:0 0 min(86%,380px);scroll-snap-align:center}
-  .jump{display:flex;justify-content:center;gap:6px;margin-top:16px}
-  .jump button{all:unset;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:0 16px;border-radius:999px;font-size:.875rem;color:var(--muted);background:var(--surface)}
-  .jump button[aria-current="true"]{background:var(--accent);color:#fff}
-  .other{grid-template-columns:1fr}
-  .addons{grid-template-columns:1fr}
-}
-
-/* compare */
-.cmp{width:100%;border-collapse:separate;border-spacing:0;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--line);font-size:var(--step-small)}
-.cmp th,.cmp td{padding:18px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
-.cmp tr:last-child td,.cmp tr:last-child th{border-bottom:0}
-.cmp thead th{background:var(--surface);font-size:1rem;font-weight:800;letter-spacing:-.01em}
-.cmp tbody th{font-weight:500;color:var(--muted);width:24%}
-.cmp td{color:var(--muted)}
-.cmp .me{background:rgba(124,58,237,.1);color:var(--ink)}
-.cmp thead .me{background:var(--accent);color:#fff}
-.cmp-wrap{overflow-x:auto;margin-inline:calc(-1*var(--m));padding-inline:var(--m)}
-.cmp{min-width:680px}
-
-@media (max-width:700px){
-  .cmp-wrap{margin:0;padding:0}
-  .cmp{min-width:0;display:block}
-  .cmp thead{display:none}
-  .cmp tbody,.cmp tr,.cmp th,.cmp td{display:block;width:auto!important}
-  .cmp tr{padding:18px;border-bottom:1px solid var(--line)}
-  .cmp tr:last-child{border-bottom:0}
-  .cmp th,.cmp td{padding:0;border:0}
-  .cmp tbody th{color:var(--ink);font-weight:800;font-size:1.05rem;margin-bottom:10px}
-  .cmp td{display:grid;grid-template-columns:96px 1fr;gap:10px;padding:5px 0}
-  .cmp td::before{content:attr(data-l);color:var(--muted);font-weight:500}
-  .cmp td.me{background:rgba(124,58,237,.14);border-radius:10px;padding:10px;margin-top:6px}
-  .cmp td.me::before{color:var(--accent-text)}
-}
-/* about */
-.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,90px);align-items:center}
-.about-card{position:relative;aspect-ratio:1;border-radius:24px;background:linear-gradient(150deg,#1c1430,#0e0c14);box-shadow:0 0 0 1px var(--line-2) inset;display:grid;place-items:center;overflow:hidden}
-.bricks{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;width:72%}
-.bricks i{position:relative;aspect-ratio:2/1.15;border-radius:5px;background:var(--surface-3);box-shadow:inset 0 -5px 0 rgba(0,0,0,.25);transition:background-color .5s,transform .6s var(--snap)}
-.bricks i::before,.bricks i::after{content:"";position:absolute;top:-22%;width:26%;height:24%;border-radius:3px 3px 0 0;background:inherit}
-.bricks i::before{left:14%}.bricks i::after{right:14%}
-.bricks i.on{background:var(--accent)}
-.bricks i.on2{background:#5b2bb5}
-.about-card .sig{position:absolute;bottom:22px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:flex-end;font-size:var(--step-small);color:var(--muted)}
-.about-card .sig b{display:block;color:var(--ink);font-size:1.25rem;letter-spacing:-.02em}
-.about h2{font-size:var(--step-h2);margin-bottom:26px}
-.about .lead{margin-bottom:18px}
-.about p+p{margin-top:0}
-.facts-list{display:grid;gap:12px;margin-top:28px}
-.facts-list li{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:14px;background:var(--surface);box-shadow:0 0 0 1px var(--line) inset;font-size:var(--step-small);color:var(--muted)}
-.facts-list b{color:var(--ink)}
-.facts-list .n{flex:none;font-weight:800;color:var(--accent-text);font-size:1.05rem;min-width:62px}
-@media (max-width:860px){.about{grid-template-columns:1fr}.about-card{max-width:440px}}
-
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
-.step{position:relative;padding:30px;border-radius:20px;background:var(--surface);box-shadow:0 0 0 1px var(--line) inset;counter-increment:s}
-.step::before{content:"0" counter(s);display:block;font-size:3.5rem;font-weight:800;letter-spacing:-.05em;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--accent-2);margin-bottom:26px}
-.step b{display:block;font-size:1.3rem;letter-spacing:-.02em;margin-bottom:8px}
-.step p{color:var(--muted);font-size:var(--step-small)}
-.step .when{display:inline-block;margin-top:16px;font-size:.8rem;padding:4px 10px;border-radius:999px;background:var(--surface-3);color:var(--ink)}
-@media (max-width:860px){.steps{grid-template-columns:1fr}}
-
-/* faq */
-.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,90px)}
-.faq-grid h2{font-size:var(--step-h2);margin-bottom:20px}
-.faq{display:grid;gap:10px}
-.faq details{border-radius:14px;background:var(--surface);box-shadow:0 0 0 1px var(--line) inset;transition:background-color .3s}
-.faq details[open]{background:var(--surface-2)}
-.faq summary{font-size:1.05rem}
-.faq .ans{padding:0 26px 22px;color:var(--muted);font-size:var(--step-small);max-width:62ch}
-@media (max-width:860px){.faq-grid{grid-template-columns:1fr}}
-
-/* contact */
-.contact{position:relative;isolation:isolate}
-.cta-box{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,5vw,72px);padding:clamp(28px,5vw,64px);border-radius:28px;background:linear-gradient(140deg,#1e1433,#100d17 55%);box-shadow:0 0 0 1px #3b2a5c inset;position:relative;overflow:hidden}
-.cta-box::before{content:"";position:absolute;left:-200px;top:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(124,58,237,.35),transparent 60%);z-index:-1}
-.cta-box h2{font-size:var(--step-h2);margin-bottom:22px}
-.c-acts{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 20px}
-.c-line{font-size:var(--step-small)}
-.promise{display:grid;gap:10px;margin-top:30px;font-size:var(--step-small);color:var(--muted)}
-.promise li{display:flex;gap:10px;align-items:center}
-.promise li::before{content:"";width:16px;height:16px;flex:none;border-radius:4px;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2 6.8 11 12 5.5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/12px no-repeat}
-#form{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;align-content:start}
-.f{display:flex;flex-direction:column;gap:7px}
-.f.full{grid-column:1/-1}
-.f label{font-size:.875rem;font-weight:500}
-.f input,.f select,.f textarea{font:inherit;font-size:1rem;color:var(--ink);background:rgba(8,7,11,.6);border:1px solid var(--line-2);border-radius:12px;padding:13px 14px;min-height:50px;transition:border-color .2s,box-shadow .2s;width:100%}
-.f textarea{min-height:120px;resize:vertical}
-.f select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23a39eb2' stroke-width='1.8'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:16px;padding-right:40px}
-.f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--accent-2);box-shadow:0 0 0 4px rgba(124,58,237,.25)}
-.f.filled select{border-color:var(--accent-2);background-color:rgba(124,58,237,.12)}
-.f [aria-invalid="true"]{border-color:var(--err)}
-.err{color:var(--err);font-size:.85rem;min-height:0}
-.err:empty{display:none}
-::placeholder{color:#7d788b}
-.hp{position:absolute;left:-9999px;opacity:0}
-.submit-row{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:6px}
-.done{align-self:center;animation:enter 250ms cubic-bezier(.32,.72,0,1)}
-@keyframes enter{from{opacity:0;scale:.97}}
-.shake{animation:shake 360ms ease-out}
-@keyframes shake{16%{translate:-10px}33%{translate:10px}50%{translate:-6px}66%{translate:6px}83%{translate:-3px}}
-.done h3{font-size:2rem;margin-bottom:12px}
-@media (max-width:900px){.cta-box{grid-template-columns:1fr}}
-@media (max-width:520px){#form{grid-template-columns:1fr}.f{grid-column:1/-1}}
-
-/* footer */
-.foot{padding-block:48px calc(48px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);margin-top:clamp(60px,8vw,110px)}
-.foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px}
-.foot-links{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:var(--step-small)}
-.foot-links a{text-decoration:none;color:var(--muted)}
-.foot-links a:hover{color:var(--ink)}
-.foot-legal{margin-top:28px;font-size:.85rem;color:var(--muted);display:flex;gap:20px}
-.foot-big{font-size:clamp(3rem,12vw,11rem);font-weight:800;letter-spacing:-.06em;line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--line-2);margin-top:44px;user-select:none}
-
-/* phone bar */
-.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;display:none;gap:8px;padding:8px;border-radius:999px;background:rgba(19,17,26,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 0 0 1px var(--line-2),0 20px 40px -10px #000;transition:transform .45s var(--ease),opacity .3s}
-.mbar .btn-accent{flex:1}
-.mbar .btn-wa{width:48px;padding:0}
-.mbar.hide{transform:translateY(140%);opacity:0}
-@media (max-width:760px){.mbar{display:flex}.foot{padding-bottom:110px}}
-
-/* currency picker */
-.cur{position:relative}
-.cur-btn{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 14px 0 6px;border-radius:999px;background:var(--surface-2);box-shadow:0 0 0 1px var(--line) inset;cursor:pointer;font-weight:500;font-size:.95rem;color:var(--ink);transition:box-shadow .2s,background-color .2s}
-.cur-btn:hover{background:var(--surface-3)}
-.cur-btn:focus-visible{box-shadow:0 0 0 2px var(--accent-2) inset}
-.cur-sym{display:grid;place-items:center;min-width:32px;height:32px;padding:0 6px;box-sizing:border-box;border-radius:999px;background:var(--accent);color:#fff;font-weight:800;font-size:.85rem;letter-spacing:-.02em;box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}
-.cur-btn svg{width:14px;height:14px;color:var(--muted);transition:transform .25s var(--snap)}
-.cur-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
-.cur-menu{position:absolute;right:0;top:calc(100% + 10px);z-index:60;min-width:280px;margin:0;padding:6px;list-style:none;border-radius:16px;background:var(--surface);box-shadow:0 0 0 1px var(--line-2),0 30px 60px -20px #000;opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .18s,transform .22s var(--snap)}
-.cur.open .cur-menu{opacity:1;transform:none;pointer-events:auto}
-.cur-menu li{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;cursor:pointer;font-size:.95rem;color:var(--muted);outline:none}
-.cur-menu li b{display:grid;place-items:center;min-width:38px;height:28px;border-radius:8px;background:var(--surface-2);color:var(--ink);font-size:.8rem;font-weight:800}
-.cur-menu li span{flex:1;white-space:nowrap}
-.cur-menu li small{font-size:.75rem;color:var(--muted);letter-spacing:.04em}
-.cur-menu li:hover,.cur-menu li.focus{background:var(--surface-2);color:var(--ink)}
-.cur-menu li[aria-selected="true"]{color:var(--ink)}
-.cur-menu li[aria-selected="true"] b{background:var(--accent);color:#fff}
-.cur-menu .cur-foot{display:block;padding:10px 12px 6px;margin-top:4px;border-top:1px solid var(--line);font-size:.75rem;color:var(--muted);cursor:default}
-.cur-menu .cur-foot:hover{background:none}
-@media (max-width:420px){.cur-btn{padding:0 10px 0 6px;gap:6px}.cur-code{display:none}.cur-menu{right:-52px}}
-.cur-note{margin:-8px 0 22px;font-size:var(--step-small);color:var(--muted)}
-.cur-note[hidden]{display:none}
-
-/* videos */
-.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.vid{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;padding:26px;border-radius:var(--r);background:var(--surface);box-shadow:0 0 0 1px var(--line) inset;transition:transform .4s var(--ease),background-color .3s}
-.vid:hover{transform:translateY(-4px);background:var(--surface-2)}
-.vid b{display:block;font-size:1.125rem;margin-bottom:6px;letter-spacing:-.01em}
-.vid p{color:var(--muted);font-size:var(--step-small);line-height:1.45}
-.phone-mock{position:relative;width:58px;aspect-ratio:9/16;border-radius:12px;background:linear-gradient(160deg,var(--accent-2),var(--accent) 45%,#2a1550);box-shadow:0 0 0 3px var(--surface-3),0 14px 30px -12px var(--glow);overflow:hidden}
-.phone-mock::before{content:"";position:absolute;left:50%;top:50%;width:0;height:0;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #fff;transform:translate(-35%,-50%)}
-.phone-mock i{position:absolute;left:6px;right:6px;bottom:8px;height:3px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden}
-.phone-mock i::after{content:"";position:absolute;inset:0;width:var(--p,40%);background:#fff;border-radius:3px;animation:vprog 4s linear infinite}
-.vid:nth-child(2) .phone-mock i::after{animation-delay:-1.4s}
-.vid:nth-child(3) .phone-mock i::after{animation-delay:-2.7s}
-@keyframes vprog{from{width:0}to{width:100%}}
-.vid-foot{display:grid;grid-template-columns:1fr 1fr auto;gap:24px;align-items:center;margin-top:18px;padding:22px 26px;border-radius:16px;background:var(--surface);box-shadow:0 0 0 1px var(--line) inset;font-size:var(--step-small)}
-.vid-foot b{color:var(--ink)}
-.vid-foot p{color:var(--muted)}
-@media (max-width:960px){.vids{grid-template-columns:1fr}.vid-foot{grid-template-columns:1fr}}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967c-.273-.099-.471-.148-.67.15c-.197.297-.767.966-.94 1.164c-.173.199-.347.223-.644.075c-.297-.15-1.255-.463-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059c-.173-.297-.018-.458.13-.606c.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372c-.272.297-1.04 1.016-1.04 2.479c0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625c.712.227 1.36.195 1.871.118c.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214l-3.741.982l.998-3.648l-.235-.374a9.860 9.860 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884c2.64 0 5.122 1.03 6.988 2.898a9.820 9.820 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.820 11.820 0 0 0 12.050 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.900 11.900 0 0 0 5.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.820 11.820 0 0 0-3.480-8.413"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3.5" y="13" width="17" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="7.5" cy="7.5" r="1" fill="currentColor"/><circle cx="7.5" cy="16.5" r="1" fill="currentColor"/></symbol>
-  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v10H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
-  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m11 12 8.5-8.5M16.5 6.5l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2.5 5 13.5h6l-1 8 8-11h-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 7 8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
-  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
-</svg>
-
-<header class="top" id="top-bar">
-  <div class="wrap">
-  <nav class="nav" aria-label="Main">
-    <a class="mark" href="#top" aria-label="Built by Cole, back to top"><i aria-hidden="true">B</i>Built by Cole</a>
-    <ul id="nav-links">
-      <li><a href="#work">Work</a></li>
-      <li><a href="#videos">Videos</a></li>
-      <li><a href="#included">What you get</a></li>
-      <li><a href="#pricing">Prices</a></li>
-      <li><a href="#how">How it works</a></li>
-      <li><a href="#faq">Questions</a></li>
-      <li class="only-phone-li"><a href="#contact">Get a free quote</a></li>
-    </ul>
-    <div class="nav-end">
-      <div class="cur" id="cur">
-        <button class="cur-btn" id="cur-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="cur-menu" title="Show prices in your currency">
-          <span class="cur-sym" id="cur-sym">£</span><span class="cur-code" id="cur-code">GBP</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <ul class="cur-menu" id="cur-menu" role="listbox" aria-label="Show prices in" tabindex="-1"></ul>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formsubmit.co https://open.er-api.com; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Websites for small businesses in Porthcawl &amp; South Wales | Built by Cole</title>
+    <meta
+      name="description"
+      content="Websites for small businesses in Porthcawl, Bridgend and South Wales, built, hosted and kept updated for you. From £12 a month after a £99 setup. Free quote within 24 hours."
+    />
+    <link rel="canonical" href="https://byco.dev/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Built by Cole" />
+    <meta
+      property="og:title"
+      content="Websites for small businesses in Porthcawl &amp; South Wales | Built by Cole"
+    />
+    <meta
+      property="og:description"
+      content="Websites for small businesses in Porthcawl, Bridgend and South Wales, built, hosted and kept updated for you. From £12 a month after a £99 setup. Free quote within 24 hours."
+    />
+    <meta property="og:url" content="https://byco.dev/" />
+    <meta property="og:image" content="https://byco.dev/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:locale" content="en_GB" />
+    <meta name="theme-color" content="#07060a" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Built by Cole",
+        "description": "Website design for small businesses and creators, with bookings and enquiry forms, plus short-form video (60-second Shorts, TikToks and Reels). Hosting and updates included.",
+        "url": "https://byco.dev/",
+        "image": "https://byco.dev/og-image.png",
+        "logo": "https://byco.dev/apple-touch-icon.png",
+        "email": "hello@byco.dev",
+        "telephone": "+447865606629",
+        "priceRange": "££",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Porthcawl",
+          "addressRegion": "Wales",
+          "addressCountry": "GB"
+        },
+        "areaServed": [
+          { "@type": "Place", "name": "Porthcawl" },
+          { "@type": "Place", "name": "Bridgend" },
+          { "@type": "Place", "name": "South Wales" },
+          { "@type": "Country", "name": "United Kingdom" }
+        ],
+        "sameAs": [
+          "https://www.youtube.com/@nshinjiiii",
+          "https://www.tiktok.com/@nshinjii",
+          "https://www.instagram.com/nshinjiii",
+          "https://nshinjimedia.co.uk"
+        ],
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "name": "Business website, Starter",
+            "priceCurrency": "GBP",
+            "price": "12",
+            "description": "One-page business website with hosting and upkeep, per month, plus a £99 one-off setup"
+          },
+          {
+            "@type": "Offer",
+            "name": "Business website, Business plan",
+            "priceCurrency": "GBP",
+            "price": "23",
+            "description": "Up to 5 pages with your own domain and local SEO, per month, plus a £149 one-off setup"
+          },
+          {
+            "@type": "Offer",
+            "name": "Business website, Pro",
+            "priceCurrency": "GBP",
+            "price": "44",
+            "description": "Up to 10 pages with an online booking calendar and a blog, per month, plus a £249 one-off setup"
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=Unbounded:wght@600;800;900&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-wa" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967c-.273-.099-.471-.148-.67.15c-.197.297-.767.966-.94 1.164c-.173.199-.347.223-.644.075c-.297-.15-1.255-.463-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059c-.173-.297-.018-.458.13-.606c.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372c-.272.297-1.04 1.016-1.04 2.479c0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625c.712.227 1.36.195 1.871.118c.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.870 9.870 0 0 1-5.031-1.378l-.361-.214l-3.741.982l.998-3.648l-.235-.374a9.860 9.860 0 0 1-1.510-5.260c.001-5.450 4.436-9.884 9.888-9.884c2.640 0 5.122 1.030 6.988 2.898a9.820 9.820 0 0 1 2.893 6.994c-.003 5.450-4.437 9.884-9.885 9.884m8.413-18.297A11.820 11.820 0 0 0 12.050 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.900 11.900 0 0 0 5.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.820 11.820 0 0 0-3.480-8.413"
+        />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 16 16">
+        <path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <rect
+          x="6"
+          y="2.5"
+          width="12"
+          height="19"
+          rx="2.5"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        />
+        <path d="M10.5 18h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-call" viewBox="0 0 24 24">
+        <path
+          d="M5 3.5h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.6 6.6l1.4-2.3 4.5 1.8V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5.5a2 2 0 0 1 2-2z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-server" viewBox="0 0 24 24">
+        <rect
+          x="3.5"
+          y="4"
+          width="17"
+          height="7"
+          rx="2"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        />
+        <rect
+          x="3.5"
+          y="13"
+          width="17"
+          height="7"
+          rx="2"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        />
+        <circle cx="7.5" cy="7.5" r="1" fill="currentColor" />
+        <circle cx="7.5" cy="16.5" r="1" fill="currentColor" />
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24">
+        <rect
+          x="4.5"
+          y="10.5"
+          width="15"
+          height="10"
+          rx="2"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        />
+        <path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path
+          d="M4 5.5h16v10H9l-5 4z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="i-key" viewBox="0 0 24 24">
+        <circle cx="8" cy="15" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <path
+          d="m11 12 8.5-8.5M16.5 6.5l2.5 2.5"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path
+          d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        />
+        <circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect
+          x="3"
+          y="5.5"
+          width="18"
+          height="13"
+          rx="2"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        />
+        <path d="m3.5 7 8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+    </svg>
+    <header class="top" id="top-bar">
+      <div class="wrap">
+        <nav class="nav" aria-label="Main">
+          <a class="mark" href="/" aria-label="Built by Cole, home"
+            ><i aria-hidden="true">B</i>Built by Cole</a
+          >
+          <ul id="nav-links">
+            <li><a href="/work.html">Work</a></li>
+            <li><a href="/prices.html">Prices</a></li>
+            <li><a href="/videos.html">Videos</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-end">
+            <div class="cur" id="cur">
+              <button
+                class="cur-btn"
+                id="cur-btn"
+                type="button"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="cur-menu"
+                title="Show prices in your currency"
+              >
+                <span class="cur-sym" id="cur-sym">£</span><span class="cur-code" id="cur-code">GBP</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m6 9 6 6 6-6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <ul
+                class="cur-menu"
+                id="cur-menu"
+                role="listbox"
+                aria-label="Show prices in"
+                tabindex="-1"
+              ></ul>
+            </div>
+            <button
+              class="menu-btn"
+              id="menu-btn"
+              type="button"
+              aria-expanded="false"
+              aria-controls="nav-links"
+              aria-label="Open menu"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M3 7h18M3 12h18M3 17h18"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+            <a class="btn btn-p nav-cta" href="#quote">Get a free quote</a>
+          </div>
+        </nav>
       </div>
-      <a class="nav-tel" href="tel:+447865606629">07865 606629</a>
-      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
-      <a class="btn btn-accent nav-cta" href="#contact">Get a free quote</a>
-    </div>
-  </nav>
-  </div>
-</header>
+    </header>
 
-<main id="main">
-<section class="hero" id="top" aria-labelledby="hero-h">
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="wrap hero-in">
-    <div>
-      <p class="pill"><b aria-hidden="true"></b>Taking new clients · I reply within 24 hours</p>
-      <h1 id="hero-h"><span class="line"><span>Get found.</span></span><span class="line"><span>Get trusted.</span></span><span class="line"><span class="brick-word">Get booked.</span></span></h1>
-      <p class="hero-sub">Websites for small businesses in Porthcawl, South Wales and beyond, with bookings and enquiries built in. <strong>From <span data-gbp="12">£12</span> a month</strong> after a one-off <span data-gbp="99">£99</span> setup, built, hosted and looked after for you. I make 60-second videos too.</p>
-      <div class="hero-acts">
-        <a class="btn btn-accent btn-big" href="#contact">Get my free quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-wa btn-big" href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp me</a>
-      </div>
-      <ul class="trust">
-        <li>Fixed price before you pay</li>
-        <li>Works on every phone</li>
-        <li>Bookings and enquiries</li>
-        <li>Your domain, in your name</li>
-      </ul>
-    </div>
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-h">
+        <div class="wrap">
+          <div class="hero-top">
+            <p class="pill"><b aria-hidden="true"></b>Taking new clients · I reply within 24 hours</p>
+            <p class="hero-loc">Websites &amp; 60s video · Porthcawl, Wales</p>
+          </div>
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <h1 id="hero-h">
+                <span class="ln"><span>Your website,</span></span
+                ><span class="ln"
+                  ><span><em>sorted.</em></span></span
+                >
+              </h1>
+              <p class="hero-sub">
+                I build websites for small businesses in Porthcawl and South Wales, then host them and keep
+                them updated. <strong>From <span data-gbp="12">£12</span> a month</strong> after a one-off
+                <span data-gbp="99">£99</span> setup.
+              </p>
+              <div class="hero-acts">
+                <a
+                  class="btn btn-wa btn-big"
+                  href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg aria-hidden="true"><use href="#i-wa" /></svg>WhatsApp me</a
+                >
+                <a class="btn btn-q btn-big" href="tel:+447865606629"
+                  ><svg aria-hidden="true"><use href="#i-call" /></svg>07865 606629</a
+                >
+              </div>
+              <ul class="trust">
+                <li>Fixed price before you pay</li>
+                <li>Live in about 3 days</li>
+                <li>Booking and enquiry buttons</li>
+                <li>Your domain, in your name</li>
+              </ul>
+            </div>
+            <form class="quick quote-form" id="quote" novalidate aria-labelledby="quote-h">
+              <h2 id="quote-h">Get a price in 24 hours</h2>
+              <p class="muted small">Free, and you don't pay anything until you say yes.</p>
+              <input
+                class="hp"
+                type="text"
+                name="_honey"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+              <input type="hidden" name="_subject" value="Quote request (homepage)" />
+              <div class="f">
+                <label for="q-name">Your name</label
+                ><input id="q-name" name="name" autocomplete="name" required aria-describedby="q-name-err" />
+                <p class="err" id="q-name-err"></p>
+              </div>
+              <div class="f">
+                <label for="q-contact">Email or phone</label
+                ><input
+                  id="q-contact"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  aria-describedby="q-contact-err"
+                  data-rule="contact"
+                />
+                <p class="err" id="q-contact-err"></p>
+              </div>
+              <div class="f">
+                <label for="q-need">What do you need?</label>
+                <select id="q-need" name="pack">
+                  <option>A website</option>
+                  <option>A short video</option>
+                  <option>Website and a video</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="f">
+                <label for="q-biz">Your business <span class="muted">(optional)</span></label
+                ><input
+                  id="q-biz"
+                  name="business"
+                  autocomplete="organization"
+                  placeholder="e.g. a barber in Porthcawl"
+                />
+              </div>
+              <input type="hidden" name="currency" value="GBP" data-cur-field />
+              <button class="btn btn-p btn-big" type="submit">
+                Send <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+              </button>
+              <div class="done" hidden tabindex="-1">
+                <h3>Got it, thanks.</h3>
+                <p class="muted">
+                  I'll get back to you within 24 hours. Need an answer sooner?
+                  <a
+                    href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website"
+                    target="_blank"
+                    rel="noopener"
+                    >Message me on WhatsApp</a
+                  >.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="wrap">
+          <div class="brickmark" id="brickmark">
+            <canvas id="bm" aria-hidden="true"></canvas>
+            <p class="sr-only">Built by Cole</p>
+            <span class="bm-hint" aria-hidden="true">← run your cursor through the bricks</span>
+          </div>
+        </div>
+      </section>
 
-    <div class="stage">
-      <div class="stage-in" id="stage">
-        <div class="win win-a">
-          <a href="https://sg0hann.online" target="_blank" rel="noopener" aria-label="See sg0hann.online live, a site I built for a paying client">
-            <span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>sg0hann.online</em></span>
-            <img src="/img/work-sg0hann.jpg" width="800" height="500" alt="" fetchpriority="high">
+      <section class="sec wrap" aria-labelledby="work-h">
+        <div class="s-head reveal">
+          <div>
+            <p class="tag"><span class="stud"></span>Real work</p>
+            <h2 id="work-h">Sites I've built.</h2>
+          </div>
+          <p class="lead muted">Both are live. Tap one and have a look around.</p>
+        </div>
+        <div class="work">
+          <a class="case reveal tilt" href="https://sg0hann.online" target="_blank" rel="noopener">
+            <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><em>sg0hann.online</em></span>
+            <span class="lbl">Client site</span>
+            <span class="shot"
+              ><img
+                src="/img/work-sg0hann.jpg"
+                width="800"
+                height="500"
+                loading="lazy"
+                alt="sg0hann.online homepage"
+            /></span>
+            <span class="meta"
+              ><span
+                ><h3>sg0hann.online</h3>
+                <span class="tl">Official site for a video creator</span></span
+              ><span class="go" aria-hidden="true"
+                ><svg><use href="#i-arrow" /></svg></span
+            ></span>
+          </a>
+          <a class="case reveal tilt" href="https://nshinjimedia.co.uk" target="_blank" rel="noopener">
+            <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><em>nshinjimedia.co.uk</em></span>
+            <span class="lbl">My own channel</span>
+            <span class="shot"
+              ><img
+                src="/img/work-nshinjimedia-2.jpg"
+                width="800"
+                height="500"
+                loading="lazy"
+                alt="nshinjimedia.co.uk link page"
+            /></span>
+            <span class="meta"
+              ><span
+                ><h3>nshinjimedia.co.uk</h3>
+                <span class="tl">Link page for my gaming, music and streams channel</span></span
+              ><span class="go" aria-hidden="true"
+                ><svg><use href="#i-arrow" /></svg></span
+            ></span>
           </a>
         </div>
-        <div class="win win-b">
-          <a href="https://nshinjimedia.co.uk" target="_blank" rel="noopener" aria-label="See nshinjimedia.co.uk live">
-            <span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>nshinjimedia.co.uk</em></span>
-            <img src="/img/work-nshinjimedia-2.jpg" width="800" height="500" alt="">
-          </a>
+        <p class="more reveal">
+          <a class="link-arrow" href="/work.html"
+            >More on what's included <svg aria-hidden="true"><use href="#i-arrow" /></svg
+          ></a>
+        </p>
+      </section>
+
+      <section class="sec wrap" aria-labelledby="plans-h" style="padding-top: 0">
+        <div class="s-head reveal">
+          <div>
+            <p class="tag"><span class="stud"></span>Prices</p>
+            <h2 id="plans-h">Three plans.</h2>
+          </div>
+          <p class="lead muted">
+            Every plan includes hosting and updates. There's a one-off setup fee, then a monthly price.
+          </p>
         </div>
-        <div class="chip chip-1" aria-hidden="true"><span class="ic"><svg><use href="#i-bolt"/></svg></span><span>Live in about 3 days<small>Starter sites</small></span></div>
-        <div class="chip chip-2" aria-hidden="true"><span class="ic"><svg><use href="#i-wa"/></svg></span><span>Someone to message<small>Updates included every month</small></span></div>
-      </div>
-    </div>
-  </div>
-</section>
+        <ul class="plan-sum" id="plan-sum"></ul>
+        <p class="more reveal">
+          <a class="link-arrow" href="/prices.html"
+            >Full prices, yearly option and extras <svg aria-hidden="true"><use href="#i-arrow" /></svg
+          ></a>
+        </p>
+      </section>
 
-<div class="marquee" aria-hidden="true">
-  <ul>
-    <li>Barbers</li><li>Cafés</li><li>Plumbers</li><li>Salons</li><li>Gyms</li><li>Tutors</li><li>Cleaners</li><li>Electricians</li><li>Dog groomers</li><li>Coaches</li><li>Takeaways</li><li>Creators</li>
-    <li>Barbers</li><li>Cafés</li><li>Plumbers</li><li>Salons</li><li>Gyms</li><li>Tutors</li><li>Cleaners</li><li>Electricians</li><li>Dog groomers</li><li>Coaches</li><li>Takeaways</li><li>Creators</li>
-  </ul>
-</div>
+      <section class="sec wrap" id="how" aria-labelledby="how-h">
+        <div class="s-head reveal">
+          <div>
+            <p class="tag"><span class="stud"></span>How it works</p>
+            <h2 id="how-h">How it works.</h2>
+          </div>
+          <p class="lead muted">
+            You don't need a logo, any copy, or any idea what "hosting" means. A couple of lines about your
+            business is enough to get started.
+          </p>
+        </div>
+        <ol class="steps" id="steps">
+          <li class="step">
+            <span class="num" aria-hidden="true"></span><b>Tell me about your business</b>
+            <p>Fill in the quick form or WhatsApp me.</p>
+            <span class="when">2 minutes</span>
+          </li>
+          <li class="step">
+            <span class="num" aria-hidden="true"></span><b>Get a fixed price</b>
+            <p>I'll reply within 24 hours. You don't pay anything until you say yes.</p>
+            <span class="when">Within 24 hours</span>
+          </li>
+          <li class="step">
+            <span class="num" aria-hidden="true"></span><b>Your site goes live</b>
+            <p>
+              Send your logo and photos. I build the site, you check it, and it goes live. I'll keep it
+              updated after that.
+            </p>
+            <span class="when">From ~3 days</span>
+          </li>
+        </ol>
+      </section>
 
-<section class="sec wrap" aria-labelledby="ba-h" style="padding-bottom:0">
-  <div class="stats reveal" aria-label="Quick facts">
-    <div class="stat"><b><span data-gbp="12" data-split>£<em>12</em></span></b><p>a month, with hosting and updates included</p></div>
-    <div class="stat"><b>~3<span>d</span></b><p>to get a one-page site live</p></div>
-    <div class="stat"><b>24<span>h</span></b><p>to get a fixed price from me</p></div>
-    <div class="stat"><b>60<span>s</span></b><p>short videos for Shorts, TikTok and Reels to show your business off</p></div>
-  </div>
-</section>
+      <section class="sec wrap" style="padding-top: 0">
+        <div class="next reveal">
+          <div>
+            <h2 class="h3">Want a price for yours?</h2>
+            <p>
+              Tell me what you need and I'll send a fixed price within 24 hours. You don't pay anything until
+              you say yes.
+            </p>
+          </div>
+          <div class="next-acts">
+            <a class="btn btn-p btn-big" href="/contact.html"
+              >Get a free quote <svg aria-hidden="true"><use href="#i-arrow" /></svg
+            ></a>
+            <a
+              class="btn btn-wa btn-big"
+              href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website"
+              target="_blank"
+              rel="noopener"
+              ><svg aria-hidden="true"><use href="#i-wa" /></svg>WhatsApp</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
 
-<section class="sec wrap" id="difference" aria-labelledby="ba-h">
-  <div class="s-head reveal">
-    <div><p class="kicker">First impressions</p><h2 id="ba-h">Same business.<br>Different first impression.</h2></div>
-    <p class="lead muted">People check you out online before they call. If your site looks old, or you don't have one, they ring the next business on the list. Drag the slider to compare.</p>
-  </div>
-
-  <div class="ba reveal" id="ba">
-    <div class="side old" aria-hidden="true">
-      <div class="o-head">~*~ Welcome to Our Website!!! ~*~</div>
-      <div class="o-nav"><a>Home</a>|<a>About Us</a>|<a>Services</a>|<a>Guestbook</a>|<a>Contact</a></div>
-      <div class="o-body">
-        <div class="o-img">[image]</div>
-        <div>
-          <h3>Welcome!!</h3>
-          <p>We are a local business offering a wide range of services to customers in the area. Please call us for more information about our prices.</p>
-          <p>Opening hours: please phone to check.</p>
-          <p><blink>NEW!!</blink> Website under construction. Check back soon.</p>
+    <footer class="foot" id="footer">
+      <div class="wrap">
+        <div class="foot-row">
+          <a class="mark" href="/"><i aria-hidden="true">B</i>Built by Cole</a>
+          <div class="foot-links">
+            <a href="/work.html">Work</a><a href="/prices.html">Prices</a><a href="/videos.html">Videos</a
+            ><a href="/about.html">About</a><a href="/contact.html">Contact</a
+            ><a href="/thumbnails.html">YouTube thumbnails</a>
+          </div>
+        </div>
+        <div class="foot-row foot-contact">
+          <div class="foot-links">
+            <a href="tel:+447865606629">07865 606629</a><a href="mailto:hello@byco.dev">hello@byco.dev</a
+            ><a href="https://wa.me/447865606629" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+        <div class="foot-legal">
+          <span>© Built by Cole · Websites and short videos, Porthcawl, South Wales</span
+          ><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
         </div>
       </div>
-      <div class="o-foot">Best viewed in Internet Explorer 6 · Last updated 2014 · You are visitor 000412</div>
+    </footer>
+
+    <div class="mbar" id="mbar">
+      <a class="btn btn-p" href="#quote">Get a free quote</a>
+      <a class="btn btn-q" href="tel:+447865606629" aria-label="Call me"
+        ><svg aria-hidden="true"><use href="#i-call" /></svg
+      ></a>
+      <a
+        class="btn btn-wa"
+        href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website"
+        target="_blank"
+        rel="noopener"
+        aria-label="WhatsApp me"
+        ><svg aria-hidden="true"><use href="#i-wa" /></svg
+      ></a>
     </div>
-    <div class="side newmock new" aria-hidden="true">
-      <div class="n-nav"><b>Harbour Cuts</b><span>Services · Prices · Gallery <em>Book now</em></span></div>
-      <div class="n-hero">
-        <div>
-          <h3>Fresh cuts,<br><i>by the sea.</i></h3>
-          <p>Walk-ins welcome, or book your slot online in under a minute.</p>
-          <div class="n-btns"><span>Book a cut</span><span>See prices</span></div>
-        </div>
-        <div class="n-card">
-          <b>Prices</b>
-          <div class="n-row"><span>Skin fade</span><strong>£—</strong></div>
-          <div class="n-row"><span>Scissor cut</span><strong>£—</strong></div>
-          <div class="n-row"><span>Beard trim</span><strong>£—</strong></div>
-          <span class="n-open">Open today until 6pm</span>
-        </div>
-      </div>
-    </div>
-    <span class="tag tag-new">After</span><span class="tag tag-old">Before</span>
-    <input type="range" min="0" max="100" value="50" id="ba-range" aria-label="Compare an outdated website with a modern one">
-    <span class="handle" aria-hidden="true"></span>
-  </div>
-  <p class="ba-note">"Harbour Cuts" is a made-up example. Yours is built around your business, your photos and your prices.</p>
-</section>
-
-<section class="sec wrap" id="work" aria-labelledby="work-h" style="padding-top:0">
-  <div class="s-head reveal">
-    <div><p class="kicker">Real work</p><h2 id="work-h">Sites I've built.</h2></div>
-    <p class="lead muted">These are real sites that are live right now. Tap one to look around it yourself.</p>
-  </div>
-  <div class="work">
-    <a class="case reveal" href="https://sg0hann.online" target="_blank" rel="noopener">
-      <span class="lbl">Paying client</span>
-      <span class="shot"><img src="/img/work-sg0hann.jpg" width="800" height="500" loading="lazy" alt="sg0hann.online homepage"></span>
-      <span class="meta"><span><h3>sg0hann.online</h3><span class="tagline">Official site for a video creator</span></span><span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
-    </a>
-    <a class="case reveal" href="https://nshinjimedia.co.uk" target="_blank" rel="noopener">
-      <span class="lbl">My own brand</span>
-      <span class="shot"><img src="/img/work-nshinjimedia-2.jpg" width="800" height="500" loading="lazy" alt="nshinjimedia.co.uk link page"></span>
-      <span class="meta"><span><h3>nshinjimedia.co.uk</h3><span class="tagline">Link page for my gaming, music and streams channel</span></span><span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
-    </a>
-    <div class="next reveal">
-      <div>
-        <h3>Your business could be next.</h3>
-        <p>Tell me what you do and I'll send you a fixed price within 24 hours. There's no cost and no obligation, and you don't pay anything until you say yes.</p>
-      </div>
-      <a class="btn btn-accent btn-big" href="#contact">Get my free quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<section class="sec wrap" id="included" aria-labelledby="inc-h" style="padding-top:0">
-  <div class="s-head reveal">
-    <div><p class="kicker">Every plan</p><h2 id="inc-h">Everything's sorted for you.</h2></div>
-    <p class="lead muted">You won't need to learn a website builder or pay a separate hosting bill, and you won't be left on your own once the site is live.</p>
-  </div>
-  <ul class="incl">
-    <li class="inc reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><b>Works on every phone</b><p>It's designed for phones first, because that's where most of your customers will see it.</p></li>
-    <li class="inc reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-search"/></svg></span><b>Ready for Google</b><p>Every site gets proper page titles, descriptions and a sitemap so Google can read it properly.</p></li>
-    <li class="inc reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-server"/></svg></span><b>Hosting included</b><p>It's fast, it stays online, and there's no extra bill to sort out.</p></li>
-    <li class="inc reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><b>Monthly updates</b><p>If you need to change your prices or opening hours, just message me and I'll update it.</p></li>
-    <li class="inc reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-key"/></svg></span><b>Your domain, your name</b><p>You own your web address. I set it up for you and it stays in your name.</p></li>
-    <li class="inc reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><b>Tap to call or WhatsApp</b><p>Customers can reach you in one tap, straight from the page.</p></li>
-    <li class="inc reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-lock"/></svg></span><b>Fixed price up front</b><p>You'll know the exact price before anything starts, so there are no surprise bills.</p></li>
-    <li class="inc reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><b>Local and reachable</b><p>I'm based in Porthcawl, and you'll always be dealing with me, not a call centre.</p></li>
-  </ul>
-</section>
-
-<section class="sec wrap pricing" id="pricing" aria-labelledby="price-h" style="padding-top:0">
-  <div class="s-head reveal">
-    <div><p class="kicker">Prices</p><h2 id="price-h">Simple prices.<br>No surprises.</h2></div>
-    <p class="lead muted">Hosting, fixes and updates are always included. You can pay monthly, or pay once for the year and save.</p>
-  </div>
-  <p class="cur-note" id="cur-note" hidden></p>
-  <div class="seg pay" role="group" aria-label="How you pay">
-    <span class="thumb" aria-hidden="true"></span>
-    <button type="button" data-pay="monthly" aria-pressed="true">Pay monthly</button>
-    <button type="button" data-pay="once" aria-pressed="false">Pay yearly<span class="tip">Save</span></button>
-  </div>
-
-  <ul class="plans" id="plans" aria-live="polite"></ul>
-  <div class="jump" role="group" aria-label="Jump to plan">
-    <button type="button" data-jump="0">Starter</button><button type="button" data-jump="1">Business</button><button type="button" data-jump="2">Pro</button>
-  </div>
-
-  <div class="other">
-    <p><b>Taking payments online?</b> I don't set up online checkout yet. Every site can take bookings and enquiries, so customers can still book or get in touch straight away.</p>
-    <p><b>Something bigger?</b> Custom sites with a booking system, your own design or lots of pages start at <span data-gbp="1200">£1,200</span>.</p>
-    <a class="link-arrow" href="#contact">Ask for a quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-  </div>
-
-  <details class="extras">
-    <summary>Extras and add-ons<i aria-hidden="true"></i></summary>
-    <ul class="addons">
-      <li><span>Extra page</span><b data-gbp="20">£20</b></li>
-      <li><span>Simple logo</span><b data-gbp="32">£32</b></li>
-      <li><span>I write the text for you</span><b data-gbp="24" data-suf="/page">£24/page</b></li>
-      <li><span>Extra revision</span><b data-gbp="16">£16</b></li>
-      <li><span>Rush delivery</span><b>+30% of build</b></li>
-      <li><span>Move your existing site over</span><b data-gbp="48" data-pre="from ">from £48</b></li>
-      <li><span>Priority Care: faster replies, double change hours</span><b data-gbp="12" data-pre="+" data-suf="/mo">+£12/mo</b></li>
-      <li><span>Leaving upkeep? Take your site files</span><b data-gbp="79" data-suf=" one-off">£79 one-off</b></li>
-    </ul>
-  </details>
-</section>
-
-<section class="sec wrap" id="videos" aria-labelledby="vid-h" style="padding-top:0">
-  <div class="s-head reveal">
-    <div><p class="kicker">Short videos</p><h2 id="vid-h">60 seconds.<br>Made to be watched.</h2></div>
-    <p class="lead muted">I make short vertical videos for YouTube Shorts, TikTok and Reels. Each one is cut to grab attention in the first couple of seconds and get your point across in under a minute.</p>
-  </div>
-  <ul class="vids" style="list-style:none;padding:0;margin:0">
-    <li class="vid reveal"><span class="phone-mock" aria-hidden="true"><i></i></span><div><b>Website showcase</b><p>A quick walkthrough of your new site, so people actually go and look at it. Works well alongside any website plan.</p></div></li>
-    <li class="vid reveal"><span class="phone-mock" aria-hidden="true"><i></i></span><div><b>Business videos</b><p>A short clip about what you do: your shop, your work, your team, or a new service you want people to know about.</p></div></li>
-    <li class="vid reveal"><span class="phone-mock" aria-hidden="true"><i></i></span><div><b>Event highlights</b><p>Your launch, open day, match or gig, cut down to the best moments in under a minute.</p></div></li>
-  </ul>
-  <div class="vid-foot reveal">
-    <p><b>You get the finished video.</b> It's ready to post on your own accounts or use however you like. I don't run ads or manage your socials.</p>
-    <p><b>Priced per video.</b> Tell me what you need and I'll send a fixed price within 24 hours.</p>
-    <a class="link-arrow" href="#contact" data-pack="Short video">Ask about a video <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-  </div>
-</section>
-
-<section class="sec wrap" aria-labelledby="cmp-h" style="padding-top:0">
-  <div class="s-head reveal">
-    <div><p class="kicker">Your options</p><h2 id="cmp-h">Why not just do it yourself?</h2></div>
-    <p class="lead muted">You could. Here's an honest look at how the usual options compare.</p>
-  </div>
-  <div class="cmp-wrap reveal">
-    <table class="cmp">
-      <thead><tr><th scope="col"><span class="sr-only">Compare</span></th><th scope="col">DIY site builder</th><th scope="col">Big agency</th><th scope="col" class="me">Built by Cole</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Who builds it</th><td data-l="DIY builder">You, in your evenings</td><td data-l="Big agency">A team you'll rarely speak to</td><td data-l="Built by Cole" class="me">Me. Send your photos and details and I'll do the rest.</td></tr>
-        <tr><th scope="row">Cost</th><td data-l="DIY builder">A monthly plan, plus your time</td><td data-l="Big agency">Usually a big upfront bill</td><td data-l="Built by Cole" class="me"><span data-gbp="99">£99</span> setup, then from <span data-gbp="12">£12</span>/month, or pay yearly</td></tr>
-        <tr><th scope="row">Changes later</th><td data-l="DIY builder">You do them yourself</td><td data-l="Big agency">Often charged separately</td><td data-l="Built by Cole" class="me">Monthly updates included, so just message me</td></tr>
-        <tr><th scope="row">Looks</th><td data-l="DIY builder">Template that looks like everyone else's</td><td data-l="Big agency">Custom</td><td data-l="Built by Cole" class="me">Custom-built for your business</td></tr>
-        <tr><th scope="row">Your web address</th><td data-l="DIY builder">Yours</td><td data-l="Big agency">Depends on the contract</td><td data-l="Built by Cole" class="me">Yours, set up in your name</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section class="sec wrap" id="about" aria-labelledby="about-h" style="padding-top:0">
-  <div class="about">
-    <div class="about-card reveal" aria-hidden="true">
-      <div class="bricks" id="bricks"></div>
-      <div class="sig"><span><b>Built by Cole</b>Websites &amp; video · Porthcawl</span><span>Built brick by brick</span></div>
-    </div>
-    <div class="reveal">
-      <p class="kicker">Who you're dealing with</p>
-      <h2 id="about-h">A local designer, not a faceless agency.</h2>
-      <p class="lead">I'm Cole, a web designer from Porthcawl. I build websites for small businesses and creators, keep looking after them once they're live, and make short videos to show them off.</p>
-      <p class="muted">I also make content myself, so I spend a lot of time thinking about what makes people stop scrolling and actually click. I bring that into every site I build, so your page is clear, quick to load and easy for customers to act on.</p>
-      <ul class="facts-list">
-        <li><span class="n">60s</span><span><b>short videos</b> to show off your new site or your business</span></li>
-        <li><span class="n">Live</span><span><b>client work</b> you can check yourself, like sg0hann.online</span></li>
-        <li><span class="n">1 to 1</span><span><b>You message me directly</b> on WhatsApp, by phone or by email</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="sec wrap" id="how" aria-labelledby="how-h" style="padding-top:0">
-  <div class="s-head reveal">
-    <div><p class="kicker">How it works</p><h2 id="how-h">Three steps.<br>Zero hassle.</h2></div>
-    <p class="lead muted">You don't need a logo, any copy, or any idea what "hosting" means. A couple of lines about your business is enough to get started.</p>
-  </div>
-  <ol class="steps">
-    <li class="step reveal"><b>Tell me about your business</b><p>Fill in the quick form or WhatsApp me.</p><span class="when">2 minutes</span></li>
-    <li class="step reveal"><b>Get a fixed price</b><p>I'll reply within 24 hours. You don't pay anything until you say yes.</p><span class="when">Within 24 hours</span></li>
-    <li class="step reveal"><b>Your site goes live</b><p>Send your logo and photos. I build the site, you check it, and it goes live. I'll keep it updated after that.</p><span class="when">From ~3 days</span></li>
-  </ol>
-</section>
-
-<section class="sec wrap" id="faq" aria-labelledby="faq-h" style="padding-top:0">
-  <div class="faq-grid">
-    <div class="reveal">
-      <p class="kicker">Questions</p>
-      <h2 id="faq-h">Good questions.</h2>
-      <p class="lead muted">If yours isn't here, just <a href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27ve%20got%20a%20question%20about%20a%20website" target="_blank" rel="noopener">send me a message</a>.</p>
-    </div>
-    <div class="faq reveal">
-      <details><summary>How fast can my site be live?<i aria-hidden="true"></i></summary><p class="ans">A one-page Starter site is usually ready in about 3 days, and a Business site in about 10, once I have your logo, photos and details.</p></details>
-      <details><summary>What do I need to give you?<i aria-hidden="true"></i></summary><p class="ans">Your logo if you have one, a few photos, your services and prices, and your opening hours. No logo or text? I can make those for you as an add-on.</p></details>
-      <details><summary>What if I don't like the design?<i aria-hidden="true"></i></summary><p class="ans">Every plan includes revisions to the design we agree on: 2 on Starter and Business, and 3 on Pro. You check everything before it goes live.</p></details>
-      <details><summary>How does monthly work?<i aria-hidden="true"></i></summary><p class="ans">There's a one-off setup fee, then the monthly price. There's a 12-month minimum, and after that it's month to month. If you'd rather pay once, the yearly option works out cheaper.</p></details>
-      <details><summary>Will people find me on Google?<i aria-hidden="true"></i></summary><p class="ans">Every site gets proper page titles, descriptions and a sitemap so Google can read it. Business and Pro include local SEO, and Pro includes help with your Google Business profile.</p></details>
-      <details><summary>Who owns the website address?<i aria-hidden="true"></i></summary><p class="ans">You do. A domain costs about <span data-gbp="8">£8</span>–<span data-gbp="16">£16</span> a year. It stays in your name, and I set it all up for you.</p></details>
-      <details><summary>I already have a website. Can you redo it?<i aria-hidden="true"></i></summary><p class="ans">Yes. I can rebuild it properly, and moving your existing site over starts from <span data-gbp="48">£48</span>.</p></details>
-    </div>
-  </div>
-</section>
-
-<section class="sec wrap contact" id="contact" aria-labelledby="contact-h" style="padding-top:0">
-  <div class="cta-box reveal">
-    <div class="c-left">
-      <p class="kicker">Free quote</p>
-      <h2 id="contact-h">Let's get you online.</h2>
-      <p class="lead muted">Tell me about your business and you'll get a fixed price within 24 hours.</p>
-      <div class="c-acts">
-        <a class="btn btn-wa" href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp me</a>
-        <a class="btn btn-quiet" href="tel:+447865606629">Call 07865 606629</a>
-      </div>
-      <p class="c-line muted">Or email <a href="mailto:hello@byco.dev">hello@byco.dev</a></p>
-      <ul class="promise">
-        <li>Free, with no obligation</li>
-        <li>No payment until you say yes</li>
-        <li>Reply within 24 hours</li>
-      </ul>
-    </div>
-
-    <form id="form" novalidate aria-labelledby="contact-h">
-      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="_subject" value="Quote request">
-      <div class="f"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-err"><p class="err" id="name-err"></p></div>
-      <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err"><p class="err" id="email-err"></p></div>
-      <div class="f"><label for="phone">Phone or WhatsApp <span class="muted">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
-      <div class="f"><label for="biz">Business name <span class="muted">(optional)</span></label><input id="biz" name="business" autocomplete="organization"></div>
-      <div class="f full"><label for="pack">What do you need?</label>
-        <select id="pack" name="pack"><option>Not sure yet</option><option>Starter</option><option>Business</option><option>Pro</option><option>Custom</option><option>Short video</option><option>Website + showcase video</option></select></div>
-      <input type="hidden" id="pay" name="payment" value="">
-      <input type="hidden" id="cur-field" name="currency" value="GBP">
-      <div class="f full"><label for="msg">Tell me about it</label><textarea id="msg" name="message" required aria-describedby="msg-err" placeholder="What does your business do? Do you have a website now? Need a video?"></textarea><p class="err" id="msg-err"></p></div>
-      <div class="submit-row"><button class="btn btn-accent btn-big" type="submit">Send and get my quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></button><span class="muted small">Free, no obligation.</span></div>
-    </form>
-    <div class="done" id="done" hidden tabindex="-1">
-      <h3>Thanks, got it. I'll reply within 24 hours.</h3>
-      <p class="muted">Check your inbox (and spam, just in case). If you'd like a faster answer, message me on WhatsApp.</p>
-      <p style="margin-top:24px"><a class="btn btn-wa" href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp me</a></p>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer class="foot" id="footer">
-  <div class="wrap">
-    <div class="foot-row">
-      <a class="mark" href="#top"><i aria-hidden="true">B</i>Built by Cole</a>
-      <div class="foot-links">
-        <a href="tel:+447865606629">07865 606629</a>
-        <a href="mailto:hello@byco.dev">hello@byco.dev</a>
-        <a href="https://wa.me/447865606629" target="_blank" rel="noopener">WhatsApp</a>
-        <a href="/thumbnails.html">Also: YouTube thumbnails</a>
-      </div>
-    </div>
-    <div class="foot-legal"><span>© Built by Cole · Websites and short videos, Porthcawl, South Wales</span><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div>
-    <p class="foot-big" aria-hidden="true">Built by Cole</p>
-  </div>
-</footer>
-
-<div class="mbar" id="mbar">
-  <a class="btn btn-accent" href="#contact">Get a free quote</a>
-  <a class="btn btn-wa" href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website" target="_blank" rel="noopener" aria-label="WhatsApp me"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
-</div>
-
-<script>
-document.documentElement.classList.add('js');
-(()=>{
-const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const FORM_ENDPOINT = 'https://formsubmit.co/ajax/nshinjicontact@protonmail.com';
-
-// ===== Prices (GBP). Edit here. =====
-const PLANS = [
- {name:'Starter', size:'One page', bricks:1, mo:12, setup:99, once:219, renew:99, days:3, rev:2, hrs:1,
-  who:'For trades, cleaners, barbers, tutors and anyone who just needs to be found.',
-  items:['One-page website','Your services and prices','Opening hours and Google Map','Call, WhatsApp and email buttons']},
- {name:'Business', size:'Up to 5 pages', bricks:4, mo:23, setup:149, once:389, renew:199, days:10, rev:2, hrs:2, hot:true,
-  who:'For salons, cafés, gyms, coaches and growing local businesses.',
-  items:['Up to 5 pages','Booking or quote button','Gallery or reviews page','Local SEO so nearby customers find you','Your own domain set up']},
- {name:'Pro', size:'Up to 10 pages', bricks:8, mo:44, setup:249, once:719, renew:399, days:18, rev:3, hrs:4,
-  who:'For established businesses that want everything.',
-  items:['Everything in Business','Up to 10 pages','Online booking','Blog or news section','Google Business profile help','Monthly visitor stats']}
-];
-const state = {pay:'monthly'};
-
-// ===== Currency. Prices above are set in GBP; others are converted. =====
-const SYM = {GBP:'£',USD:'$',EUR:'€',CAD:'CA$',AUD:'A$',NZD:'NZ$'};
-const NAME = {GBP:'pounds',USD:'US dollars',EUR:'euros',CAD:'Canadian dollars',AUD:'Australian dollars',NZD:'New Zealand dollars'};
-// backup rates (1 GBP = x), used if the live rates can't load
-let RATES = {GBP:1,USD:1.33,EUR:1.15,CAD:1.86,AUD:2.05,NZD:2.33};
-const store = {get:k=>{try{return localStorage.getItem(k)}catch(_){return null}}, set:(k,v)=>{try{localStorage.setItem(k,v)}catch(_){}}};
-function guessCur(){
-  const saved=store.get('nsh-cur'); if(saved&&SYM[saved]) return saved;
-  const EURO=['AT','BE','CY','DE','EE','ES','FI','FR','GR','HR','IE','IT','LT','LU','LV','MT','NL','PT','SI','SK'];
-  for(const l of (navigator.languages||[navigator.language||''])){
-    const r=(l.split('-')[1]||'').toUpperCase();
-    if(r==='GB') return 'GBP'; if(r==='US') return 'USD'; if(r==='CA') return 'CAD'; if(r==='AU') return 'AUD'; if(r==='NZ') return 'NZD';
-    if(EURO.includes(r)) return 'EUR';
-  }
-  return 'GBP';
-}
-state.cur = guessCur();
-const conv = n => {
-  if(state.cur==='GBP') return n;
-  const v = n*RATES[state.cur];
-  return v<100 ? Math.round(v) : Math.round(v/5)*5;
-};
-const gbp = n => SYM[state.cur]+conv(n).toLocaleString('en-GB');
-function paintMoney(){
-  document.querySelectorAll('[data-gbp]').forEach(el=>{
-    const n=+el.dataset.gbp;
-    if(el.hasAttribute('data-split')) el.innerHTML=`${SYM[state.cur]}<em>${conv(n).toLocaleString('en-GB')}</em>`;
-    else el.textContent=(el.dataset.pre||'')+gbp(n)+(el.dataset.suf||'');
-  });
-  const note=document.getElementById('cur-note');
-  if(state.cur==='GBP'){ note.hidden=true; }
-  else { note.hidden=false; note.textContent=`Showing prices in ${NAME[state.cur]} as a guide. My prices are set in pounds, so the exact amount can move a little with the exchange rate.`; }
-  document.getElementById('cur-field').value=state.cur;
-}
-const LABEL = {GBP:'British pound',USD:'US dollar',EUR:'Euro',CAD:'Canadian dollar',AUD:'Australian dollar',NZD:'New Zealand dollar'};
-const curWrap=document.getElementById('cur'), curBtn=document.getElementById('cur-btn'), curMenu=document.getElementById('cur-menu');
-curMenu.innerHTML = Object.keys(SYM).map(k=>`<li role="option" id="cur-${k}" data-cur="${k}" aria-selected="false"><b>${SYM[k]}</b><span>${LABEL[k]}</span><small>${k}</small></li>`).join('')
-  + '<li class="cur-foot" role="presentation">Prices are set in pounds. Others are a guide.</li>';
-const curOpts=[...curMenu.querySelectorAll('[data-cur]')];
-let curFocus=0;
-function syncCur(){
-  document.getElementById('cur-sym').textContent=SYM[state.cur];
-  document.getElementById('cur-code').textContent=state.cur;
-  curBtn.setAttribute('aria-label',`Prices shown in ${NAME[state.cur]}. Change currency`);
-  curOpts.forEach(o=>o.setAttribute('aria-selected',String(o.dataset.cur===state.cur)));
-}
-function focusOpt(i){ curFocus=(i+curOpts.length)%curOpts.length; curOpts.forEach((o,j)=>o.classList.toggle('focus',j===curFocus)); curMenu.setAttribute('aria-activedescendant',curOpts[curFocus].id); }
-function openCur(o){ curWrap.classList.toggle('open',o); curBtn.setAttribute('aria-expanded',String(o)); if(o){ focusOpt(curOpts.findIndex(x=>x.dataset.cur===state.cur)); curMenu.focus({preventScroll:true}); } }
-function pickCur(k){ state.cur=k; store.set('nsh-cur',k); syncCur(); render(); paintMoney(); openCur(false); curBtn.focus(); }
-curBtn.addEventListener('click',()=>openCur(!curWrap.classList.contains('open')));
-curMenu.addEventListener('click',e=>{ const li=e.target.closest('[data-cur]'); if(li) pickCur(li.dataset.cur); });
-curMenu.addEventListener('mousemove',e=>{ const li=e.target.closest('[data-cur]'); if(li) focusOpt(curOpts.indexOf(li)); });
-curMenu.addEventListener('keydown',e=>{
-  if(e.key==='ArrowDown'){ e.preventDefault(); focusOpt(curFocus+1); }
-  else if(e.key==='ArrowUp'){ e.preventDefault(); focusOpt(curFocus-1); }
-  else if(e.key==='Enter'||e.key===' '){ e.preventDefault(); pickCur(curOpts[curFocus].dataset.cur); }
-  else if(e.key==='Escape'||e.key==='Tab'){ openCur(false); if(e.key==='Escape') curBtn.focus(); }
-});
-document.addEventListener('click',e=>{ if(!curWrap.contains(e.target)) openCur(false); });
-syncCur();
-// live rates, cached for 12 hours
-(async()=>{
-  try{
-    const c=JSON.parse(store.get('nsh-rates')||'null');
-    if(c&&Date.now()-c.t<432e5){ Object.assign(RATES,c.r); }
-    else{
-      const r=await fetch('https://open.er-api.com/v6/latest/GBP'); if(!r.ok) throw 0;
-      const j=await r.json(); const pick={};
-      Object.keys(SYM).forEach(k=>{ if(j.rates&&typeof j.rates[k]==='number') pick[k]=j.rates[k]; });
-      Object.assign(RATES,pick); store.set('nsh-rates',JSON.stringify({t:Date.now(),r:pick}));
-    }
-    if(state.cur!=='GBP'){ render(); paintMoney(); }
-  }catch(_){ /* keep backup rates */ }
-})();
-
-function card(p,i){
-  let price, note, save='';
-  if(state.pay==='monthly'){
-    price = `<p class="big"><span class="num">${gbp(p.mo)}</span><span class="per">/month</span></p>`;
-    note = `+ ${gbp(p.setup)} setup · 12-month minimum`;
-  } else {
-    price = `<p class="big"><span class="num">${gbp(p.once)}</span><span class="per">/year</span></p>`;
-    note = `build + 1 year of upkeep · then ${gbp(p.renew)}/yr`;
-    const s = p.setup + 12*p.mo - p.once;
-    if(s>0) save = `<span class="save">Save ${gbp(s)} vs monthly</span>`;
-  }
-  const bricks = Array.from({length:p.bricks},()=>'<i></i>').join('');
-  return `<li class="plan${p.hot?' hot':''}" data-i="${i}" aria-label="${p.name} plan">
-    ${p.hot?'<span class="badge">Most popular</span>':''}
-    <div class="plan-top"><div><h3>${p.name}</h3><span class="muted small">${p.size}</span></div><span class="stack" aria-hidden="true">${bricks}</span></div>
-    <p class="who">${p.who}</p>
-    <div class="price">${price}<p class="note">${note}</p>${save}</div>
-    <ul class="ticks">${p.items.map(t=>`<li>${t}</li>`).join('')}</ul>
-    <div class="facts"><div><span>Ready in</span><b>~${p.days} days</b></div><div><span>Revisions</span><b>${p.rev}</b></div><div><span>Updates</span><b>${p.hrs} hr${p.hrs>1?'s':''}/mo</b></div></div>
-    <div class="acts"><button class="btn ${p.hot?'btn-accent':'btn-quiet'}" type="button" data-choose="${p.name}">Choose ${p.name}</button></div>
-  </li>`;
-}
-const plansEl = document.getElementById('plans');
-function render(){ const sc=plansEl.scrollLeft; plansEl.innerHTML = PLANS.map(card).join(''); plansEl.scrollLeft=sc; observeJump(); }
-
-const seg = document.querySelector('.seg.pay');
-function setThumb(){ const on=seg.querySelector('[aria-pressed="true"]'), t=seg.querySelector('.thumb'); if(!on||!t) return; t.style.width=on.offsetWidth+'px'; t.style.transform=`translateX(${on.offsetLeft}px)`; }
-seg.addEventListener('click',e=>{
-  const b=e.target.closest('button'); if(!b) return;
-  seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-  state.pay=b.dataset.pay; setThumb(); render();
-});
-addEventListener('resize',setThumb); document.fonts && document.fonts.ready.then(setThumb);
-
-const jump=document.querySelector('.jump');
-jump.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; const c=plansEl.children[+b.dataset.jump]; plansEl.scrollTo({left:c.offsetLeft-plansEl.offsetLeft-parseFloat(getComputedStyle(plansEl).paddingLeft),behavior:RM?'auto':'smooth'}); });
-let jo; function observeJump(){ jo&&jo.disconnect(); jo=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ const i=en.target.dataset.i; jump.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.jump===i))); } }),{root:plansEl,threshold:.6}); [...plansEl.children].forEach(c=>jo.observe(c)); }
-
-const form=document.getElementById('form');
-plansEl.addEventListener('click',e=>{
-  const b=e.target.closest('[data-choose]'); if(!b) return;
-  const pk=document.getElementById('pack'); pk.value=b.dataset.choose; pk.closest('.f').classList.add('filled');
-  document.getElementById('pay').value = state.pay==='monthly'?'Monthly':'Pay once a year';
-  (innerWidth<900?form:document.getElementById('contact')).scrollIntoView({behavior:RM?'auto':'smooth'});
-  setTimeout(()=>document.getElementById('name').focus({preventScroll:true}),RM?0:650);
-});
-document.getElementById('pack').addEventListener('change',e=>e.target.closest('.f').classList.remove('filled'));
-
-const rules={
-  name:v=>v.trim()?'':'Add your name so I know who to reply to.',
-  email:v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())?'':'That email looks off. Check it for typos, like a missing @ or dot.',
-  msg:v=>v.trim().length>=10?'':'Tell me a little about your business (a sentence is fine).'
-};
-function check(id){ const el=document.getElementById(id), m=rules[id](el.value), err=document.getElementById(id+'-err'); err.textContent=m; el.setAttribute('aria-invalid',m?'true':'false'); return !m; }
-Object.keys(rules).forEach(id=>{ const el=document.getElementById(id); el.addEventListener('blur',()=>{ if(el.value) check(id) }); el.addEventListener('input',()=>{ if(el.getAttribute('aria-invalid')==='true') check(id) }); });
-form.addEventListener('submit',async e=>{
-  e.preventDefault();
-  const ok=Object.keys(rules).map(check);
-  if(ok.includes(false)){ Object.keys(rules).forEach((id,i)=>{ if(!ok[i]&&!RM){ const el=document.getElementById(id); el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); } }); document.getElementById(Object.keys(rules)[ok.indexOf(false)]).focus(); return; }
-  if(form._gotcha.value) return;
-  const fd=new FormData(form);
-  const btn=form.querySelector('[type=submit]'); btn.disabled=true; btn.firstChild.textContent='Sending… ';
-  try{
-    const r=await fetch(FORM_ENDPOINT,{method:'POST',body:fd,headers:{Accept:'application/json'}}); if(!r.ok) throw 0;
-    form.hidden=true; const d=document.getElementById('done'); d.hidden=false; d.focus();
-  }catch(_){
-    btn.disabled=false; btn.firstChild.textContent='Send and get my quote ';
-    document.getElementById('msg-err').textContent="That didn't send. Try again, or WhatsApp me on 07865 606629.";
-  }
-});
-
-// phone bar: hidden at the very top, over the form and footer
-const mbar=document.getElementById('mbar'), hideFor=new Set(['top']);
-const mo=new IntersectionObserver(es=>{ es.forEach(en=>en.isIntersecting?hideFor.add(en.target.id):hideFor.delete(en.target.id)); mbar.classList.toggle('hide',hideFor.size>0); },{threshold:.15});
-['top','contact','footer'].forEach(id=>mo.observe(document.getElementById(id)));
-mbar.classList.add('hide');
-
-// sticky header style
-const bar=document.getElementById('top-bar');
-const onScroll=()=>bar.classList.toggle('scrolled',scrollY>10);
-addEventListener('scroll',onScroll,{passive:true}); onScroll();
-
-// phone menu
-const nav=document.querySelector('.nav'), mBtn=document.getElementById('menu-btn');
-const setMenu=open=>{ nav.classList.toggle('open',open); mBtn.setAttribute('aria-expanded',String(open)); mBtn.setAttribute('aria-label',open?'Close menu':'Open menu'); };
-mBtn.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
-nav.querySelectorAll('#nav-links a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
-document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&nav.classList.contains('open')){ setMenu(false); mBtn.focus(); } });
-document.addEventListener('click',e=>{ if(nav.classList.contains('open')&&!nav.contains(e.target)) setMenu(false); });
-
-// reveal on scroll
-const reveals=document.querySelectorAll('.reveal');
-if(RM||!('IntersectionObserver' in window)){ reveals.forEach(el=>el.classList.add('in')); }
-else{
-  const ro=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ const el=en.target; const sib=[...el.parentElement.children].filter(c=>c.classList.contains('reveal')); el.style.transitionDelay=Math.min(sib.indexOf(el),5)*70+'ms'; el.classList.add('in'); ro.unobserve(el); } }),{rootMargin:'0px 0px -8% 0px'});
-  reveals.forEach(el=>ro.observe(el));
-}
-
-// hero tilt follows the pointer
-const stage=document.getElementById('stage');
-if(!RM && matchMedia('(pointer:fine)').matches){
-  const base={y:-14,x:6};
-  document.querySelector('.hero').addEventListener('pointermove',e=>{
-    const r=e.currentTarget.getBoundingClientRect(), px=(e.clientX-r.left)/r.width-.5, py=(e.clientY-r.top)/r.height-.5;
-    stage.style.transform=`rotateY(${base.y+px*10}deg) rotateX(${base.x-py*8}deg)`;
-  });
-  document.querySelector('.hero').addEventListener('pointerleave',()=>stage.style.transform='');
-}
-
-// before / after slider
-const ba=document.getElementById('ba'), rng=document.getElementById('ba-range');
-const setX=v=>ba.style.setProperty('--x',v+'%');
-rng.addEventListener('input',()=>setX(rng.value));
-if(!RM){
-  // little nudge the first time it's seen, so people know it moves
-  const bo=new IntersectionObserver(es=>{ if(es[0].isIntersecting){ bo.disconnect(); let t0=null; const step=ts=>{ t0??=ts; const p=Math.min((ts-t0)/1600,1); const v=50+Math.sin(p*Math.PI*2)*22*(1-p); setX(v); rng.value=v; if(p<1&&!ba.matches(':active')) requestAnimationFrame(step); }; setTimeout(()=>requestAnimationFrame(step),500); } },{threshold:.6});
-  bo.observe(ba);
-}
-
-// brick wall in the about card fills in
-const bw=document.getElementById('bricks');
-const pattern='010010011010011010010110010110010010';
-bw.innerHTML=[...pattern].map(()=>'<i></i>').join('');
-const bricks=[...bw.children];
-const fill=()=>bricks.forEach((b,i)=>setTimeout(()=>b.classList.add(pattern[i]==='1'?'on':'x'),RM?0:i*35));
-const bwo=new IntersectionObserver(es=>{ if(es[0].isIntersecting){ bwo.disconnect(); fill(); } },{threshold:.4}); bwo.observe(bw);
-
-render(); setThumb(); paintMoney();
-
-// "Ask about a video" pre-fills the form
-document.querySelectorAll('[data-pack]').forEach(a=>a.addEventListener('click',()=>{ const pk=document.getElementById('pack'); pk.value=a.dataset.pack; pk.closest('.f').classList.add('filled'); }));
-})();
-</script>
-</body>
+  </body>
 </html>
