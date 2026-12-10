@@ -192,33 +192,6 @@ footer {
   letter-spacing: -0.01em;
   margin-bottom: 10px;
 }
-.tag .stud {
-  display: none;
-}
-.tag .stud {
-  width: 20px;
-  height: 12px;
-  border-radius: 3px;
-  background: var(--p);
-  position: relative;
-  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.3);
-}
-.tag .stud::before,
-.tag .stud::after {
-  content: "";
-  position: absolute;
-  top: -4px;
-  width: 6px;
-  height: 4px;
-  border-radius: 2px 2px 0 0;
-  background: var(--p2);
-}
-.tag .stud::before {
-  left: 3px;
-}
-.tag .stud::after {
-  right: 3px;
-}
 .tag b {
   color: var(--dim);
   font-weight: 500;
@@ -552,7 +525,6 @@ footer {
 }
 .cur-menu li small {
   font-size: 0.75rem;
-  letter-spacing: 0;
 }
 .cur-menu li:hover,
 .cur-menu li.focus {
@@ -635,7 +607,6 @@ footer {
   font-family: var(--body);
   font-size: 0.78rem;
   color: var(--dim);
-  letter-spacing: 0;
 }
 .hero-grid {
   display: grid;
@@ -835,7 +806,6 @@ footer {
   border-radius: 12px;
   font-family: var(--body);
   font-size: 0.72rem;
-  letter-spacing: 0;
   z-index: 2;
   pointer-events: none;
 }
@@ -901,7 +871,6 @@ footer {
 }
 .old h3 {
   font-family: inherit;
-  letter-spacing: 0;
   font-size: 2.6cqi;
   color: #800;
   margin-bottom: 1cqi;
@@ -1070,7 +1039,6 @@ footer {
   border-radius: var(--r);
   overflow: hidden;
   background: var(--surface);
-  box-shadow: none;
   text-decoration: none;
   transform-style: preserve-3d;
   transition:
@@ -1186,7 +1154,6 @@ footer {
   border-radius: 12px;
   font-family: var(--body);
   font-size: 0.7rem;
-  letter-spacing: 0;
   background: rgba(7, 6, 10, 0.78);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -1241,7 +1208,6 @@ footer {
   padding: clamp(22px, 2.4vw, 30px);
   border-radius: var(--r);
   background: linear-gradient(180deg, var(--surface), #0f0d15);
-  box-shadow: none;
   display: flex;
   flex-direction: column;
   transition:
@@ -1632,7 +1598,6 @@ footer {
   padding: 5px;
   border-radius: 980px;
   background: var(--surface);
-  box-shadow: none;
   margin-bottom: 30px;
 }
 .seg button {
@@ -1694,7 +1659,6 @@ footer {
   padding: 32px;
   border-radius: var(--r);
   background: linear-gradient(180deg, var(--surface), #0e0c14);
-  box-shadow: none;
   transition: transform 0.5s var(--ease);
 }
 .plan:hover {
@@ -1716,7 +1680,6 @@ footer {
   color: #fff;
   font-family: var(--body);
   font-size: 0.7rem;
-  letter-spacing: 0;
   box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.25);
 }
 .plan-top {
@@ -1858,7 +1821,6 @@ footer {
   padding: 14px;
   border-radius: var(--r);
   background: rgba(255, 255, 255, 0.03);
-  box-shadow: none;
   margin-bottom: 18px;
 }
 .facts span {
@@ -1885,7 +1847,6 @@ footer {
   padding: 24px 28px;
   border-radius: var(--r);
   background: var(--surface);
-  box-shadow: none;
   font-size: var(--step-s);
 }
 .other b {
@@ -1914,7 +1875,6 @@ details.extras {
   margin-top: 12px;
   border-radius: var(--r);
   background: var(--surface);
-  box-shadow: none;
 }
 details.extras summary,
 .faq summary {
@@ -2205,7 +2165,6 @@ details[open] summary i::after {
   padding: 24px 28px;
   border-radius: var(--r);
   background: var(--surface);
-  box-shadow: none;
   font-size: var(--step-s);
 }
 .vid-foot b {
@@ -2312,7 +2271,6 @@ details[open] summary i::after {
 .about-card .sig span:last-child {
   font-family: var(--body);
   font-size: 0.7rem;
-  letter-spacing: 0;
 }
 .about h2 {
   font-size: var(--step-h2);
@@ -2333,7 +2291,6 @@ details[open] summary i::after {
   padding: 16px 20px;
   border-radius: 8px;
   background: var(--surface);
-  box-shadow: none;
   font-size: var(--step-s);
   color: var(--muted);
 }
@@ -2435,7 +2392,6 @@ details[open] summary i::after {
   margin-top: 16px;
   font-family: var(--body);
   font-size: 0.72rem;
-  letter-spacing: 0;
   padding: 5px 11px;
   border-radius: 12px;
   background: var(--surface-3);
@@ -2486,7 +2442,6 @@ details[open] summary i::after {
 .faq details {
   border-radius: var(--r);
   background: var(--surface);
-  box-shadow: none;
   transition: background-color 0.3s;
 }
 .faq details[open] {
@@ -2847,7 +2802,6 @@ details[open] summary i::after {
   padding: 22px 26px;
   border-radius: var(--r);
   background: var(--surface);
-  box-shadow: none;
 }
 .ps.hot {
   background: var(--surface-2);
