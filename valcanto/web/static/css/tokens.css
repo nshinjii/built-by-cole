@@ -1,1 +1,162 @@
-:root{}
+/* VALCANTO design tokens: shared by the landing page and the app. */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("../fonts/bricolage.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("../fonts/instrument-sans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  /* palette */
+  --pole-red: #e5484d;
+  --pole-blue: #3e63dd;
+  --pole-blue-bright: #5b7bff;
+  --ink: #0f1324;
+  --mist: #edf0f7;
+  --mint: #30a46c;
+  --amber: #f5a524;
+
+  /* type */
+  --font-display: "Bricolage Grotesque", "Instrument Sans", system-ui, sans-serif;
+  --font-ui: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.4rem;
+  --step-3: 1.875rem;
+  --step-4: 2.625rem;
+  --step-5: clamp(2.75rem, 1.6rem + 4.6vw, 5.25rem);
+
+  /* shape: radius follows hierarchy, biggest surfaces are softest */
+  --r-panel: 28px;
+  --r-card: 18px;
+  --r-control: 12px;
+  --r-pill: 999px;
+
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+
+  color-scheme: dark;
+  --bg: #0b0f1f;
+  --bg-deep: #070a16;
+  --text: #f2f4fb;
+  --text-2: rgba(226, 231, 247, .72);
+  --text-3: rgba(226, 231, 247, .5);
+  --line: rgba(255, 255, 255, .1);
+  --glass-fill: rgba(255, 255, 255, .065);
+  --glass-fill-strong: rgba(255, 255, 255, .11);
+  --glass-edge: rgba(255, 255, 255, .14);
+  --glass-specular: rgba(255, 255, 255, .22);
+  --glass-shadow: rgba(2, 4, 14, .55);
+  --field: rgba(255, 255, 255, .06);
+  --accent: var(--pole-blue-bright);
+  --accent-text: #fff;
+  --glow-red: rgba(229, 72, 77, .55);
+  --glow-blue: rgba(62, 99, 221, .6);
+  --glow-white: rgba(190, 205, 255, .18);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #e9edf6;
+  --bg-deep: #dfe4f0;
+  --text: #0f1324;
+  --text-2: rgba(15, 19, 36, .7);
+  --text-3: rgba(15, 19, 36, .5);
+  --line: rgba(15, 19, 36, .1);
+  --glass-fill: rgba(255, 255, 255, .5);
+  --glass-fill-strong: rgba(255, 255, 255, .72);
+  --glass-edge: rgba(255, 255, 255, .85);
+  --glass-specular: rgba(255, 255, 255, .95);
+  --glass-shadow: rgba(40, 52, 100, .18);
+  --field: rgba(255, 255, 255, .65);
+  --accent: var(--pole-blue);
+  --glow-red: rgba(229, 72, 77, .32);
+  --glow-blue: rgba(62, 99, 221, .32);
+  --glow-white: rgba(255, 255, 255, .9);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--step-0);
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+img, svg { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* Light behind the glass: barber-pole red and blue, drifting slowly. */
+.aura { position: fixed; inset: 0; z-index: -1; overflow: hidden; background: radial-gradient(120% 90% at 50% 0%, var(--bg) 0%, var(--bg-deep) 100%); }
+.aura i { position: absolute; border-radius: 50%; filter: blur(90px); will-change: transform; }
+.aura i:nth-child(1) { width: 46vmax; height: 46vmax; left: -12vmax; top: -14vmax; background: var(--glow-blue); animation: drift-a 28s ease-in-out infinite alternate; }
+.aura i:nth-child(2) { width: 38vmax; height: 38vmax; right: -10vmax; top: 8vmax; background: var(--glow-red); animation: drift-b 32s ease-in-out infinite alternate; }
+.aura i:nth-child(3) { width: 30vmax; height: 30vmax; left: 30vw; bottom: -16vmax; background: var(--glow-white); animation: drift-a 36s ease-in-out infinite alternate-reverse; }
+@keyframes drift-a { to { transform: translate(8vmax, 6vmax) scale(1.08); } }
+@keyframes drift-b { to { transform: translate(-7vmax, 9vmax) scale(.94); } }
+
+/* Liquid glass surface */
+.glass {
+  position: relative;
+  background: var(--glass-fill);
+  backdrop-filter: blur(26px) saturate(175%);
+  -webkit-backdrop-filter: blur(26px) saturate(175%);
+  border: 1px solid var(--glass-edge);
+  box-shadow:
+    inset 0 1px 0 var(--glass-specular),
+    inset 0 -12px 24px -18px rgba(255, 255, 255, .12),
+    0 24px 60px -28px var(--glass-shadow),
+    0 2px 6px -2px var(--glass-shadow);
+}
+.glass::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(155deg, rgba(255, 255, 255, .16) 0%, rgba(255, 255, 255, 0) 38%);
+  mix-blend-mode: soft-light;
+}
+
+/* Wordmark: the V is a tick with a spark. */
+.wordmark { display: inline-flex; align-items: baseline; gap: .02em; font-family: var(--font-display); font-weight: 750; letter-spacing: .06em; font-size: 1.15rem; text-decoration: none; color: var(--text); }
+.wordmark svg { width: 1.08em; height: 1.08em; align-self: center; margin: -.12em .01em 0 0; overflow: visible; }
+
+/* Buttons */
+.btn {
+  --btn-bg: var(--glass-fill-strong);
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 44px; padding: 0 1.15rem; border-radius: var(--r-pill);
+  border: 1px solid var(--glass-edge); background: var(--btn-bg); color: var(--text);
+  font-weight: 600; text-decoration: none; cursor: pointer; white-space: nowrap;
+  backdrop-filter: blur(18px) saturate(160%); -webkit-backdrop-filter: blur(18px) saturate(160%);
+  box-shadow: inset 0 1px 0 var(--glass-specular);
+  transition: transform .25s var(--ease-spring), background .2s, box-shadow .2s;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: scale(.97); }
+.btn-primary {
+  --btn-bg: linear-gradient(180deg, #6f8cff 0%, var(--pole-blue) 100%);
+  color: #fff; border-color: rgba(255, 255, 255, .25);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 10px 30px -10px rgba(62, 99, 221, .8);
+}
+.btn-primary:hover { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 14px 36px -10px rgba(62, 99, 221, .95); }
+.btn-small { min-height: 34px; padding: 0 .85rem; font-size: var(--step--1); }
+.btn[disabled] { opacity: .55; cursor: progress; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}
