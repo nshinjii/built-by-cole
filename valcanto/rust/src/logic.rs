@@ -314,7 +314,11 @@ pub fn dashboard(ws: &Workspace) -> Value {
     suggestions.push(json!({
         "id": "quiet",
         "title": format!("Fill {}'s empty chairs", weekday_name(qday)),
-        "body": format!("Only {} so far. A quiet-day offer usually fills 4 to 6 slots.", plural(k, "booking")),
+        "body": if k > 0 {
+            format!("Only {} so far. A quiet-day offer usually fills 4 to 6 slots.", plural(k, "booking"))
+        } else {
+            "Nothing booked yet. A quiet-day offer usually fills 4 to 6 slots.".to_string()
+        },
         "action": "campaign:quiet_day",
     }));
     let week: Vec<String> = (0..7).map(|i| (t + Duration::days(i)).format("%m-%d").to_string()).collect();

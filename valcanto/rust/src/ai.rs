@@ -57,7 +57,8 @@ fn fill(template: &str, values: &[(&str, String)]) -> String {
     for (key, value) in values {
         out = out.replace(&format!("{{{key}}}"), value);
     }
-    out
+    // "Northside Barber Co." at the end of a sentence would otherwise end in "..".
+    out.replace("..", ".")
 }
 
 fn normalise(text: &str) -> String {

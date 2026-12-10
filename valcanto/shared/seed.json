@@ -1667,6 +1667,15 @@
   },
   {
    "id": 113,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -20,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 114,
    "client_id": 19,
    "staff_id": 2,
    "service_id": 7,
@@ -1675,7 +1684,34 @@
    "status": "done"
   },
   {
-   "id": 114,
+   "id": 115,
+   "client_id": 10,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -20,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 116,
+   "client_id": 40,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -20,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 117,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 2,
+   "day": -20,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 118,
    "client_id": 26,
    "staff_id": 1,
    "service_id": 4,
@@ -1684,7 +1720,106 @@
    "status": "done"
   },
   {
-   "id": 115,
+   "id": 119,
+   "client_id": 7,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -20,
+   "time": "17:00",
+   "status": "done"
+  },
+  {
+   "id": 120,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -19,
+   "time": "10:45",
+   "status": "done"
+  },
+  {
+   "id": 121,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 1,
+   "day": -19,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 122,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -19,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 123,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -19,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 124,
+   "client_id": 1,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -19,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 125,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -19,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 126,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -19,
+   "time": "15:30",
+   "status": "done"
+  },
+  {
+   "id": 127,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -19,
+   "time": "16:00",
+   "status": "done"
+  },
+  {
+   "id": 128,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -18,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 129,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 5,
+   "day": -18,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 130,
    "client_id": 39,
    "staff_id": 3,
    "service_id": 2,
@@ -1693,7 +1828,34 @@
    "status": "done"
   },
   {
-   "id": 116,
+   "id": 131,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -18,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 132,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -18,
+   "time": "11:00",
+   "status": "done"
+  },
+  {
+   "id": 133,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -18,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 134,
    "client_id": 37,
    "staff_id": 1,
    "service_id": 1,
@@ -1702,7 +1864,34 @@
    "status": "done"
   },
   {
-   "id": 117,
+   "id": 135,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -18,
+   "time": "13:45",
+   "status": "done"
+  },
+  {
+   "id": 136,
+   "client_id": 4,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -18,
+   "time": "15:45",
+   "status": "done"
+  },
+  {
+   "id": 137,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -17,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 138,
    "client_id": 35,
    "staff_id": 4,
    "service_id": 7,
@@ -1711,7 +1900,52 @@
    "status": "done"
   },
   {
-   "id": 118,
+   "id": 139,
+   "client_id": 16,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -17,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 140,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -17,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 141,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 3,
+   "day": -17,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 142,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": -17,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 143,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -17,
+   "time": "13:00",
+   "status": "done"
+  },
+  {
+   "id": 144,
    "client_id": 32,
    "staff_id": 1,
    "service_id": 4,
@@ -1720,7 +1954,7 @@
    "status": "done"
   },
   {
-   "id": 119,
+   "id": 145,
    "client_id": 20,
    "staff_id": 1,
    "service_id": 1,
@@ -1729,7 +1963,169 @@
    "status": "done"
   },
   {
-   "id": 120,
+   "id": 146,
+   "client_id": 27,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -16,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 147,
+   "client_id": 21,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -16,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 148,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -16,
+   "time": "13:45",
+   "status": "done"
+  },
+  {
+   "id": 149,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -16,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 150,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -16,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 151,
+   "client_id": 2,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -16,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 152,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -15,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 153,
+   "client_id": 21,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -15,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 154,
+   "client_id": 27,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -15,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 155,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -15,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 156,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -15,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 157,
+   "client_id": 37,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -15,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 158,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 2,
+   "day": -15,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 159,
+   "client_id": 22,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -15,
+   "time": "15:15",
+   "status": "done"
+  },
+  {
+   "id": 160,
+   "client_id": 5,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -15,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 161,
+   "client_id": 2,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -14,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 162,
+   "client_id": 38,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -14,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 163,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 7,
+   "day": -14,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 164,
    "client_id": 13,
    "staff_id": 2,
    "service_id": 7,
@@ -1738,7 +2134,16 @@
    "status": "done"
   },
   {
-   "id": 121,
+   "id": 165,
+   "client_id": 40,
+   "staff_id": 4,
+   "service_id": 3,
+   "day": -14,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 166,
    "client_id": 34,
    "staff_id": 1,
    "service_id": 3,
@@ -1747,7 +2152,70 @@
    "status": "done"
   },
   {
-   "id": 122,
+   "id": 167,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -14,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 168,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 1,
+   "day": -14,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 169,
+   "client_id": 3,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -14,
+   "time": "14:30",
+   "status": "done"
+  },
+  {
+   "id": 170,
+   "client_id": 5,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -14,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 171,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -13,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 172,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -13,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 173,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -13,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 174,
    "client_id": 40,
    "staff_id": 4,
    "service_id": 7,
@@ -1756,7 +2224,70 @@
    "status": "done"
   },
   {
-   "id": 123,
+   "id": 175,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -13,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 176,
+   "client_id": 2,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -13,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 177,
+   "client_id": 7,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -13,
+   "time": "15:15",
+   "status": "done"
+  },
+  {
+   "id": 178,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -13,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 179,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -13,
+   "time": "16:45",
+   "status": "done"
+  },
+  {
+   "id": 180,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -12,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 181,
+   "client_id": 15,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -12,
+   "time": "11:00",
+   "status": "done"
+  },
+  {
+   "id": 182,
    "client_id": 9,
    "staff_id": 1,
    "service_id": 1,
@@ -1765,7 +2296,43 @@
    "status": "done"
   },
   {
-   "id": 124,
+   "id": 183,
+   "client_id": 1,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -12,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 184,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 7,
+   "day": -12,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 185,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 7,
+   "day": -12,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 186,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -11,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 187,
    "client_id": 10,
    "staff_id": 1,
    "service_id": 1,
@@ -1774,7 +2341,7 @@
    "status": "done"
   },
   {
-   "id": 125,
+   "id": 188,
    "client_id": 16,
    "staff_id": 2,
    "service_id": 7,
@@ -1783,7 +2350,7 @@
    "status": "done"
   },
   {
-   "id": 126,
+   "id": 189,
    "client_id": 17,
    "staff_id": 2,
    "service_id": 7,
@@ -1792,7 +2359,34 @@
    "status": "done"
   },
   {
-   "id": 127,
+   "id": 190,
+   "client_id": 3,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -11,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 191,
+   "client_id": 38,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": -11,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 192,
+   "client_id": 22,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -11,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 193,
    "client_id": 8,
    "staff_id": 2,
    "service_id": 7,
@@ -1801,7 +2395,70 @@
    "status": "done"
   },
   {
-   "id": 128,
+   "id": 194,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -11,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 195,
+   "client_id": 34,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -11,
+   "time": "15:15",
+   "status": "done"
+  },
+  {
+   "id": 196,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 1,
+   "day": -11,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 197,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -11,
+   "time": "17:15",
+   "status": "done"
+  },
+  {
+   "id": 198,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": -10,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 199,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -10,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 200,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -10,
+   "time": "10:45",
+   "status": "done"
+  },
+  {
+   "id": 201,
    "client_id": 27,
    "staff_id": 1,
    "service_id": 2,
@@ -1810,7 +2467,25 @@
    "status": "no_show"
   },
   {
-   "id": 129,
+   "id": 202,
+   "client_id": 38,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": -10,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 203,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -10,
+   "time": "12:30",
+   "status": "done"
+  },
+  {
+   "id": 204,
    "client_id": 28,
    "staff_id": 4,
    "service_id": 2,
@@ -1819,7 +2494,16 @@
    "status": "done"
   },
   {
-   "id": 130,
+   "id": 205,
+   "client_id": 31,
+   "staff_id": 4,
+   "service_id": 2,
+   "day": -10,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 206,
    "client_id": 14,
    "staff_id": 2,
    "service_id": 7,
@@ -1828,7 +2512,7 @@
    "status": "done"
   },
   {
-   "id": 131,
+   "id": 207,
    "client_id": 41,
    "staff_id": 4,
    "service_id": 7,
@@ -1837,7 +2521,16 @@
    "status": "done"
   },
   {
-   "id": 132,
+   "id": 208,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -9,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 209,
    "client_id": 29,
    "staff_id": 1,
    "service_id": 2,
@@ -1846,7 +2539,16 @@
    "status": "done"
   },
   {
-   "id": 133,
+   "id": 210,
+   "client_id": 29,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -9,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 211,
    "client_id": 4,
    "staff_id": 1,
    "service_id": 5,
@@ -1855,7 +2557,25 @@
    "status": "done"
   },
   {
-   "id": 134,
+   "id": 212,
+   "client_id": 31,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -9,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 213,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 7,
+   "day": -9,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 214,
    "client_id": 25,
    "staff_id": 3,
    "service_id": 4,
@@ -1864,7 +2584,106 @@
    "status": "done"
   },
   {
-   "id": 135,
+   "id": 215,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -9,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 216,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -9,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 217,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -9,
+   "time": "15:45",
+   "status": "done"
+  },
+  {
+   "id": 218,
+   "client_id": 37,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -9,
+   "time": "16:30",
+   "status": "done"
+  },
+  {
+   "id": 219,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -8,
+   "time": "09:45",
+   "status": "done"
+  },
+  {
+   "id": 220,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -8,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 221,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -8,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 222,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 7,
+   "day": -8,
+   "time": "14:30",
+   "status": "done"
+  },
+  {
+   "id": 223,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 3,
+   "day": -8,
+   "time": "16:45",
+   "status": "done"
+  },
+  {
+   "id": 224,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -7,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 225,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -7,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 226,
    "client_id": 38,
    "staff_id": 4,
    "service_id": 2,
@@ -1873,7 +2692,88 @@
    "status": "done"
   },
   {
-   "id": 136,
+   "id": 227,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -7,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 228,
+   "client_id": 1,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -7,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 229,
+   "client_id": 21,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -7,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 230,
+   "client_id": 28,
+   "staff_id": 4,
+   "service_id": 3,
+   "day": -7,
+   "time": "17:15",
+   "status": "done"
+  },
+  {
+   "id": 231,
+   "client_id": 1,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -6,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 232,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -6,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 233,
+   "client_id": 15,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -6,
+   "time": "11:00",
+   "status": "done"
+  },
+  {
+   "id": 234,
+   "client_id": 28,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -6,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 235,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -6,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 236,
    "client_id": 23,
    "staff_id": 1,
    "service_id": 1,
@@ -1882,7 +2782,43 @@
    "status": "no_show"
   },
   {
-   "id": 137,
+   "id": 237,
+   "client_id": 40,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -6,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 238,
+   "client_id": 37,
+   "staff_id": 1,
+   "service_id": 7,
+   "day": -6,
+   "time": "15:15",
+   "status": "done"
+  },
+  {
+   "id": 239,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -6,
+   "time": "15:30",
+   "status": "done"
+  },
+  {
+   "id": 240,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -6,
+   "time": "16:00",
+   "status": "done"
+  },
+  {
+   "id": 241,
    "client_id": 22,
    "staff_id": 3,
    "service_id": 5,
@@ -1891,7 +2827,97 @@
    "status": "done"
   },
   {
-   "id": 138,
+   "id": 242,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 1,
+   "day": -5,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 243,
+   "client_id": 21,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -5,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 244,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -5,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 245,
+   "client_id": 27,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -5,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 246,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -5,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 247,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -5,
+   "time": "15:45",
+   "status": "done"
+  },
+  {
+   "id": 248,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -5,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 249,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -5,
+   "time": "17:00",
+   "status": "done"
+  },
+  {
+   "id": 250,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -4,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 251,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -4,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 252,
    "client_id": 39,
    "staff_id": 3,
    "service_id": 2,
@@ -1900,7 +2926,34 @@
    "status": "done"
   },
   {
-   "id": 139,
+   "id": 253,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -4,
+   "time": "10:30",
+   "status": "done"
+  },
+  {
+   "id": 254,
+   "client_id": 28,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -4,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 255,
+   "client_id": 29,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -4,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 256,
    "client_id": 31,
    "staff_id": 4,
    "service_id": 2,
@@ -1909,7 +2962,124 @@
    "status": "done"
   },
   {
-   "id": 140,
+   "id": 257,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -3,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 258,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -3,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 259,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -3,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 260,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -3,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 261,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -3,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 262,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -3,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 263,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 5,
+   "day": -3,
+   "time": "16:45",
+   "status": "done"
+  },
+  {
+   "id": 264,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -3,
+   "time": "17:30",
+   "status": "done"
+  },
+  {
+   "id": 265,
+   "client_id": 16,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -2,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 266,
+   "client_id": 5,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -2,
+   "time": "10:45",
+   "status": "done"
+  },
+  {
+   "id": 267,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -2,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 268,
+   "client_id": 10,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -2,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 269,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -2,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 270,
    "client_id": 1,
    "staff_id": 2,
    "service_id": 7,
@@ -1918,7 +3088,70 @@
    "status": "done"
   },
   {
-   "id": 141,
+   "id": 271,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": -1,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 272,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -1,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 273,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -1,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 274,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -1,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 275,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 7,
+   "day": -1,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 276,
+   "client_id": 29,
+   "staff_id": 1,
+   "service_id": 7,
+   "day": -1,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 277,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -1,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 278,
    "client_id": 13,
    "staff_id": 2,
    "service_id": 7,
@@ -1927,79 +3160,97 @@
    "status": "done"
   },
   {
-   "id": 142,
+   "id": 279,
+   "client_id": 27,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -1,
+   "time": "16:30",
+   "status": "done"
+  },
+  {
+   "id": 280,
    "client_id": 19,
    "staff_id": 2,
-   "service_id": 2,
+   "service_id": 3,
    "day": 0,
-   "time": "09:00",
+   "time": "10:15",
    "status": "booked"
   },
   {
-   "id": 143,
-   "client_id": 28,
-   "staff_id": 4,
-   "service_id": 1,
-   "day": 0,
-   "time": "09:45",
-   "status": "booked"
-  },
-  {
-   "id": 144,
-   "client_id": 6,
-   "staff_id": 1,
-   "service_id": 1,
-   "day": 0,
-   "time": "10:45",
-   "status": "booked"
-  },
-  {
-   "id": 145,
+   "id": 281,
    "client_id": 26,
    "staff_id": 1,
-   "service_id": 2,
+   "service_id": 1,
+   "day": 0,
+   "time": "11:00",
+   "status": "booked"
+  },
+  {
+   "id": 282,
+   "client_id": 40,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": 0,
+   "time": "11:15",
+   "status": "booked"
+  },
+  {
+   "id": 283,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": 0,
+   "time": "12:00",
+   "status": "booked"
+  },
+  {
+   "id": 284,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": 0,
+   "time": "12:15",
+   "status": "booked"
+  },
+  {
+   "id": 285,
+   "client_id": 31,
+   "staff_id": 4,
+   "service_id": 4,
    "day": 0,
    "time": "12:30",
    "status": "booked"
   },
   {
-   "id": 146,
-   "client_id": 20,
-   "staff_id": 1,
-   "service_id": 2,
-   "day": 0,
-   "time": "13:30",
-   "status": "booked"
-  },
-  {
-   "id": 147,
-   "client_id": 24,
-   "staff_id": 4,
-   "service_id": 1,
-   "day": 0,
-   "time": "14:45",
-   "status": "booked"
-  },
-  {
-   "id": 148,
-   "client_id": 12,
+   "id": 286,
+   "client_id": 17,
    "staff_id": 2,
    "service_id": 4,
    "day": 0,
-   "time": "17:00",
+   "time": "14:15",
    "status": "booked"
   },
   {
-   "id": 149,
+   "id": 287,
    "client_id": 23,
    "staff_id": 1,
-   "service_id": 3,
+   "service_id": 2,
    "day": 0,
-   "time": "17:00",
+   "time": "15:45",
    "status": "booked"
   },
   {
-   "id": 150,
+   "id": 288,
+   "client_id": 30,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": 0,
+   "time": "16:15",
+   "status": "booked"
+  },
+  {
+   "id": 289,
    "client_id": 11,
    "staff_id": 1,
    "service_id": 2,
@@ -2008,7 +3259,7 @@
    "status": "booked"
   },
   {
-   "id": 151,
+   "id": 290,
    "client_id": 9,
    "staff_id": 1,
    "service_id": 1,
@@ -2017,7 +3268,7 @@
    "status": "booked"
   },
   {
-   "id": 152,
+   "id": 291,
    "client_id": 21,
    "staff_id": 2,
    "service_id": 7,
@@ -2026,7 +3277,7 @@
    "status": "booked"
   },
   {
-   "id": 153,
+   "id": 292,
    "client_id": 2,
    "staff_id": 2,
    "service_id": 2,
@@ -2035,7 +3286,7 @@
    "status": "booked"
   },
   {
-   "id": 154,
+   "id": 293,
    "client_id": 10,
    "staff_id": 1,
    "service_id": 1,
@@ -2044,7 +3295,7 @@
    "status": "booked"
   },
   {
-   "id": 155,
+   "id": 294,
    "client_id": 32,
    "staff_id": 1,
    "service_id": 2,
@@ -2053,7 +3304,7 @@
    "status": "booked"
   },
   {
-   "id": 156,
+   "id": 295,
    "client_id": 25,
    "staff_id": 3,
    "service_id": 4,
@@ -2062,7 +3313,7 @@
    "status": "booked"
   },
   {
-   "id": 157,
+   "id": 296,
    "client_id": 33,
    "staff_id": 3,
    "service_id": 2,
@@ -2071,7 +3322,7 @@
    "status": "booked"
   },
   {
-   "id": 158,
+   "id": 297,
    "client_id": 8,
    "staff_id": 2,
    "service_id": 7,
@@ -2080,7 +3331,7 @@
    "status": "booked"
   },
   {
-   "id": 159,
+   "id": 298,
    "client_id": 39,
    "staff_id": 3,
    "service_id": 2,
@@ -2089,7 +3340,7 @@
    "status": "booked"
   },
   {
-   "id": 160,
+   "id": 299,
    "client_id": 5,
    "staff_id": 2,
    "service_id": 2,
@@ -2098,7 +3349,7 @@
    "status": "booked"
   },
   {
-   "id": 161,
+   "id": 300,
    "client_id": 15,
    "staff_id": 1,
    "service_id": 1,
@@ -2107,7 +3358,7 @@
    "status": "booked"
   },
   {
-   "id": 162,
+   "id": 301,
    "client_id": 41,
    "staff_id": 4,
    "service_id": 7,
@@ -2116,7 +3367,7 @@
    "status": "booked"
   },
   {
-   "id": 163,
+   "id": 302,
    "client_id": 35,
    "staff_id": 4,
    "service_id": 7,
@@ -2125,7 +3376,7 @@
    "status": "booked"
   },
   {
-   "id": 164,
+   "id": 303,
    "client_id": 3,
    "staff_id": 1,
    "service_id": 1,
@@ -2134,7 +3385,7 @@
    "status": "booked"
   },
   {
-   "id": 165,
+   "id": 304,
    "client_id": 4,
    "staff_id": 1,
    "service_id": 5,
@@ -2143,7 +3394,7 @@
    "status": "booked"
   },
   {
-   "id": 166,
+   "id": 305,
    "client_id": 13,
    "staff_id": 2,
    "service_id": 7,
@@ -2152,7 +3403,7 @@
    "status": "booked"
   },
   {
-   "id": 167,
+   "id": 306,
    "client_id": 34,
    "staff_id": 1,
    "service_id": 3,
@@ -2161,7 +3412,7 @@
    "status": "booked"
   },
   {
-   "id": 168,
+   "id": 307,
    "client_id": 7,
    "staff_id": 1,
    "service_id": 5,

@@ -12,7 +12,8 @@ DAY_NAMES = [d.lower() for d in logic.WEEKDAYS]
 def fill(template: str, values: dict) -> str:
     for key, value in values.items():
         template = template.replace("{" + key + "}", str(value))
-    return template
+    # "Northside Barber Co." at the end of a sentence would otherwise end in "..".
+    return template.replace("..", ".")
 
 
 def normalise(text: str) -> str:

@@ -28,7 +28,9 @@ class Store:
         self.db = sqlite3.connect(path, check_same_thread=False)
         self.db.row_factory = sqlite3.Row
         self.db.executescript(SCHEMA)
-        self.lock = threading.Lock()
+        # One connection shared across uvicorn's worker threads, so every read and
+        # write goes through the lock. Unlocked reads raced and dropped sessions.
+        self.lock = threading.RLock()
 
     def create_user(self, name: str, email: str, password: str, workspace: dict) -> dict | None:
         with self.lock:
@@ -43,12 +45,14 @@ class Store:
             return self._user(uid)
 
     def user_by_email(self, email: str) -> dict | None:
-        row = self.db.execute("SELECT * FROM users WHERE email = ?", (email,)).fetchone()
-        return dict(row) if row else None
+        with self.lock:
+            row = self.db.execute("SELECT * FROM users WHERE email = ?", (email,)).fetchone()
+            return dict(row) if row else None
 
     def _user(self, uid: int) -> dict | None:
-        row = self.db.execute("SELECT * FROM users WHERE id = ?", (uid,)).fetchone()
-        return dict(row) if row else None
+        with self.lock:
+            row = self.db.execute("SELECT * FROM users WHERE id = ?", (uid,)).fetchone()
+            return dict(row) if row else None
 
     def set_plan(self, uid: int, plan: str) -> None:
         with self.lock:
@@ -66,14 +70,16 @@ class Store:
             self.db.commit()
 
     def user_for_session(self, token: str) -> dict | None:
-        row = self.db.execute(
-            "SELECT users.* FROM sessions JOIN users ON users.id = sessions.user_id WHERE token = ?",
-            (token,)).fetchone()
-        return dict(row) if row else None
+        with self.lock:
+            row = self.db.execute(
+                "SELECT users.* FROM sessions JOIN users ON users.id = sessions.user_id WHERE token = ?",
+                (token,)).fetchone()
+            return dict(row) if row else None
 
     def load(self, uid: int) -> dict:
-        row = self.db.execute("SELECT data FROM workspaces WHERE user_id = ?", (uid,)).fetchone()
-        return json.loads(row["data"])
+        with self.lock:
+            row = self.db.execute("SELECT data FROM workspaces WHERE user_id = ?", (uid,)).fetchone()
+            return json.loads(row["data"])
 
     def save(self, uid: int, ws: dict) -> None:
         with self.lock:

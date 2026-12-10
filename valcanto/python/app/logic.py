@@ -249,7 +249,8 @@ def dashboard(ws: dict) -> dict:
                             "action": "campaign:winback"})
     qday, k = quietest_day(ws)
     suggestions.append({"id": "quiet", "title": f"Fill {WEEKDAYS[qday.weekday()]}'s empty chairs",
-                        "body": f"Only {plural(k, 'booking')} so far. A quiet-day offer usually fills 4 to 6 slots.",
+                        "body": (f"Only {plural(k, 'booking')} so far." if k else "Nothing booked yet.")
+                        + " A quiet-day offer usually fills 4 to 6 slots.",
                         "action": "campaign:quiet_day"})
     week = {(t + dt.timedelta(days=i)).strftime("%m-%d") for i in range(7)}
     bdays = sum(1 for c in ws["clients"] if c.get("birthday") in week)

@@ -148,6 +148,17 @@ for i in range(42):
                 bookings.append({"id": bid, "client_id": cid, "staff_id": pref, "service_id": svc,
                                  "day": nxt, "time": f"{s // 60:02d}:{s % 60:02d}", "status": "booked"})
 
+# walk-ins and extra visits over the last three weeks, so the diary looks like a busy shop
+for day in range(-20, 0):
+    for cid in rng.sample([c for c in range(1, 43) if c % 6 != 0], rng.randint(5, 9)):
+        c = clients[cid - 1]
+        svc = rng.choice([1, 1, 2, 4, 4, 3, 5, 7])
+        s = place(day, c["preferred_staff"], services[svc - 1]["duration"])
+        if s is not None:
+            bid += 1
+            bookings.append({"id": bid, "client_id": cid, "staff_id": c["preferred_staff"], "service_id": svc,
+                             "day": day, "time": f"{s // 60:02d}:{s % 60:02d}", "status": "done"})
+
 # make sure today is busy
 for cid in rng.sample(range(1, 43), 14):
     c = clients[cid - 1]

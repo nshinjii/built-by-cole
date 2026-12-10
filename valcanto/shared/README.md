@@ -42,9 +42,12 @@ Lists are sorted by name.
 - `suggestions` in this order, each only when it applies:
   1. `inbox`: unread conversations n>0. Title `Reply to {n} message(s)`. Body `{A} and {B} are waiting. VALCANTO has replies ready.` (first two unread client first names, newest first; with one name, `{A} is waiting.`). action `inbox`.
   2. `winback`: overdue_count>0. Title `Win back {n} client(s)`. Body `They're past their usual visit. Send them a "We miss you" offer?` action `campaign:winback`.
-  3. `quiet`: quietest day over today+1..today+7 (fewest non-cancelled bookings, earliest on ties). Title `Fill {Weekday}'s empty chairs`. Body `Only {k} booking(s) so far. A quiet-day offer usually fills 4 to 6 slots.` action `campaign:quiet_day`.
+  3. `quiet`: quietest day over today+1..today+7 (fewest non-cancelled bookings, earliest on ties). Title `Fill {Weekday}'s empty chairs`. Body `Only {k} booking(s) so far. A quiet-day offer usually fills 4 to 6 slots.` (with k = 0 the first sentence is `Nothing booked yet.`) action `campaign:quiet_day`.
   4. `birthdays`: clients whose birthday (MM-DD) falls in today .. today+6, n>0. Title `{n} birthday(s) this week`. Body `Turn on Birthday treat to send 20% off automatically.` action `automations`.
 - `activity`: latest 8 entries, newest first, `{at, text}`.
+
+## AI: filling templates
+After filling a template's placeholders, every `..` becomes `.` (one pass, left to right).
 
 ## AI: replies
 1. Text = last message from the client in the conversation (lower-cased).
