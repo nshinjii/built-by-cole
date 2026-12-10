@@ -1,5 +1,5 @@
 /* Built by Cole - byco.dev
-   Dark, Apple-style: true black, graphite tiles, one purple accent, bricks as the signature. Tokens live in :root. */
+   Dark, Apple-style: true black, graphite tiles, one purple accent. Tokens live in :root. */
 
 :root {
   --bg: #000;
@@ -636,34 +636,6 @@ footer {
   font-size: 0.78rem;
   color: var(--dim);
   letter-spacing: 0;
-}
-.brickmark {
-  position: relative;
-  margin: clamp(30px, 5vw, 60px) 0 clamp(10px, 2vw, 20px);
-}
-.brickmark canvas {
-  width: 100%;
-  height: auto;
-  touch-action: pan-y;
-}
-.bm-hint {
-  position: absolute;
-  right: 0;
-  bottom: -26px;
-  font-family: var(--body);
-  font-size: 0.72rem;
-  color: var(--dim);
-  letter-spacing: 0;
-  opacity: 0;
-  transition: opacity 0.8s 2.2s;
-}
-.bm-ready .bm-hint {
-  opacity: 1;
-}
-@media (pointer: coarse) {
-  .bm-hint {
-    display: none;
-  }
 }
 .hero-grid {
   display: grid;
@@ -2824,9 +2796,6 @@ details[open] summary i::after {
 .hero-copy .hero-sub {
   max-width: 34ch;
   margin-top: 26px;
-}
-.hero .brickmark {
-  margin: 0 0 clamp(48px, 7vw, 96px);
 }
 
 .quick {
