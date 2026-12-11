@@ -2858,3 +2858,40 @@ details[open] summary i::after {
     font-size: 0.95rem;
   }
 }
+
+/* client review under the work */
+.review {
+  margin: 24px 0 0;
+  padding: clamp(28px, 4vw, 44px);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  text-align: center;
+}
+.review .stars {
+  color: #ffc53d;
+  font-size: 1.25rem;
+  letter-spacing: 0.15em;
+}
+.review blockquote p {
+  margin: 12px auto 16px;
+  font-family: var(--display);
+  font-size: clamp(1.6rem, 1.1rem + 2vw, 2.6rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--ink);
+}
+.review figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 10px;
+  color: var(--muted);
+  font-size: var(--step-s);
+}
+.review figcaption b {
+  color: var(--ink);
+}
+.review figcaption a {
+  color: var(--muted);
+}
