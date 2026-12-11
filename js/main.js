@@ -4,7 +4,7 @@
 document.documentElement.classList.add("js");
 (() => {
   const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const FORM_ENDPOINT = "https://formsubmit.co/ajax/nshinjicontact@protonmail.com";
+  const FORM_ENDPOINT = "https://formsubmit.co/ajax/04666eea159b1810511784de5df073ad";
 
   // Plans. All prices are in GBP - change them here and the cards update.
   // Yearly is the setup plus 10 months, so paying yearly gets 2 months free.
@@ -339,7 +339,7 @@ document.documentElement.classList.add("js");
   }
 
   // Quote forms. The homepage has a short one, the contact page has the full one.
-  // Both go through FormSubmit and land in my inbox.
+  // Both go through FormSubmit (using my alias, not the raw address) and land in my inbox.
   const checks = {
     name: (v) => (v.trim() ? "" : "Add your name so I know who to reply to."),
     email: (v) =>
