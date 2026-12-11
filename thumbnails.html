@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formsubmit.co https://abacus.jasoncameron.dev; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://api.web3forms.com https://abacus.jasoncameron.dev; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Thumbnails for YouTube, TikTok &amp; Instagram · Byco</title>
@@ -816,7 +816,8 @@ footer{padding-top:64px}
 document.body.classList.remove('no-js');
 (()=>{
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const FORM_ENDPOINT = 'https://formsubmit.co/ajax/04666eea159b1810511784de5df073ad';
+const FORM_ENDPOINT = 'https://api.web3forms.com/submit';
+const FORM_KEY = 'f721d4f0-b55e-42cb-87f1-982c13390e7b'; // Web3Forms access key, safe to be public
 
 // prices are in dollars, pounds get worked out from them
 const PACKS = [
@@ -919,7 +920,9 @@ form.addEventListener('submit',async e=>{
   const fd=new FormData(form); fd.delete('platforms'); fd.set('platforms',plats.join(', ')); fd.set('currency',cur.toUpperCase());
   const btn=form.querySelector('[type=submit]'); btn.disabled=true; btn.firstChild.textContent='Sending… ';
   try{
-    const r=await fetch(FORM_ENDPOINT,{method:'POST',body:fd,headers:{Accept:'application/json'}});
+    const send=new FormData(); for(const [k,v] of fd) if(!['_gotcha','_subject'].includes(k)) send.append(k,v);
+    send.set('access_key',FORM_KEY); send.set('subject',fd.get('_subject')||'Thumbnail order'); send.set('from_name','byco.dev');
+    const r=await fetch(FORM_ENDPOINT,{method:'POST',body:send,headers:{Accept:'application/json'}});
     const data=await r.json().catch(()=>({}));
     if(!r.ok||String(data.success)!=='true') throw 0;
     form.hidden=true; const d=document.getElementById('done'); d.hidden=false; d.focus();
