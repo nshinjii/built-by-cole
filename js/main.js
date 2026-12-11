@@ -12,7 +12,6 @@ document.documentElement.classList.add("js");
     {
       name: "Starter",
       size: "One page",
-      bricks: 1,
       mo: 15,
       setup: 149,
       once: 299,
@@ -31,7 +30,6 @@ document.documentElement.classList.add("js");
     {
       name: "Business",
       size: "Up to 5 pages",
-      bricks: 4,
       mo: 29,
       setup: 249,
       once: 539,
@@ -52,7 +50,6 @@ document.documentElement.classList.add("js");
     {
       name: "Pro",
       size: "Up to 10 pages",
-      bricks: 8,
       mo: 49,
       setup: 399,
       once: 889,
@@ -232,20 +229,6 @@ document.documentElement.classList.add("js");
   })();
 
   // Plan cards (prices page) and the short summary list (homepage)
-  function tower(n) {
-    const rows = n === 1 ? [1] : n === 4 ? [2, 2] : [3, 3, 2];
-    let html = "";
-    rows.forEach((count, row) => {
-      html += '<div class="row">';
-      for (let i = 0; i < count; i++) {
-        const shade = ["", "b2", "b3"][(row + i) % 3];
-        html += `<span class="lb ${shade}" style="animation-delay:${(row * count + i) * 70}ms"></span>`;
-      }
-      html += "</div>";
-    });
-    return html;
-  }
-
   function card(p, i) {
     let price, note;
     let save = "";
@@ -266,7 +249,6 @@ document.documentElement.classList.add("js");
       ${p.hot ? '<span class="badge">My pick</span>' : ""}
       <div class="plan-top">
         <div><h3>${p.name}</h3><span class="muted small">${p.size}</span></div>
-        <div class="tower" aria-hidden="true">${tower(p.bricks)}</div>
       </div>
       <p class="who">${p.who}</p>
       <div class="price">${price}<p class="note">${note}</p>${save}</div>
@@ -584,28 +566,6 @@ document.documentElement.classList.add("js");
       }
       typed.textContent = words[w].slice(0, Math.max(0, Math.min(c, words[w].length)));
     }, 110);
-  }
-
-  // Brick wall on the about card
-  const wall = document.getElementById("bricks");
-  if (wall) {
-    const pattern = "010010011010011010010110010110010010";
-    wall.innerHTML = "<i></i>".repeat(pattern.length);
-    const bricks = [...wall.children];
-    const fill = () =>
-      bricks.forEach((b, i) =>
-        setTimeout(() => pattern[i] === "1" && b.classList.add("on"), RM ? 0 : i * 40),
-      );
-    const watch = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting) {
-          watch.disconnect();
-          fill();
-        }
-      },
-      { threshold: 0.4 },
-    );
-    watch.observe(wall);
   }
 
   render();
