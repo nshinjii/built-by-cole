@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 9 35 44">
+  <!-- the B from the logo, cut through the middle with the top half pushed right -->
+  <clipPath id="top"><path d="M0 0H64V25.4L0 34.6Z"/></clipPath>
+  <clipPath id="bottom"><path d="M0 36.4L64 27.2V64H0Z"/></clipPath>
+  <path id="b" fill-rule="evenodd" clip-path="url(#top)" transform="translate(2.2 0)"
+    d="M16 10H33C41 10 45.5 14 45.5 20.5 45.5 24.8 43.3 27.8 39.8 29.2 44.6 30.4 48 34.2 48 39.6 48 47 42.8 52 34 52H16Z
+       M24.5 17V26.4H32C35.2 26.4 37 24.7 37 21.7 37 18.7 35.2 17 32 17Z
+       M24.5 33V45H33C37.2 45 39.4 42.9 39.4 39 39.4 35.1 37.2 33 33 33Z"/>
+  <path fill-rule="evenodd" clip-path="url(#bottom)"
+    d="M16 10H33C41 10 45.5 14 45.5 20.5 45.5 24.8 43.3 27.8 39.8 29.2 44.6 30.4 48 34.2 48 39.6 48 47 42.8 52 34 52H16Z
+       M24.5 17V26.4H32C35.2 26.4 37 24.7 37 21.7 37 18.7 35.2 17 32 17Z
+       M24.5 33V45H33C37.2 45 39.4 42.9 39.4 39 39.4 35.1 37.2 33 33 33Z"/>
+</svg>

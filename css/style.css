@@ -296,12 +296,12 @@ footer {
   white-space: nowrap;
   flex-shrink: 0;
 }
-.mark svg {
-  /* the sliced B stands in for the B of Byco */
-  height: 0.84em;
-  width: auto;
-  flex: none;
-  margin-right: -0.02em;
+.mark i {
+  width: 0.68em;
+  height: 0.86em;
+  background: currentColor;
+  -webkit-mask: url(/img/b.svg) center / contain no-repeat;
+  mask: url(/img/b.svg) center / contain no-repeat;
 }
 #nav-links {
   display: flex;
@@ -2685,9 +2685,7 @@ details[open] summary i::after {
   }
 }
 
-/* ---------------------------------------------------------------
-   Multi-page bits
-   --------------------------------------------------------------- */
+/* inner pages */
 
 /* the page you're on */
 #nav-links a[aria-current="page"] {
@@ -2695,7 +2693,7 @@ details[open] summary i::after {
   background: var(--surface-3);
 }
 
-/* first section on every inner page holds the page's h1 */
+/* first section on inner pages */
 .sec.first {
   padding-top: clamp(40px, 6vw, 80px);
 }
@@ -2752,7 +2750,7 @@ details[open] summary i::after {
   font-size: 1.6rem;
 }
 
-/* once a form is sent, swap it for the thank-you message */
+/* sent forms */
 .quote-form.sent > :not(.done) {
   display: none;
 }
@@ -2838,18 +2836,18 @@ details[open] summary i::after {
   gap: 10px;
 }
 
-/* footer gets a second row for contact details */
+/* footer contact row */
 .foot-contact {
   margin-top: 20px;
 }
 
-/* phone bar now has quote, call and WhatsApp */
+/* phone bar: quote, call and WhatsApp */
 .mbar .btn-q {
   width: 50px;
   padding: 0;
 }
 
-/* small phones: WhatsApp and call side by side */
+/* small phones */
 @media (max-width: 560px) {
   .hero-acts .btn {
     flex: 1 1 0;
@@ -2857,4 +2855,41 @@ details[open] summary i::after {
     padding: 0 12px;
     font-size: 0.95rem;
   }
+}
+
+/* review */
+.review {
+  margin: 24px 0 0;
+  padding: clamp(28px, 4vw, 44px);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  text-align: center;
+}
+.review .stars {
+  color: #ffc53d;
+  font-size: 1.25rem;
+  letter-spacing: 0.15em;
+}
+.review blockquote p {
+  margin: 12px auto 16px;
+  font-family: var(--display);
+  font-size: clamp(1.6rem, 1.1rem + 2vw, 2.6rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--ink);
+}
+.review figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 10px;
+  color: var(--muted);
+  font-size: var(--step-s);
+}
+.review figcaption b {
+  color: var(--ink);
+}
+.review figcaption a {
+  color: var(--muted);
 }

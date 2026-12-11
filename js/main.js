@@ -7,15 +7,16 @@ document.documentElement.classList.add("js");
   const FORM_ENDPOINT = "https://formsubmit.co/ajax/nshinjicontact@protonmail.com";
 
   // Plans. All prices are in GBP - change them here and the cards update.
+  // Yearly is the setup plus 10 months, so paying yearly gets 2 months free.
   const PLANS = [
     {
       name: "Starter",
       size: "One page",
       bricks: 1,
-      mo: 12,
-      setup: 99,
-      once: 219,
-      renew: 99,
+      mo: 15,
+      setup: 149,
+      once: 299,
+      renew: 150,
       days: 3,
       rev: 2,
       hrs: 1,
@@ -31,10 +32,10 @@ document.documentElement.classList.add("js");
       name: "Business",
       size: "Up to 5 pages",
       bricks: 4,
-      mo: 23,
-      setup: 149,
-      once: 389,
-      renew: 199,
+      mo: 29,
+      setup: 249,
+      once: 539,
+      renew: 290,
       days: 10,
       rev: 2,
       hrs: 2,
@@ -52,10 +53,10 @@ document.documentElement.classList.add("js");
       name: "Pro",
       size: "Up to 10 pages",
       bricks: 8,
-      mo: 44,
-      setup: 249,
-      once: 719,
-      renew: 399,
+      mo: 49,
+      setup: 399,
+      once: 889,
+      renew: 490,
       days: 18,
       rev: 3,
       hrs: 4,
@@ -256,7 +257,7 @@ document.documentElement.classList.add("js");
       price = `<p class="big"><span class="num">${gbp(p.once)}</span><span class="per">/year</span></p>`;
       note = `build + 1 year of upkeep · then ${gbp(p.renew)}/yr`;
       const saving = p.setup + 12 * p.mo - p.once;
-      if (saving > 0) save = `<span class="save">Save ${gbp(saving)} vs monthly</span>`;
+      if (saving > 0) save = `<span class="save">2 months free · save ${gbp(saving)}</span>`;
     }
 
     const link = `/contact.html?need=${encodeURIComponent(p.name)}&pay=${state.pay}`;
