@@ -20,8 +20,9 @@
 a{color:var(--accent-text);text-underline-offset:.2em}:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
 header{border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;max-width:1160px;gap:16px}
-.mark{font-weight:700;font-size:1.375rem;letter-spacing:-.025em;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:0;min-height:44px}
-.mark i{width:.68em;height:.86em;background:currentColor;-webkit-mask:url(/img/b.svg) center/contain no-repeat;mask:url(/img/b.svg) center/contain no-repeat}
+.mark{font-weight:700;font-size:1.375rem;letter-spacing:-.025em;text-decoration:none;color:var(--ink);display:inline-block;position:relative;line-height:44px}
+.mark::first-letter{color:transparent}
+.mark::before{content:"";position:absolute;left:0;top:50%;transform:translateY(-56%);width:.68em;height:.86em;background:currentColor;-webkit-mask:url(/img/b.svg) center/contain no-repeat;mask:url(/img/b.svg) center/contain no-repeat}
 .back{color:var(--muted);text-decoration:none;font-weight:500;min-height:44px;display:inline-flex;align-items:center}.back:hover{color:var(--ink)}
 main{padding:clamp(48px,7vw,96px) 0}
 h1{font-size:clamp(2.4rem,1.4rem + 4vw,4rem);font-weight:600;letter-spacing:-.025em;line-height:.95;margin:0}
@@ -35,7 +36,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 32px;font-size:.9375rem}f
 <script>try{var t=localStorage.getItem('nshinji-theme');if(t==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
 </head>
 <body>
-<header><div class="wrap"><a class="mark" href="/" aria-label="Byco, home"><i></i>yco</a><a class="back" href="/">← Back to site</a></div></header>
+<header><div class="wrap"><a class="mark" href="/" aria-label="Byco, home">Byco</a><a class="back" href="/">← Back to site</a></div></header>
 <main class="wrap">
 <h1>Privacy policy</h1>
 <p class="upd">Last updated 22 November 2026</p>

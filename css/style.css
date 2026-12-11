@@ -286,8 +286,8 @@ footer {
   height: var(--nav-h);
 }
 .mark {
-  display: inline-flex;
-  align-items: center;
+  position: relative;
+  display: inline-block;
   font-family: var(--display);
   font-weight: 700;
   font-size: 1.25rem;
@@ -296,7 +296,16 @@ footer {
   white-space: nowrap;
   flex-shrink: 0;
 }
-.mark i {
+/* the real B stays in the text for Google and screen readers, the logo B is drawn over it */
+.mark::first-letter {
+  color: transparent;
+}
+.mark::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-56%);
   width: 0.68em;
   height: 0.86em;
   background: currentColor;
