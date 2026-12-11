@@ -1,0 +1,3672 @@
+{
+ "business": {
+  "name": "Northside Barber Co.",
+  "type": "Barbershop",
+  "tagline": "Sharp cuts, no waiting around.",
+  "tone": "friendly",
+  "phone": "0113 496 0721",
+  "address": "14 Call Lane, Leeds LS1 6DT",
+  "booking_link": "valcanto.app/book/northside",
+  "hours": [
+   {
+    "day": "Mon",
+    "open": "09:00",
+    "close": "19:00"
+   },
+   {
+    "day": "Tue",
+    "open": "09:00",
+    "close": "19:00"
+   },
+   {
+    "day": "Wed",
+    "open": "09:00",
+    "close": "19:00"
+   },
+   {
+    "day": "Thu",
+    "open": "09:00",
+    "close": "20:00"
+   },
+   {
+    "day": "Fri",
+    "open": "09:00",
+    "close": "20:00"
+   },
+   {
+    "day": "Sat",
+    "open": "08:00",
+    "close": "17:00"
+   },
+   {
+    "day": "Sun",
+    "open": "10:00",
+    "close": "16:00"
+   }
+  ]
+ },
+ "staff": [
+  {
+   "id": 1,
+   "name": "Marcus Reid",
+   "role": "Owner & barber",
+   "color": "#E5484D"
+  },
+  {
+   "id": 2,
+   "name": "Jade Okafor",
+   "role": "Senior stylist",
+   "color": "#3E63DD"
+  },
+  {
+   "id": 3,
+   "name": "Tom Hartley",
+   "role": "Barber",
+   "color": "#30A46C"
+  },
+  {
+   "id": 4,
+   "name": "Priya Shah",
+   "role": "Stylist",
+   "color": "#F5A524"
+  }
+ ],
+ "services": [
+  {
+   "id": 1,
+   "name": "Skin fade",
+   "duration": 45,
+   "price": 24
+  },
+  {
+   "id": 2,
+   "name": "Classic cut",
+   "duration": 30,
+   "price": 20
+  },
+  {
+   "id": 3,
+   "name": "Beard trim & shape",
+   "duration": 30,
+   "price": 12
+  },
+  {
+   "id": 4,
+   "name": "Cut & beard",
+   "duration": 60,
+   "price": 32
+  },
+  {
+   "id": 5,
+   "name": "Hot towel shave",
+   "duration": 30,
+   "price": 22
+  },
+  {
+   "id": 6,
+   "name": "Kids cut",
+   "duration": 30,
+   "price": 15
+  },
+  {
+   "id": 7,
+   "name": "Colour & style",
+   "duration": 90,
+   "price": 55
+  }
+ ],
+ "clients": [
+  {
+   "id": 1,
+   "name": "Jordan Walker",
+   "phone": "07474 711097",
+   "email": "jordan.walker@example.com",
+   "tags": [],
+   "notes": "Skin fade, #1 on the sides, scissors on top. Likes it tight round the ears.",
+   "preferred_staff": 2,
+   "birthday": "09-04",
+   "created_days_ago": 57
+  },
+  {
+   "id": 2,
+   "name": "Callum Brennan",
+   "phone": "07160 328807",
+   "email": "callum.brennan@example.com",
+   "tags": [
+    "Regular"
+   ],
+   "notes": "Mid fade, keep the length on top. Always asks for the hot towel.",
+   "preferred_staff": 2,
+   "birthday": "02-16",
+   "created_days_ago": 332
+  },
+  {
+   "id": 3,
+   "name": "Aisha Patel",
+   "phone": "07710 597399",
+   "email": "aisha.patel@example.com",
+   "tags": [
+    "Colour",
+    "Kids"
+   ],
+   "notes": "Beard line-up every two weeks. Sensitive skin - use the aloe balm.",
+   "preferred_staff": 1,
+   "birthday": "10-27",
+   "created_days_ago": 94
+  },
+  {
+   "id": 4,
+   "name": "Ryan Murphy",
+   "phone": "07792 958761",
+   "email": "ryan.murphy@example.com",
+   "tags": [
+    "Colour",
+    "Regular"
+   ],
+   "notes": "Textured crop. Doesn't like the neck shaved, taper it instead.",
+   "preferred_staff": 1,
+   "birthday": "07-28",
+   "created_days_ago": 86
+  },
+  {
+   "id": 5,
+   "name": "Liam Doyle",
+   "phone": "07863 872578",
+   "email": "liam.doyle@example.com",
+   "tags": [],
+   "notes": "Brings his son in too (kids cut, usually Saturdays).",
+   "preferred_staff": 2,
+   "birthday": "09-03",
+   "created_days_ago": 357
+  },
+  {
+   "id": 6,
+   "name": "Kofi Mensah",
+   "phone": "07856 784529",
+   "email": "kofi.mensah@example.com",
+   "tags": [
+    "Beard club"
+   ],
+   "notes": "Low taper, hard part on the left.",
+   "preferred_staff": 1,
+   "birthday": "05-24",
+   "created_days_ago": 172
+  },
+  {
+   "id": 7,
+   "name": "Ellie Clarke",
+   "phone": "07571 392137",
+   "email": "ellie.clarke@example.com",
+   "tags": [],
+   "notes": "Balayage touch-up every 8 weeks. Prefers Jade.",
+   "preferred_staff": 1,
+   "birthday": "09-10",
+   "created_days_ago": 25
+  },
+  {
+   "id": 8,
+   "name": "Danny Hughes",
+   "phone": "07959 492045",
+   "email": "danny.hughes@example.com",
+   "tags": [
+    "Beard club",
+    "VIP",
+    "Regular"
+   ],
+   "notes": "Buzz cut #3 all over, beard to match.",
+   "preferred_staff": 2,
+   "birthday": "12-13",
+   "created_days_ago": 360
+  },
+  {
+   "id": 9,
+   "name": "Sam Bailey",
+   "phone": "07737 488857",
+   "email": "sam.bailey@example.com",
+   "tags": [
+    "Kids",
+    "Regular"
+   ],
+   "notes": "Running late is normal - give a 10 minute buffer.",
+   "preferred_staff": 1,
+   "birthday": "02-19",
+   "created_days_ago": 223
+  },
+  {
+   "id": 10,
+   "name": "Zain Akhtar",
+   "phone": "07944 887927",
+   "email": "zain.akhtar@example.com",
+   "tags": [
+    "Regular"
+   ],
+   "notes": "Classic side parting, finish with matte clay.",
+   "preferred_staff": 1,
+   "birthday": "11-03",
+   "created_days_ago": 37
+  },
+  {
+   "id": 11,
+   "name": "Harvey Wood",
+   "phone": "07872 837323",
+   "email": "harvey.wood@example.com",
+   "tags": [
+    "New"
+   ],
+   "notes": "",
+   "preferred_staff": 1,
+   "birthday": "05-10",
+   "created_days_ago": 118
+  },
+  {
+   "id": 12,
+   "name": "Mia Turner",
+   "phone": "07453 763918",
+   "email": "mia.turner@example.com",
+   "tags": [
+    "Colour",
+    "Regular"
+   ],
+   "notes": "",
+   "preferred_staff": 2,
+   "birthday": "09-27",
+   "created_days_ago": 91
+  },
+  {
+   "id": 13,
+   "name": "Josh Kelly",
+   "phone": "07203 787569",
+   "email": "josh.kelly@example.com",
+   "tags": [
+    "Colour",
+    "Regular"
+   ],
+   "notes": "Skin fade, #1 on the sides, scissors on top. Likes it tight round the ears.",
+   "preferred_staff": 2,
+   "birthday": "07-25",
+   "created_days_ago": 38
+  },
+  {
+   "id": 14,
+   "name": "Reece Shaw",
+   "phone": "07988 699689",
+   "email": "reece.shaw@example.com",
+   "tags": [],
+   "notes": "Mid fade, keep the length on top. Always asks for the hot towel.",
+   "preferred_staff": 2,
+   "birthday": "03-26",
+   "created_days_ago": 167
+  },
+  {
+   "id": 15,
+   "name": "Imran Hussain",
+   "phone": "07768 210540",
+   "email": "imran.hussain@example.com",
+   "tags": [
+    "New"
+   ],
+   "notes": "Beard line-up every two weeks. Sensitive skin - use the aloe balm.",
+   "preferred_staff": 1,
+   "birthday": "08-25",
+   "created_days_ago": 322
+  },
+  {
+   "id": 16,
+   "name": "Kieran Lynch",
+   "phone": "07475 138452",
+   "email": "kieran.lynch@example.com",
+   "tags": [
+    "Regular"
+   ],
+   "notes": "Textured crop. Doesn't like the neck shaved, taper it instead.",
+   "preferred_staff": 2,
+   "birthday": "10-27",
+   "created_days_ago": 115
+  },
+  {
+   "id": 17,
+   "name": "Leah Price",
+   "phone": "07291 172628",
+   "email": "leah.price@example.com",
+   "tags": [],
+   "notes": "Brings his son in too (kids cut, usually Saturdays).",
+   "preferred_staff": 2,
+   "birthday": "02-17",
+   "created_days_ago": 206
+  },
+  {
+   "id": 18,
+   "name": "Owen Evans",
+   "phone": "07488 993056",
+   "email": "owen.evans@example.com",
+   "tags": [
+    "Colour"
+   ],
+   "notes": "Low taper, hard part on the left.",
+   "preferred_staff": 3,
+   "birthday": "10-04",
+   "created_days_ago": 338
+  },
+  {
+   "id": 19,
+   "name": "Tariq Malik",
+   "phone": "07475 178734",
+   "email": "tariq.malik@example.com",
+   "tags": [],
+   "notes": "Balayage touch-up every 8 weeks. Prefers Jade.",
+   "preferred_staff": 2,
+   "birthday": "06-11",
+   "created_days_ago": 107
+  },
+  {
+   "id": 20,
+   "name": "Ben Fox",
+   "phone": "07528 731822",
+   "email": "ben.fox@example.com",
+   "tags": [
+    "Beard club"
+   ],
+   "notes": "Buzz cut #3 all over, beard to match.",
+   "preferred_staff": 1,
+   "birthday": "08-10",
+   "created_days_ago": 23
+  },
+  {
+   "id": 21,
+   "name": "Nathan Green",
+   "phone": "07125 458005",
+   "email": "nathan.green@example.com",
+   "tags": [
+    "Student"
+   ],
+   "notes": "Running late is normal - give a 10 minute buffer.",
+   "preferred_staff": 2,
+   "birthday": "05-22",
+   "created_days_ago": 37
+  },
+  {
+   "id": 22,
+   "name": "Chloe Ward",
+   "phone": "07331 402585",
+   "email": "chloe.ward@example.com",
+   "tags": [
+    "VIP"
+   ],
+   "notes": "Classic side parting, finish with matte clay.",
+   "preferred_staff": 3,
+   "birthday": "05-03",
+   "created_days_ago": 387
+  },
+  {
+   "id": 23,
+   "name": "Ethan Hall",
+   "phone": "07558 218476",
+   "email": "ethan.hall@example.com",
+   "tags": [
+    "Regular"
+   ],
+   "notes": "",
+   "preferred_staff": 1,
+   "birthday": "12-10",
+   "created_days_ago": 76
+  },
+  {
+   "id": 24,
+   "name": "Marcel Dubois",
+   "phone": "07923 690739",
+   "email": "marcel.dubois@example.com",
+   "tags": [
+    "Student"
+   ],
+   "notes": "",
+   "preferred_staff": 4,
+   "birthday": "01-15",
+   "created_days_ago": 171
+  },
+  {
+   "id": 25,
+   "name": "Adam Barnes",
+   "phone": "07615 677306",
+   "email": "adam.barnes@example.com",
+   "tags": [
+    "Kids",
+    "VIP",
+    "Regular"
+   ],
+   "notes": "Skin fade, #1 on the sides, scissors on top. Likes it tight round the ears.",
+   "preferred_staff": 3,
+   "birthday": "03-28",
+   "created_days_ago": 245
+  },
+  {
+   "id": 26,
+   "name": "Hassan Ali",
+   "phone": "07132 913686",
+   "email": "hassan.ali@example.com",
+   "tags": [
+    "Colour"
+   ],
+   "notes": "Mid fade, keep the length on top. Always asks for the hot towel.",
+   "preferred_staff": 1,
+   "birthday": "08-25",
+   "created_days_ago": 384
+  },
+  {
+   "id": 27,
+   "name": "Lewis Grant",
+   "phone": "07236 417412",
+   "email": "lewis.grant@example.com",
+   "tags": [],
+   "notes": "Beard line-up every two weeks. Sensitive skin - use the aloe balm.",
+   "preferred_staff": 1,
+   "birthday": "03-01",
+   "created_days_ago": 77
+  },
+  {
+   "id": 28,
+   "name": "Grace Hill",
+   "phone": "07529 501579",
+   "email": "grace.hill@example.com",
+   "tags": [
+    "Student"
+   ],
+   "notes": "Textured crop. Doesn't like the neck shaved, taper it instead.",
+   "preferred_staff": 4,
+   "birthday": "06-18",
+   "created_days_ago": 236
+  },
+  {
+   "id": 29,
+   "name": "Theo Moss",
+   "phone": "07920 499647",
+   "email": "theo.moss@example.com",
+   "tags": [
+    "New"
+   ],
+   "notes": "Brings his son in too (kids cut, usually Saturdays).",
+   "preferred_staff": 1,
+   "birthday": "09-11",
+   "created_days_ago": 209
+  },
+  {
+   "id": 30,
+   "name": "Jamal Campbell",
+   "phone": "07791 885036",
+   "email": "jamal.campbell@example.com",
+   "tags": [
+    "Student",
+    "Regular"
+   ],
+   "notes": "Low taper, hard part on the left.",
+   "preferred_staff": 2,
+   "birthday": "11-24",
+   "created_days_ago": 133
+  },
+  {
+   "id": 31,
+   "name": "Connor Reilly",
+   "phone": "07252 373972",
+   "email": "connor.reilly@example.com",
+   "tags": [],
+   "notes": "Balayage touch-up every 8 weeks. Prefers Jade.",
+   "preferred_staff": 4,
+   "birthday": "08-10",
+   "created_days_ago": 350
+  },
+  {
+   "id": 32,
+   "name": "Ruby Cole",
+   "phone": "07611 433964",
+   "email": "ruby.cole@example.com",
+   "tags": [
+    "Beard club",
+    "Regular"
+   ],
+   "notes": "Buzz cut #3 all over, beard to match.",
+   "preferred_staff": 1,
+   "birthday": "07-10",
+   "created_days_ago": 332
+  },
+  {
+   "id": 33,
+   "name": "Malik Osei",
+   "phone": "07621 386290",
+   "email": "malik.osei@example.com",
+   "tags": [],
+   "notes": "Running late is normal - give a 10 minute buffer.",
+   "preferred_staff": 3,
+   "birthday": "10-27",
+   "created_days_ago": 328
+  },
+  {
+   "id": 34,
+   "name": "Jack Taylor",
+   "phone": "07931 982243",
+   "email": "jack.taylor@example.com",
+   "tags": [
+    "Colour",
+    "Kids"
+   ],
+   "notes": "Classic side parting, finish with matte clay.",
+   "preferred_staff": 1,
+   "birthday": "07-06",
+   "created_days_ago": 391
+  },
+  {
+   "id": 35,
+   "name": "Freya Wright",
+   "phone": "07264 321782",
+   "email": "freya.wright@example.com",
+   "tags": [],
+   "notes": "",
+   "preferred_staff": 4,
+   "birthday": "02-15",
+   "created_days_ago": 295
+  },
+  {
+   "id": 36,
+   "name": "Dev Nair",
+   "phone": "07469 565481",
+   "email": "dev.nair@example.com",
+   "tags": [
+    "Regular"
+   ],
+   "notes": "",
+   "preferred_staff": 2,
+   "birthday": "02-09",
+   "created_days_ago": 117
+  },
+  {
+   "id": 37,
+   "name": "Alfie Cooper",
+   "phone": "07328 258086",
+   "email": "alfie.cooper@example.com",
+   "tags": [
+    "Colour",
+    "Student"
+   ],
+   "notes": "Skin fade, #1 on the sides, scissors on top. Likes it tight round the ears.",
+   "preferred_staff": 1,
+   "birthday": "10-22",
+   "created_days_ago": 149
+  },
+  {
+   "id": 38,
+   "name": "Noah Hayes",
+   "phone": "07663 773276",
+   "email": "noah.hayes@example.com",
+   "tags": [
+    "VIP"
+   ],
+   "notes": "Mid fade, keep the length on top. Always asks for the hot towel.",
+   "preferred_staff": 4,
+   "birthday": "05-27",
+   "created_days_ago": 342
+  },
+  {
+   "id": 39,
+   "name": "Isaac Rowe",
+   "phone": "07279 760013",
+   "email": "isaac.rowe@example.com",
+   "tags": [
+    "New"
+   ],
+   "notes": "Beard line-up every two weeks. Sensitive skin - use the aloe balm.",
+   "preferred_staff": 3,
+   "birthday": "04-05",
+   "created_days_ago": 18
+  },
+  {
+   "id": 40,
+   "name": "Femi Adeyemi",
+   "phone": "07449 815776",
+   "email": "femi.adeyemi@example.com",
+   "tags": [
+    "New"
+   ],
+   "notes": "Textured crop. Doesn't like the neck shaved, taper it instead.",
+   "preferred_staff": 4,
+   "birthday": "12-28",
+   "created_days_ago": 25
+  },
+  {
+   "id": 41,
+   "name": "Lucy Knight",
+   "phone": "07547 980491",
+   "email": "lucy.knight@example.com",
+   "tags": [
+    "New"
+   ],
+   "notes": "Brings his son in too (kids cut, usually Saturdays).",
+   "preferred_staff": 4,
+   "birthday": "06-13",
+   "created_days_ago": 22
+  },
+  {
+   "id": 42,
+   "name": "Yusuf Rahman",
+   "phone": "07135 583950",
+   "email": "yusuf.rahman@example.com",
+   "tags": [
+    "New"
+   ],
+   "notes": "Low taper, hard part on the left.",
+   "preferred_staff": 1,
+   "birthday": "11-19",
+   "created_days_ago": 5
+  }
+ ],
+ "bookings": [
+  {
+   "id": 1,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -120,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 2,
+   "client_id": 6,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -119,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 3,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -119,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 4,
+   "client_id": 5,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -117,
+   "time": "15:45",
+   "status": "done"
+  },
+  {
+   "id": 5,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -117,
+   "time": "16:30",
+   "status": "done"
+  },
+  {
+   "id": 6,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -116,
+   "time": "15:30",
+   "status": "done"
+  },
+  {
+   "id": 7,
+   "client_id": 34,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -116,
+   "time": "17:15",
+   "status": "done"
+  },
+  {
+   "id": 8,
+   "client_id": 36,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -115,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 9,
+   "client_id": 29,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -114,
+   "time": "14:30",
+   "status": "done"
+  },
+  {
+   "id": 10,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -113,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 11,
+   "client_id": 15,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -113,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 12,
+   "client_id": 24,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -110,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 13,
+   "client_id": 2,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -108,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 14,
+   "client_id": 30,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -107,
+   "time": "13:45",
+   "status": "done"
+  },
+  {
+   "id": 15,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -106,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 16,
+   "client_id": 31,
+   "staff_id": 4,
+   "service_id": 2,
+   "day": -106,
+   "time": "16:00",
+   "status": "done"
+  },
+  {
+   "id": 17,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -105,
+   "time": "15:15",
+   "status": "done"
+  },
+  {
+   "id": 18,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -104,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 19,
+   "client_id": 18,
+   "staff_id": 3,
+   "service_id": 1,
+   "day": -103,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 20,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -103,
+   "time": "13:45",
+   "status": "done"
+  },
+  {
+   "id": 21,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -102,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 22,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -102,
+   "time": "13:00",
+   "status": "done"
+  },
+  {
+   "id": 23,
+   "client_id": 36,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -100,
+   "time": "16:30",
+   "status": "done"
+  },
+  {
+   "id": 24,
+   "client_id": 28,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -97,
+   "time": "12:45",
+   "status": "no_show"
+  },
+  {
+   "id": 25,
+   "client_id": 16,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -96,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 26,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -95,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 27,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -94,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 28,
+   "client_id": 22,
+   "staff_id": 3,
+   "service_id": 5,
+   "day": -94,
+   "time": "17:30",
+   "status": "done"
+  },
+  {
+   "id": 29,
+   "client_id": 38,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -93,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 30,
+   "client_id": 30,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -92,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 31,
+   "client_id": 3,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -92,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 32,
+   "client_id": 34,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -91,
+   "time": "16:00",
+   "status": "done"
+  },
+  {
+   "id": 33,
+   "client_id": 37,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -90,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 34,
+   "client_id": 29,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -89,
+   "time": "12:30",
+   "status": "done"
+  },
+  {
+   "id": 35,
+   "client_id": 6,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -89,
+   "time": "15:45",
+   "status": "done"
+  },
+  {
+   "id": 36,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -89,
+   "time": "17:00",
+   "status": "done"
+  },
+  {
+   "id": 37,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -87,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 38,
+   "client_id": 36,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -87,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 39,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -87,
+   "time": "17:15",
+   "status": "done"
+  },
+  {
+   "id": 40,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -86,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 41,
+   "client_id": 12,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -84,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 42,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -82,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 43,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -82,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 44,
+   "client_id": 30,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -80,
+   "time": "09:45",
+   "status": "done"
+  },
+  {
+   "id": 45,
+   "client_id": 31,
+   "staff_id": 4,
+   "service_id": 2,
+   "day": -80,
+   "time": "16:30",
+   "status": "done"
+  },
+  {
+   "id": 46,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 1,
+   "day": -79,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 47,
+   "client_id": 2,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -78,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 48,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -77,
+   "time": "11:30",
+   "status": "no_show"
+  },
+  {
+   "id": 49,
+   "client_id": 36,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -75,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 50,
+   "client_id": 18,
+   "staff_id": 3,
+   "service_id": 1,
+   "day": -73,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 51,
+   "client_id": 12,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -72,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 52,
+   "client_id": 5,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -72,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 53,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -72,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 54,
+   "client_id": 15,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -72,
+   "time": "16:30",
+   "status": "done"
+  },
+  {
+   "id": 55,
+   "client_id": 4,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -71,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 56,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -70,
+   "time": "14:30",
+   "status": "done"
+  },
+  {
+   "id": 57,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -69,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 58,
+   "client_id": 24,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -67,
+   "time": "16:00",
+   "status": "done"
+  },
+  {
+   "id": 59,
+   "client_id": 34,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -66,
+   "time": "10:45",
+   "status": "done"
+  },
+  {
+   "id": 60,
+   "client_id": 22,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -66,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 61,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -65,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 62,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -64,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 63,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -63,
+   "time": "09:45",
+   "status": "done"
+  },
+  {
+   "id": 64,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -63,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 65,
+   "client_id": 38,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -63,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 66,
+   "client_id": 30,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -63,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 67,
+   "client_id": 29,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -63,
+   "time": "17:15",
+   "status": "done"
+  },
+  {
+   "id": 68,
+   "client_id": 12,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -61,
+   "time": "09:45",
+   "status": "done"
+  },
+  {
+   "id": 69,
+   "client_id": 6,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -61,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 70,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -61,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 71,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -59,
+   "time": "15:15",
+   "status": "done"
+  },
+  {
+   "id": 72,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -58,
+   "time": "15:45",
+   "status": "done"
+  },
+  {
+   "id": 73,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -57,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 74,
+   "client_id": 1,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -57,
+   "time": "11:00",
+   "status": "done"
+  },
+  {
+   "id": 75,
+   "client_id": 3,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -56,
+   "time": "16:45",
+   "status": "done"
+  },
+  {
+   "id": 76,
+   "client_id": 37,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -55,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 77,
+   "client_id": 31,
+   "staff_id": 4,
+   "service_id": 2,
+   "day": -55,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 78,
+   "client_id": 16,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -55,
+   "time": "16:30",
+   "status": "done"
+  },
+  {
+   "id": 79,
+   "client_id": 27,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -53,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 80,
+   "client_id": 2,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -52,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 81,
+   "client_id": 28,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -52,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 82,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -51,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 83,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -51,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 84,
+   "client_id": 4,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -49,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 85,
+   "client_id": 12,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -45,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 86,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -44,
+   "time": "12:30",
+   "status": "done"
+  },
+  {
+   "id": 87,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -42,
+   "time": "12:30",
+   "status": "done"
+  },
+  {
+   "id": 88,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -42,
+   "time": "14:30",
+   "status": "done"
+  },
+  {
+   "id": 89,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -41,
+   "time": "14:30",
+   "status": "done"
+  },
+  {
+   "id": 90,
+   "client_id": 34,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -40,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 91,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -39,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 92,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 2,
+   "day": -39,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 93,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -39,
+   "time": "17:15",
+   "status": "done"
+  },
+  {
+   "id": 94,
+   "client_id": 38,
+   "staff_id": 4,
+   "service_id": 2,
+   "day": -37,
+   "time": "14:30",
+   "status": "done"
+  },
+  {
+   "id": 95,
+   "client_id": 22,
+   "staff_id": 3,
+   "service_id": 5,
+   "day": -36,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 96,
+   "client_id": 29,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -34,
+   "time": "11:00",
+   "status": "done"
+  },
+  {
+   "id": 97,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -33,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 98,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -32,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 99,
+   "client_id": 5,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -31,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 100,
+   "client_id": 15,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -31,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 101,
+   "client_id": 1,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -31,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 102,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -31,
+   "time": "16:30",
+   "status": "done"
+  },
+  {
+   "id": 103,
+   "client_id": 4,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -30,
+   "time": "15:45",
+   "status": "done"
+  },
+  {
+   "id": 104,
+   "client_id": 31,
+   "staff_id": 4,
+   "service_id": 2,
+   "day": -29,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 105,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -27,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 106,
+   "client_id": 10,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -27,
+   "time": "12:30",
+   "status": "done"
+  },
+  {
+   "id": 107,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -27,
+   "time": "15:45",
+   "status": "done"
+  },
+  {
+   "id": 108,
+   "client_id": 21,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -26,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 109,
+   "client_id": 2,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -25,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 110,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -25,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 111,
+   "client_id": 3,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -23,
+   "time": "09:45",
+   "status": "done"
+  },
+  {
+   "id": 112,
+   "client_id": 7,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -21,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 113,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -20,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 114,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -20,
+   "time": "09:45",
+   "status": "done"
+  },
+  {
+   "id": 115,
+   "client_id": 10,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -20,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 116,
+   "client_id": 40,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -20,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 117,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 2,
+   "day": -20,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 118,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -20,
+   "time": "12:30",
+   "status": "done"
+  },
+  {
+   "id": 119,
+   "client_id": 7,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -20,
+   "time": "17:00",
+   "status": "done"
+  },
+  {
+   "id": 120,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -19,
+   "time": "10:45",
+   "status": "done"
+  },
+  {
+   "id": 121,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 1,
+   "day": -19,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 122,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -19,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 123,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -19,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 124,
+   "client_id": 1,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -19,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 125,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -19,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 126,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -19,
+   "time": "15:30",
+   "status": "done"
+  },
+  {
+   "id": 127,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -19,
+   "time": "16:00",
+   "status": "done"
+  },
+  {
+   "id": 128,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -18,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 129,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 5,
+   "day": -18,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 130,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 2,
+   "day": -18,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 131,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -18,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 132,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -18,
+   "time": "11:00",
+   "status": "done"
+  },
+  {
+   "id": 133,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -18,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 134,
+   "client_id": 37,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -18,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 135,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -18,
+   "time": "13:45",
+   "status": "done"
+  },
+  {
+   "id": 136,
+   "client_id": 4,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -18,
+   "time": "15:45",
+   "status": "done"
+  },
+  {
+   "id": 137,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -17,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 138,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -17,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 139,
+   "client_id": 16,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -17,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 140,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -17,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 141,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 3,
+   "day": -17,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 142,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": -17,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 143,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -17,
+   "time": "13:00",
+   "status": "done"
+  },
+  {
+   "id": 144,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -17,
+   "time": "13:45",
+   "status": "done"
+  },
+  {
+   "id": 145,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -17,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 146,
+   "client_id": 27,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -16,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 147,
+   "client_id": 21,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -16,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 148,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -16,
+   "time": "13:45",
+   "status": "done"
+  },
+  {
+   "id": 149,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -16,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 150,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -16,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 151,
+   "client_id": 2,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -16,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 152,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -15,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 153,
+   "client_id": 21,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -15,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 154,
+   "client_id": 27,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -15,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 155,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -15,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 156,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -15,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 157,
+   "client_id": 37,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -15,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 158,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 2,
+   "day": -15,
+   "time": "14:45",
+   "status": "done"
+  },
+  {
+   "id": 159,
+   "client_id": 22,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -15,
+   "time": "15:15",
+   "status": "done"
+  },
+  {
+   "id": 160,
+   "client_id": 5,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -15,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 161,
+   "client_id": 2,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -14,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 162,
+   "client_id": 38,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -14,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 163,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 7,
+   "day": -14,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 164,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -14,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 165,
+   "client_id": 40,
+   "staff_id": 4,
+   "service_id": 3,
+   "day": -14,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 166,
+   "client_id": 34,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -14,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 167,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -14,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 168,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 1,
+   "day": -14,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 169,
+   "client_id": 3,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -14,
+   "time": "14:30",
+   "status": "done"
+  },
+  {
+   "id": 170,
+   "client_id": 5,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -14,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 171,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -13,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 172,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -13,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 173,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -13,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 174,
+   "client_id": 40,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -13,
+   "time": "13:00",
+   "status": "done"
+  },
+  {
+   "id": 175,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -13,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 176,
+   "client_id": 2,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -13,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 177,
+   "client_id": 7,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -13,
+   "time": "15:15",
+   "status": "done"
+  },
+  {
+   "id": 178,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -13,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 179,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -13,
+   "time": "16:45",
+   "status": "done"
+  },
+  {
+   "id": 180,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -12,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 181,
+   "client_id": 15,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -12,
+   "time": "11:00",
+   "status": "done"
+  },
+  {
+   "id": 182,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -12,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 183,
+   "client_id": 1,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -12,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 184,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 7,
+   "day": -12,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 185,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 7,
+   "day": -12,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 186,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -11,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 187,
+   "client_id": 10,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -11,
+   "time": "09:45",
+   "status": "done"
+  },
+  {
+   "id": 188,
+   "client_id": 16,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -11,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 189,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -11,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 190,
+   "client_id": 3,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -11,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 191,
+   "client_id": 38,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": -11,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 192,
+   "client_id": 22,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -11,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 193,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -11,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 194,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -11,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 195,
+   "client_id": 34,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -11,
+   "time": "15:15",
+   "status": "done"
+  },
+  {
+   "id": 196,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 1,
+   "day": -11,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 197,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -11,
+   "time": "17:15",
+   "status": "done"
+  },
+  {
+   "id": 198,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": -10,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 199,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -10,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 200,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -10,
+   "time": "10:45",
+   "status": "done"
+  },
+  {
+   "id": 201,
+   "client_id": 27,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -10,
+   "time": "11:00",
+   "status": "no_show"
+  },
+  {
+   "id": 202,
+   "client_id": 38,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": -10,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 203,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -10,
+   "time": "12:30",
+   "status": "done"
+  },
+  {
+   "id": 204,
+   "client_id": 28,
+   "staff_id": 4,
+   "service_id": 2,
+   "day": -10,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 205,
+   "client_id": 31,
+   "staff_id": 4,
+   "service_id": 2,
+   "day": -10,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 206,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -10,
+   "time": "14:30",
+   "status": "done"
+  },
+  {
+   "id": 207,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -10,
+   "time": "16:30",
+   "status": "done"
+  },
+  {
+   "id": 208,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -9,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 209,
+   "client_id": 29,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -9,
+   "time": "09:45",
+   "status": "done"
+  },
+  {
+   "id": 210,
+   "client_id": 29,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -9,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 211,
+   "client_id": 4,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -9,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 212,
+   "client_id": 31,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -9,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 213,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 7,
+   "day": -9,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 214,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -9,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 215,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -9,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 216,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -9,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 217,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -9,
+   "time": "15:45",
+   "status": "done"
+  },
+  {
+   "id": 218,
+   "client_id": 37,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -9,
+   "time": "16:30",
+   "status": "done"
+  },
+  {
+   "id": 219,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -8,
+   "time": "09:45",
+   "status": "done"
+  },
+  {
+   "id": 220,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -8,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 221,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -8,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 222,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 7,
+   "day": -8,
+   "time": "14:30",
+   "status": "done"
+  },
+  {
+   "id": 223,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 3,
+   "day": -8,
+   "time": "16:45",
+   "status": "done"
+  },
+  {
+   "id": 224,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -7,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 225,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -7,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 226,
+   "client_id": 38,
+   "staff_id": 4,
+   "service_id": 2,
+   "day": -7,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 227,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -7,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 228,
+   "client_id": 1,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -7,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 229,
+   "client_id": 21,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -7,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 230,
+   "client_id": 28,
+   "staff_id": 4,
+   "service_id": 3,
+   "day": -7,
+   "time": "17:15",
+   "status": "done"
+  },
+  {
+   "id": 231,
+   "client_id": 1,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -6,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 232,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -6,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 233,
+   "client_id": 15,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -6,
+   "time": "11:00",
+   "status": "done"
+  },
+  {
+   "id": 234,
+   "client_id": 28,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -6,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 235,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": -6,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 236,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -6,
+   "time": "13:45",
+   "status": "no_show"
+  },
+  {
+   "id": 237,
+   "client_id": 40,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -6,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 238,
+   "client_id": 37,
+   "staff_id": 1,
+   "service_id": 7,
+   "day": -6,
+   "time": "15:15",
+   "status": "done"
+  },
+  {
+   "id": 239,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -6,
+   "time": "15:30",
+   "status": "done"
+  },
+  {
+   "id": 240,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -6,
+   "time": "16:00",
+   "status": "done"
+  },
+  {
+   "id": 241,
+   "client_id": 22,
+   "staff_id": 3,
+   "service_id": 5,
+   "day": -5,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 242,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 1,
+   "day": -5,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 243,
+   "client_id": 21,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -5,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 244,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -5,
+   "time": "11:30",
+   "status": "done"
+  },
+  {
+   "id": 245,
+   "client_id": 27,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -5,
+   "time": "11:45",
+   "status": "done"
+  },
+  {
+   "id": 246,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -5,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 247,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -5,
+   "time": "15:45",
+   "status": "done"
+  },
+  {
+   "id": 248,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -5,
+   "time": "16:15",
+   "status": "done"
+  },
+  {
+   "id": 249,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -5,
+   "time": "17:00",
+   "status": "done"
+  },
+  {
+   "id": 250,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -4,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 251,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": -4,
+   "time": "09:30",
+   "status": "done"
+  },
+  {
+   "id": 252,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 2,
+   "day": -4,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 253,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -4,
+   "time": "10:30",
+   "status": "done"
+  },
+  {
+   "id": 254,
+   "client_id": 28,
+   "staff_id": 4,
+   "service_id": 1,
+   "day": -4,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 255,
+   "client_id": 29,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -4,
+   "time": "12:45",
+   "status": "done"
+  },
+  {
+   "id": 256,
+   "client_id": 31,
+   "staff_id": 4,
+   "service_id": 2,
+   "day": -4,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 257,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -3,
+   "time": "09:00",
+   "status": "done"
+  },
+  {
+   "id": 258,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": -3,
+   "time": "09:15",
+   "status": "done"
+  },
+  {
+   "id": 259,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -3,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 260,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": -3,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 261,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -3,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 262,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -3,
+   "time": "15:00",
+   "status": "done"
+  },
+  {
+   "id": 263,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 5,
+   "day": -3,
+   "time": "16:45",
+   "status": "done"
+  },
+  {
+   "id": 264,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": -3,
+   "time": "17:30",
+   "status": "done"
+  },
+  {
+   "id": 265,
+   "client_id": 16,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": -2,
+   "time": "10:15",
+   "status": "done"
+  },
+  {
+   "id": 266,
+   "client_id": 5,
+   "staff_id": 2,
+   "service_id": 5,
+   "day": -2,
+   "time": "10:45",
+   "status": "done"
+  },
+  {
+   "id": 267,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -2,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 268,
+   "client_id": 10,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -2,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 269,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": -2,
+   "time": "14:00",
+   "status": "done"
+  },
+  {
+   "id": 270,
+   "client_id": 1,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -2,
+   "time": "14:30",
+   "status": "done"
+  },
+  {
+   "id": 271,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": -1,
+   "time": "10:00",
+   "status": "done"
+  },
+  {
+   "id": 272,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": -1,
+   "time": "11:15",
+   "status": "done"
+  },
+  {
+   "id": 273,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 1,
+   "day": -1,
+   "time": "12:00",
+   "status": "done"
+  },
+  {
+   "id": 274,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -1,
+   "time": "12:15",
+   "status": "done"
+  },
+  {
+   "id": 275,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 7,
+   "day": -1,
+   "time": "13:15",
+   "status": "done"
+  },
+  {
+   "id": 276,
+   "client_id": 29,
+   "staff_id": 1,
+   "service_id": 7,
+   "day": -1,
+   "time": "13:30",
+   "status": "done"
+  },
+  {
+   "id": 277,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": -1,
+   "time": "14:15",
+   "status": "done"
+  },
+  {
+   "id": 278,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": -1,
+   "time": "16:00",
+   "status": "done"
+  },
+  {
+   "id": 279,
+   "client_id": 27,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": -1,
+   "time": "16:30",
+   "status": "done"
+  },
+  {
+   "id": 280,
+   "client_id": 19,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": 0,
+   "time": "10:15",
+   "status": "booked"
+  },
+  {
+   "id": 281,
+   "client_id": 26,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": 0,
+   "time": "11:00",
+   "status": "booked"
+  },
+  {
+   "id": 282,
+   "client_id": 40,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": 0,
+   "time": "11:15",
+   "status": "booked"
+  },
+  {
+   "id": 283,
+   "client_id": 14,
+   "staff_id": 2,
+   "service_id": 3,
+   "day": 0,
+   "time": "12:00",
+   "status": "booked"
+  },
+  {
+   "id": 284,
+   "client_id": 20,
+   "staff_id": 1,
+   "service_id": 4,
+   "day": 0,
+   "time": "12:15",
+   "status": "booked"
+  },
+  {
+   "id": 285,
+   "client_id": 31,
+   "staff_id": 4,
+   "service_id": 4,
+   "day": 0,
+   "time": "12:30",
+   "status": "booked"
+  },
+  {
+   "id": 286,
+   "client_id": 17,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": 0,
+   "time": "14:15",
+   "status": "booked"
+  },
+  {
+   "id": 287,
+   "client_id": 23,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": 0,
+   "time": "15:45",
+   "status": "booked"
+  },
+  {
+   "id": 288,
+   "client_id": 30,
+   "staff_id": 2,
+   "service_id": 4,
+   "day": 0,
+   "time": "16:15",
+   "status": "booked"
+  },
+  {
+   "id": 289,
+   "client_id": 11,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": 1,
+   "time": "13:45",
+   "status": "booked"
+  },
+  {
+   "id": 290,
+   "client_id": 9,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": 2,
+   "time": "10:30",
+   "status": "booked"
+  },
+  {
+   "id": 291,
+   "client_id": 21,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": 2,
+   "time": "13:30",
+   "status": "booked"
+  },
+  {
+   "id": 292,
+   "client_id": 2,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": 3,
+   "time": "11:00",
+   "status": "booked"
+  },
+  {
+   "id": 293,
+   "client_id": 10,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": 3,
+   "time": "15:30",
+   "status": "booked"
+  },
+  {
+   "id": 294,
+   "client_id": 32,
+   "staff_id": 1,
+   "service_id": 2,
+   "day": 4,
+   "time": "14:00",
+   "status": "booked"
+  },
+  {
+   "id": 295,
+   "client_id": 25,
+   "staff_id": 3,
+   "service_id": 4,
+   "day": 5,
+   "time": "12:45",
+   "status": "booked"
+  },
+  {
+   "id": 296,
+   "client_id": 33,
+   "staff_id": 3,
+   "service_id": 2,
+   "day": 5,
+   "time": "16:00",
+   "status": "booked"
+  },
+  {
+   "id": 297,
+   "client_id": 8,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": 10,
+   "time": "10:00",
+   "status": "booked"
+  },
+  {
+   "id": 298,
+   "client_id": 39,
+   "staff_id": 3,
+   "service_id": 2,
+   "day": 10,
+   "time": "10:00",
+   "status": "booked"
+  },
+  {
+   "id": 299,
+   "client_id": 5,
+   "staff_id": 2,
+   "service_id": 2,
+   "day": 11,
+   "time": "10:15",
+   "status": "booked"
+  },
+  {
+   "id": 300,
+   "client_id": 15,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": 11,
+   "time": "10:45",
+   "status": "booked"
+  },
+  {
+   "id": 301,
+   "client_id": 41,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": 11,
+   "time": "10:45",
+   "status": "booked"
+  },
+  {
+   "id": 302,
+   "client_id": 35,
+   "staff_id": 4,
+   "service_id": 7,
+   "day": 11,
+   "time": "13:15",
+   "status": "booked"
+  },
+  {
+   "id": 303,
+   "client_id": 3,
+   "staff_id": 1,
+   "service_id": 1,
+   "day": 12,
+   "time": "09:45",
+   "status": "booked"
+  },
+  {
+   "id": 304,
+   "client_id": 4,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": 12,
+   "time": "14:00",
+   "status": "booked"
+  },
+  {
+   "id": 305,
+   "client_id": 13,
+   "staff_id": 2,
+   "service_id": 7,
+   "day": 13,
+   "time": "13:00",
+   "status": "booked"
+  },
+  {
+   "id": 306,
+   "client_id": 34,
+   "staff_id": 1,
+   "service_id": 3,
+   "day": 14,
+   "time": "11:15",
+   "status": "booked"
+  },
+  {
+   "id": 307,
+   "client_id": 7,
+   "staff_id": 1,
+   "service_id": 5,
+   "day": 14,
+   "time": "14:00",
+   "status": "booked"
+  }
+ ],
+ "conversations": [
+  {
+   "client_id": 3,
+   "channel": "sms",
+   "unread": true,
+   "messages": [
+    {
+     "from": "client",
+     "body": "Hiya, have you got anything tomorrow after 5? Need a fade before the weekend",
+     "minutes_ago": 6
+    }
+   ],
+   "id": 1
+  },
+  {
+   "client_id": 12,
+   "channel": "instagram",
+   "unread": true,
+   "messages": [
+    {
+     "from": "client",
+     "body": "How much is a cut and beard? First time coming in",
+     "minutes_ago": 24
+    }
+   ],
+   "id": 2
+  },
+  {
+   "client_id": 8,
+   "channel": "whatsapp",
+   "unread": true,
+   "messages": [
+    {
+     "from": "shop",
+     "body": "Hi Danny, just a reminder you're booked in with Marcus tomorrow at 10:30.",
+     "minutes_ago": 1440
+    },
+    {
+     "from": "client",
+     "body": "Can't make it tomorrow sorry, work's gone mad. Can I move it?",
+     "minutes_ago": 52
+    }
+   ],
+   "id": 3
+  },
+  {
+   "client_id": 21,
+   "channel": "sms",
+   "unread": false,
+   "messages": [
+    {
+     "from": "client",
+     "body": "What time do you shut on Sunday?",
+     "minutes_ago": 300
+    },
+    {
+     "from": "shop",
+     "body": "We're open 10 till 4 on Sundays, Nathan. See you soon!",
+     "minutes_ago": 290
+    },
+    {
+     "from": "client",
+     "body": "Cheers",
+     "minutes_ago": 285
+    }
+   ],
+   "id": 4
+  },
+  {
+   "client_id": 9,
+   "channel": "instagram",
+   "unread": false,
+   "messages": [
+    {
+     "from": "client",
+     "body": "That fade was unreal, thanks Tom",
+     "minutes_ago": 1500
+    },
+    {
+     "from": "shop",
+     "body": "Glad you liked it Sam! Tag us if you post it",
+     "minutes_ago": 1480
+    }
+   ],
+   "id": 5
+  },
+  {
+   "client_id": 30,
+   "channel": "sms",
+   "unread": false,
+   "messages": [
+    {
+     "from": "shop",
+     "body": "Hi Jamal, it's been a while! Fancy booking in this week? Reply YES and we'll find you a slot.",
+     "minutes_ago": 4300
+    },
+    {
+     "from": "client",
+     "body": "Yes go on, Thursday?",
+     "minutes_ago": 4100
+    },
+    {
+     "from": "shop",
+     "body": "Booked you in Thursday 6:15 with Marcus. See you then!",
+     "minutes_ago": 4080
+    }
+   ],
+   "id": 6
+  },
+  {
+   "client_id": 16,
+   "channel": "whatsapp",
+   "unread": false,
+   "messages": [
+    {
+     "from": "client",
+     "body": "Do you do gift vouchers?",
+     "minutes_ago": 7200
+    },
+    {
+     "from": "shop",
+     "body": "We do! Any amount, just pop in or we can send you a link.",
+     "minutes_ago": 7150
+    }
+   ],
+   "id": 7
+  }
+ ],
+ "automations": [
+  {
+   "id": 1,
+   "name": "Appointment reminders",
+   "description": "Text clients 24 hours before their booking, with a link to move it.",
+   "trigger": "24h before a booking",
+   "enabled": true,
+   "sent": 412
+  },
+  {
+   "id": 2,
+   "name": "Rebooking nudge",
+   "description": "When a client is a week past their usual gap, send a friendly nudge with their barber's next free slots.",
+   "trigger": "Usual gap + 7 days",
+   "enabled": true,
+   "sent": 138
+  },
+  {
+   "id": 3,
+   "name": "Review requests",
+   "description": "Ask happy clients for a Google review two hours after their visit.",
+   "trigger": "2h after a visit",
+   "enabled": true,
+   "sent": 296
+  },
+  {
+   "id": 4,
+   "name": "Birthday treat",
+   "description": "Send 20% off in the client's birthday week.",
+   "trigger": "Birthday week",
+   "enabled": false,
+   "sent": 41
+  },
+  {
+   "id": 5,
+   "name": "No-show follow-up",
+   "description": "Check in after a missed booking and offer to rebook.",
+   "trigger": "30 min after a no-show",
+   "enabled": false,
+   "sent": 12
+  },
+  {
+   "id": 6,
+   "name": "Welcome new clients",
+   "description": "Say thanks after a first visit and save their booking link.",
+   "trigger": "After a first visit",
+   "enabled": true,
+   "sent": 87
+  }
+ ],
+ "campaigns": [
+  {
+   "id": 1,
+   "name": "Quiet Tuesday",
+   "audience": "all",
+   "message": "Tuesdays are quiet at Northside - book any cut before 2pm and get a free beard tidy. Reply BOOK or tap the link.",
+   "status": "sent",
+   "days_ago": 12,
+   "sent_count": 38,
+   "bookings": 9
+  },
+  {
+   "id": 2,
+   "name": "We miss you",
+   "audience": "overdue",
+   "message": "It's been a minute! Your chair's waiting - here's £5 off your next cut this month.",
+   "status": "sent",
+   "days_ago": 30,
+   "sent_count": 11,
+   "bookings": 4
+  }
+ ],
+ "posts": [
+  {
+   "id": 1,
+   "platform": "instagram",
+   "caption": "Fresh skin fade from Tom this morning. Sharp lines, zero rush. Book in through the link in bio.",
+   "hashtags": [
+    "#skinfade",
+    "#leedsbarber",
+    "#northsidebarber"
+   ],
+   "status": "published",
+   "days_ago": 3
+  },
+  {
+   "id": 2,
+   "platform": "tiktok",
+   "caption": "60 seconds of a hot towel shave. You can thank us later.",
+   "hashtags": [
+    "#hottowelshave",
+    "#barbertok",
+    "#asmr"
+   ],
+   "status": "scheduled",
+   "days_ago": -2
+  }
+ ],
+ "activity": [
+  {
+   "text": "Jordan Walker booked a skin fade with Marcus",
+   "minutes_ago": 18
+  },
+  {
+   "text": "Review request sent to Ellie Clarke",
+   "minutes_ago": 75
+  },
+  {
+   "text": "Reminder sent to 9 clients for tomorrow",
+   "minutes_ago": 190
+  },
+  {
+   "text": "Campaign \"Quiet Tuesday\" brought in 9 bookings",
+   "minutes_ago": 1450
+  },
+  {
+   "text": "New client Lucy Knight joined",
+   "minutes_ago": 2900
+  }
+ ]
+}
