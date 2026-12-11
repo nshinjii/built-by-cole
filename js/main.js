@@ -4,7 +4,8 @@
 document.documentElement.classList.add("js");
 (() => {
   const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const FORM_ENDPOINT = "https://formsubmit.co/ajax/04666eea159b1810511784de5df073ad";
+  const FORM_ENDPOINT = "https://api.web3forms.com/submit";
+  const FORM_KEY = "f721d4f0-b55e-42cb-87f1-982c13390e7b"; // Web3Forms access key, safe to be public
 
   // Plans. All prices are in GBP - change them here and the cards update.
   // Yearly is the setup plus 10 months, so paying yearly gets 2 months free.
@@ -339,7 +340,7 @@ document.documentElement.classList.add("js");
   }
 
   // Quote forms. The homepage has a short one, the contact page has the full one.
-  // Both go through FormSubmit (using my alias, not the raw address) and land in my inbox.
+  // Both go through Web3Forms and land in my inbox.
   const checks = {
     name: (v) => (v.trim() ? "" : "Add your name so I know who to reply to."),
     email: (v) =>
@@ -402,11 +403,11 @@ document.documentElement.classList.add("js");
       try {
         const res = await fetch(FORM_ENDPOINT, {
           method: "POST",
-          body: new FormData(form),
+          body: web3Data(new FormData(form)),
           headers: { Accept: "application/json" },
         });
         const data = await res.json().catch(() => ({}));
-        // FormSubmit can answer 200 with success "false" (e.g. form not activated yet)
+        // only count it as sent if Web3Forms says success
         if (!res.ok || String(data.success) !== "true") throw new Error(res.status);
         form.classList.add("sent");
         const done = form.querySelector(".done");
@@ -420,6 +421,16 @@ document.documentElement.classList.add("js");
       }
     });
   });
+
+  // Web3Forms wants the key and a "subject" field, and doesn't need the honeypot
+  function web3Data(fd) {
+    fd.set("access_key", FORM_KEY);
+    fd.set("subject", fd.get("_subject") || "Quote request");
+    fd.set("from_name", "byco.dev");
+    fd.delete("_subject");
+    fd.delete("_honey");
+    return fd;
+  }
 
   // If the form can't send, hand the visitor a WhatsApp link with everything they typed
   function waFallback(form) {
