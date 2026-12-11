@@ -405,7 +405,9 @@ document.documentElement.classList.add("js");
           body: new FormData(form),
           headers: { Accept: "application/json" },
         });
-        if (!res.ok) throw new Error(res.status);
+        const data = await res.json().catch(() => ({}));
+        // FormSubmit can answer 200 with success "false" (e.g. form not activated yet)
+        if (!res.ok || String(data.success) !== "true") throw new Error(res.status);
         form.classList.add("sent");
         const done = form.querySelector(".done");
         done.hidden = false;
@@ -413,10 +415,32 @@ document.documentElement.classList.add("js");
       } catch (_) {
         btn.disabled = false;
         btn.firstChild.textContent = label;
-        alertBox(form, "That didn't send. Try again, or WhatsApp me on 07865 606629.");
+        alertBox(form, "That didn't send. Tap below to send it to me on WhatsApp instead.");
+        waFallback(form);
       }
     });
   });
+
+  // If the form can't send, hand the visitor a WhatsApp link with everything they typed
+  function waFallback(form) {
+    const skip = ["_honey", "_subject", "currency", "payment"];
+    const lines = ["Hi Cole, I filled in the quote form on your site:"];
+    for (const [k, v] of new FormData(form)) {
+      if (skip.includes(k) || !String(v).trim()) continue;
+      lines.push(k.charAt(0).toUpperCase() + k.slice(1) + ": " + String(v).trim());
+    }
+    let a = form.querySelector(".wa-fallback");
+    if (!a) {
+      a = document.createElement("a");
+      a.className = "btn btn-wa wa-fallback";
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.style.marginTop = "12px";
+      a.textContent = "Send it on WhatsApp";
+      form.querySelector(".form-error").insertAdjacentElement("afterend", a);
+    }
+    a.href = "https://wa.me/447865606629?text=" + encodeURIComponent(lines.join("\n"));
+  }
 
   function alertBox(form, text) {
     let box = form.querySelector(".form-error");
