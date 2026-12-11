@@ -34,6 +34,10 @@ Then open http://localhost:8002
 
 On either one, click **Try the live demo** to land in a ready-made shop, Northside Barber Co. in Leeds. It has 42 clients, 300-odd bookings, an inbox and campaigns. You can also make your own account. A new account starts with the same demo shop, under your own business name.
 
+### Or just open one file
+
+`dist/valcanto.html` is the whole site, landing page and app, in a single file. Double-click it and it opens in your browser, with no server needed. Here the API runs inside the page (`standalone/mock-api.js` follows the same rules as both backends), and your shop is saved in your browser. Rebuild it after changing `web/` with `python3 standalone/build.py`.
+
 ## What's in the app
 
 - **Today**: takings, bookings, rebook rate, a 14-day takings chart, today's chairs, who's due a visit, and suggestions from VALCANTO.
