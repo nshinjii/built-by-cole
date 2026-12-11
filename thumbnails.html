@@ -919,11 +919,18 @@ form.addEventListener('submit',async e=>{
   const fd=new FormData(form); fd.delete('platforms'); fd.set('platforms',plats.join(', ')); fd.set('currency',cur.toUpperCase());
   const btn=form.querySelector('[type=submit]'); btn.disabled=true; btn.firstChild.textContent='Sending… ';
   try{
-    const r=await fetch(FORM_ENDPOINT,{method:'POST',body:fd,headers:{Accept:'application/json'}}); if(!r.ok) throw 0;
+    const r=await fetch(FORM_ENDPOINT,{method:'POST',body:fd,headers:{Accept:'application/json'}});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok||String(data.success)!=='true') throw 0;
     form.hidden=true; const d=document.getElementById('done'); d.hidden=false; d.focus();
   }catch(_){
     btn.disabled=false; btn.firstChild.textContent='Send order ';
-    document.getElementById('msg-err').textContent="That didn't send. Try again, or email hello@byco.dev directly.";
+    document.getElementById('msg-err').textContent="That didn't send. Tap below to send it to me on WhatsApp instead.";
+    const skip=['_gotcha','_subject','about','currency'], lines=['Hi Cole, I filled in the thumbnail order form:'];
+    for(const [k,v] of fd){ if(!skip.includes(k)&&String(v).trim()) lines.push(k.charAt(0).toUpperCase()+k.slice(1).replace('_',' ')+': '+String(v).trim()); }
+    let a=form.querySelector('.wa-fallback');
+    if(!a){ a=document.createElement('a'); a.className='btn wa-btn wa-fallback'; a.target='_blank'; a.rel='noopener'; a.style.marginTop='12px'; a.textContent='Send it on WhatsApp'; form.querySelector('.submit-row').insertAdjacentElement('afterend',a); }
+    a.href='https://wa.me/447865606629?text='+encodeURIComponent(lines.join('\n'));
   }
 });
 
