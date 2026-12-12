@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VALCANTO: the AI front desk for barbershops and salons</title>
+  <meta name="description" content="VALCANTO answers your clients in your shop's voice, fills quiet days and brings regulars back, so every chair stays booked.">
+  <meta property="og:title" content="VALCANTO">
+  <meta property="og:description" content="The AI front desk for barbershops and salons.">
+  <meta name="theme-color" content="#0b0f1f">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/tokens.css">
+  <link rel="stylesheet" href="/static/css/landing.css">
+  <script>document.documentElement.dataset.theme = localStorage.getItem("valcanto-theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")</script>
+</head>
+<body>
+  <div class="aura" aria-hidden="true"><i></i><i></i><i></i></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav-wrap">
+    <nav class="nav glass" aria-label="Main">
+      <a class="wordmark" href="/" aria-label="VALCANTO home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 17 14 33 31 6" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M35.5-3c.6 3.6 1.7 4.7 5.3 5.3-3.6.6-4.7 1.7-5.3 5.3-.6-3.6-1.7-4.7-5.3-5.3 3.6-.6 4.7-1.7 5.3-5.3Z" fill="var(--pole-red)"/></svg>ALCANTO
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">Questions</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="btn btn-small nav-signin" href="/app#signin">Sign in</a>
+        <a class="btn btn-small btn-primary" href="/app#signup">Start free</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Every chair booked. Every message answered.</h1>
+        <p class="lede">VALCANTO is the front desk for barbershops and salons. It replies to clients in your shop's voice, fills quiet days and brings regulars back, while you're mid-fade.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/app#signup">Start free</a>
+          <button class="btn" type="button" data-demo>Try the live demo</button>
+        </div>
+        <p class="hero-note">Free for up to 50 clients. No card needed.</p>
+      </div>
+
+      <div class="hero-stage" aria-label="Example: a client asks for a slot and VALCANTO replies">
+        <div class="pole" aria-hidden="true"><div class="pole-glass"><div class="pole-stripes"></div></div><span class="pole-cap"></span><span class="pole-cap bottom"></span></div>
+        <div class="chat glass" role="img" aria-label="Aisha asks for a slot tomorrow after 5. VALCANTO replies that Marcus has 17:15 free, and the booking is confirmed.">
+          <div class="chat-head">
+            <span class="avatar" style="--hue: 350">AP</span>
+            <div><strong>Aisha Patel</strong><span class="chat-meta">Text message</span></div>
+            <span class="chip chip-live">Live</span>
+          </div>
+          <div class="chat-body">
+            <p class="bubble in" data-step="1">Hiya, have you got anything tomorrow after 5? Need a fade before the weekend</p>
+            <p class="typing" data-step="2"><span></span><span></span><span></span> VALCANTO is writing</p>
+            <div class="bubble out" data-step="3">
+              <p>Hi Aisha! Marcus has tomorrow at 17:15 free. Want me to pop you in?</p>
+              <span class="drafted">Written in your shop's voice in 2 seconds</span>
+            </div>
+            <p class="bubble in" data-step="4">Yes please!</p>
+            <div class="confirm" data-step="5">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3.2 3L15 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Booked: skin fade with Marcus, tomorrow 17:15
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <p class="for-who">Made for barbers, hair salons, nail bars, brow studios and every shop that runs on a diary.</p>
+
+    <section class="day" aria-labelledby="day-title">
+      <h2 id="day-title">A Thursday at Northside Barber Co.</h2>
+      <p class="section-lede">Marcus runs a four-chair shop in Leeds. Here's what VALCANTO handled before he'd finished his coffee, and after.</p>
+      <ol class="timeline">
+        <li class="glass"><time>08:00</time><p><strong>Reminders went out</strong> to 9 clients booked tomorrow. Two moved their slot themselves.</p></li>
+        <li class="glass"><time>10:12</time><p><strong>Aisha asked for a late slot.</strong> VALCANTO found Marcus free at 17:15 and booked her in.</p></li>
+        <li class="glass"><time>13:30</time><p><strong>Next Tuesday looked empty,</strong> so a quiet-day offer went to 38 regulars. 9 booked.</p></li>
+        <li class="glass"><time>17:45</time><p><strong>Review requests</strong> went to the day's happy clients. Four new Google reviews by night.</p></li>
+      </ol>
+    </section>
+
+    <section id="features" class="features" aria-labelledby="features-title">
+      <h2 id="features-title">Everything the front desk does, without the front desk.</h2>
+      <div class="bento">
+        <article class="tile tile-inbox glass">
+          <h3>One inbox, written for you</h3>
+          <p>Texts, WhatsApp and Instagram DMs land in one place. VALCANTO drafts every reply in your tone, with real free slots from your diary.</p>
+          <div class="mini-inbox" aria-hidden="true">
+            <div class="mini-row unread"><span class="avatar" style="--hue: 210">RS</span><div><strong>Reece Shaw</strong><span>How much is a cut and beard?</span></div><em>2m</em></div>
+            <div class="mini-draft">Cut &amp; beard is £32. Want me to find you a slot?</div>
+            <div class="mini-row"><span class="avatar" style="--hue: 140">DH</span><div><strong>Danny Hughes</strong><span>Can't make tomorrow, can I move it?</span></div><em>9m</em></div>
+          </div>
+        </article>
+
+        <article class="tile tile-calendar glass">
+          <h3>Drag to reschedule</h3>
+          <p>A column for each chair. Move a booking and VALCANTO checks the clash for you.</p>
+          <div class="mini-cal" aria-hidden="true">
+            <span style="--c: var(--pole-red); --r: 1 / 3">Jordan<small>Skin fade</small></span>
+            <span style="--c: var(--pole-blue-bright); --r: 2 / 4; --col: 2">Mia<small>Colour</small></span>
+            <span style="--c: var(--mint); --r: 3 / 4; --col: 3">Sam<small>Beard trim</small></span>
+            <span class="dragging" style="--c: var(--amber); --r: 4 / 5; --col: 1">Kofi<small>Classic cut</small></span>
+          </div>
+        </article>
+
+        <article class="tile tile-client glass">
+          <h3>Remembers every cut</h3>
+          <p>Notes, visit history, spend and preferred barber, on every client.</p>
+          <div class="mini-client" aria-hidden="true">
+            <strong>Jordan Walker</strong>
+            <span class="tags"><b>VIP</b><b>Regular</b></span>
+            <q>Skin fade, #1 on the sides, scissors on top.</q>
+            <dl><div><dt>Visits</dt><dd>14</dd></div><div><dt>Spent</dt><dd>£336</dd></div><div><dt>Every</dt><dd>3 weeks</dd></div></dl>
+          </div>
+        </article>
+
+        <article class="tile tile-auto glass">
+          <h3>Runs on autopilot</h3>
+          <div class="mini-toggles" aria-hidden="true">
+            <p><span>Appointment reminders</span><i class="on"></i></p>
+            <p><span>Rebooking nudges</span><i class="on"></i></p>
+            <p><span>Review requests</span><i class="on"></i></p>
+            <p><span>Birthday treat</span><i></i></p>
+          </div>
+        </article>
+
+        <article class="tile tile-campaign glass">
+          <h3>Fill the quiet days</h3>
+          <p>VALCANTO spots the empty afternoons and writes the offer that fills them.</p>
+          <div class="mini-campaign" aria-hidden="true">
+            <p>Tuesdays are quiet at Northside. Book any cut before 2pm and get a free beard tidy.</p>
+            <span>38 sent</span><span>9 booked</span>
+          </div>
+        </article>
+
+        <article class="tile tile-studio glass">
+          <h3>Posts that sound like you</h3>
+          <p>Captions and hashtags for Instagram, TikTok, Facebook and Google, with a live preview.</p>
+          <div class="mini-post" aria-hidden="true">
+            <div class="mini-post-img"></div>
+            <p><strong>northsidebarber</strong> Fresh skin fade from Tom this morning. Sharp lines, zero rush.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing" aria-labelledby="pricing-title">
+      <h2 id="pricing-title">Pick a plan. Change it whenever.</h2>
+      <p class="section-lede">Prices are per shop, per month. Every plan includes the inbox, calendar, client records and export.</p>
+      <div class="plans">
+        <article class="plan glass">
+          <h3>Free</h3>
+          <p class="price"><span>£0</span></p>
+          <ul><li>Up to 50 clients</li><li>25 AI drafts a month</li><li>Inbox, calendar and client records</li></ul>
+          <a class="btn" href="/app#signup">Start free</a>
+        </article>
+        <article class="plan glass">
+          <h3>Starter</h3>
+          <p class="price"><span>£19</span>/month</p>
+          <ul><li>Up to 500 clients</li><li>300 AI drafts a month</li><li>Reminders and rebooking nudges</li></ul>
+          <a class="btn" href="/app#signup">Choose Starter</a>
+        </article>
+        <article class="plan plan-best glass">
+          <h3>Pro <span class="chip">Most shops pick this</span></h3>
+          <p class="price"><span>£49</span>/month</p>
+          <ul><li>Unlimited clients</li><li>2,000 AI drafts a month</li><li>Campaigns and Content Studio</li></ul>
+          <a class="btn btn-primary" href="/app#signup">Choose Pro</a>
+        </article>
+        <article class="plan glass">
+          <h3>Business</h3>
+          <p class="price"><span>£99</span>/month</p>
+          <ul><li>Unlimited AI drafts</li><li>Several locations</li><li>Onboarding call with our team</li></ul>
+          <a class="btn" href="/app#signup">Choose Business</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions shop owners ask</h2>
+      <div class="faq-list">
+        <details class="glass"><summary>Do my clients need to download anything?</summary><p>No. They message you the way they already do, by text, WhatsApp or Instagram, and get replies the same way.</p></details>
+        <details class="glass"><summary>Will the replies sound like a robot?</summary><p>Pick friendly, professional or laid-back in your business profile and every draft follows it. You see each draft before it goes, and you can edit it.</p></details>
+        <details class="glass"><summary>What happens when I hit my plan's limit?</summary><p>Nothing breaks. Your clients, bookings and messages stay as they are. You just can't add new clients or AI drafts until next month, or until you upgrade.</p></details>
+        <details class="glass"><summary>Can I take my client list with me?</summary><p>Yes. Export clients and bookings as a spreadsheet (CSV) whenever you like, on any plan.</p></details>
+        <details class="glass"><summary>Who can see my clients' details?</summary><p>Only people signed in to your shop's account. Passwords are stored hashed, never as plain text, and each shop's data is kept separate.</p></details>
+      </div>
+    </section>
+
+    <section class="closing glass" aria-labelledby="closing-title">
+      <h2 id="closing-title">Your diary, full by Friday.</h2>
+      <p>Set up takes about ten minutes. Bring your client list, or start from scratch.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/app#signup">Start free</a>
+        <button class="btn" type="button" data-demo>Try the live demo</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="wordmark" href="/" aria-label="VALCANTO home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 17 14 33 31 6" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M35.5-3c.6 3.6 1.7 4.7 5.3 5.3-3.6.6-4.7 1.7-5.3 5.3-.6-3.6-1.7-4.7-5.3-5.3 3.6-.6 4.7-1.7 5.3-5.3Z" fill="var(--pole-red)"/></svg>ALCANTO
+    </a>
+    <p>© 2026 VALCANTO. The AI front desk for service businesses.</p>
+  </footer>
+
+  <script src="/static/vendor/motion.js" defer></script>
+  <script src="/static/js/landing.js" defer></script>
+</body>
+</html>

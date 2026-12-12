@@ -1,0 +1,68 @@
+{
+ "reply": {
+  "intents": [
+   {"id": "move", "keywords": ["can't make", "cant make", "cancel", "move it", "reschedule", "rearrange", "running late"]},
+   {"id": "booking", "keywords": ["book", "appointment", "slot", "available", "anything", "space", "squeeze", "tomorrow", "today", "free"]},
+   {"id": "price", "keywords": ["how much", "price", "cost", "£", "charge"]},
+   {"id": "hours", "keywords": ["open", "shut", "close", "hours", "what time"]},
+   {"id": "thanks", "keywords": ["thanks", "thank you", "cheers", "unreal", "class", "love it"]},
+   {"id": "voucher", "keywords": ["voucher", "gift"]}
+  ],
+  "templates": {
+   "move": {
+    "friendly": ["No worries at all, {first_name}! I've got {next_slot} with {staff} - want me to move you to that?", "Totally fine, {first_name}. {staff} has {next_slot} free. Shall I swap you over?"],
+    "professional": ["Thanks for letting us know, {first_name}. The next available time with {staff} is {next_slot}. Would you like me to move your booking?", "Of course, {first_name}. I can offer {next_slot} with {staff}. Shall I confirm that for you?"],
+    "laid_back": ["All good {first_name}, happens to everyone. {staff}'s free {next_slot} - that work?", "No stress! {next_slot} with {staff}? Say the word and it's yours."]
+   },
+   "booking": {
+    "friendly": ["Hi {first_name}! {staff} has {next_slot} free - want me to pop you in?", "Hey {first_name}, we can do {next_slot} with {staff}. Shall I book it?"],
+    "professional": ["Hello {first_name}, the next available appointment with {staff} is {next_slot}. Would you like me to reserve it?", "Thank you, {first_name}. I can offer {next_slot} with {staff}. Shall I confirm?"],
+    "laid_back": ["Yes mate, {staff}'s got {next_slot}. Want it?", "Sorted - {next_slot} with {staff}? Just say yes."]
+   },
+   "price": {
+    "friendly": ["Hi {first_name}! {price_list}. You can book any time at {booking_link} - see you soon!", "Great question! {price_list}. Want me to find you a slot?"],
+    "professional": ["Thank you for getting in touch, {first_name}. Our prices: {price_list}. You can book online at {booking_link}.", "Hello {first_name}, {price_list}. I'd be happy to arrange an appointment for you."],
+    "laid_back": ["{price_list}. Book whenever at {booking_link}", "Easy - {price_list}. Want a slot?"]
+   },
+   "hours": {
+    "friendly": ["Hi {first_name}! We're open {hours}. Come and see us!", "We're open {hours}, {first_name}. Want me to save you a chair?"],
+    "professional": ["Hello {first_name}, our opening hours are {hours}.", "Thank you for asking, {first_name}. We are open {hours}."],
+    "laid_back": ["We're open {hours}", "{hours} - swing by whenever."]
+   },
+   "thanks": {
+    "friendly": ["Thank you so much, {first_name}! Made our day. If you get a sec, a quick Google review really helps us out.", "Means a lot, {first_name}! See you next time."],
+    "professional": ["Thank you for your kind words, {first_name}. We look forward to seeing you again.", "We appreciate it, {first_name}. A short Google review would help us greatly."],
+    "laid_back": ["Appreciate you {first_name}!", "Cheers {first_name}, see you next time."]
+   },
+   "voucher": {
+    "friendly": ["We do, {first_name}! Any amount - I can send you a link to buy one now if you like?"],
+    "professional": ["Yes, {first_name}, gift vouchers are available in any amount. Shall I send you a purchase link?"],
+    "laid_back": ["Yep, any amount. Want the link?"]
+   },
+   "default": {
+    "friendly": ["Hi {first_name}! Thanks for your message - how can we help? You can also book at {booking_link}.", "Hey {first_name}, thanks for getting in touch! What can we do for you?"],
+    "professional": ["Hello {first_name}, thank you for your message. How can we help you today?", "Thank you for contacting {business}, {first_name}. How may we help?"],
+    "laid_back": ["Hey {first_name}, what can we do for you?", "Alright {first_name}! What's up?"]
+   }
+  }
+ },
+ "campaign": {
+  "goals": {
+   "winback": {"name": "We miss you", "templates": ["Hi {first_name}, it's been a while! Your chair at {business} is waiting - get {offer} your next visit this month. Book: {booking_link}", "{first_name}, long time no see! Come back to {business} this month and get {offer}. Grab a slot: {booking_link}"]},
+   "quiet_day": {"name": "Fill {day}", "templates": ["{day}s are nice and quiet at {business}. Book any cut on {day} and get {offer}. {booking_link}", "Skip the Saturday queue - come in on {day} and get {offer}. Book: {booking_link}"]},
+   "new_service": {"name": "Something new", "templates": ["New at {business}: we've just added something you'll like. First 20 bookings get {offer}. {booking_link}", "Big news from {business} - try our newest service this month and get {offer}. {booking_link}"]},
+   "holiday": {"name": "Holiday rush", "templates": ["The holiday rush is coming - book your cut at {business} now before the slots go. {offer} for early bookers. {booking_link}", "Look sharp for the holidays! Book at {business} this week for {offer}. {booking_link}"]}
+  },
+  "offers": {"winback": "£5 off", "quiet_day": "a free beard tidy", "new_service": "20% off", "holiday": "10% off"}
+ },
+ "content": {
+  "platforms": {
+   "instagram": {"templates": ["{topic} at {business}. Sharp, clean and done properly. Book through the link in bio.", "Fresh out the chair: {topic}. This is what we do every day at {business}.", "Swipe for the before and after. {topic}, {city} style."], "tag": "#instabarber"},
+   "tiktok": {"templates": ["POV: you finally booked the {topic} you've been thinking about.", "60 seconds of {topic}. Sound on.", "Rating {topic} out of 10. Comment yours."], "tag": "#barbertok"},
+   "facebook": {"templates": ["{topic} - now booking at {business}. Call {phone} or book online at {booking_link}.", "Our team has been busy with {topic} this week. Thanks to everyone who came in! Book your next visit at {booking_link}.", "Looking for {topic} in {city}? We've got slots this week at {business}."], "tag": "#supportlocal"},
+   "google": {"templates": ["{topic} at {business}, {city}. Walk-ins welcome, or book at {booking_link}.", "This week at {business}: {topic}. Open today - book online in under a minute.", "{topic} by our team in {city}. Book at {booking_link}."], "tag": "#localbusiness"}
+  },
+  "base_tags": ["#barbershop", "#freshcut"],
+  "ideas": ["Before and after reel of a skin fade", "Meet the team: 15 seconds with each barber", "Time-lapse of a full Saturday in the shop", "Client of the week (with their permission)", "Beard care tip: how to keep your line-up sharp", "Behind the chair: tools we can't live without", "Poll: which fade should we film next?", "Quiet-day offer story with a countdown"]
+ }
+}
