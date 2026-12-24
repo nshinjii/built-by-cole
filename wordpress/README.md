@@ -18,6 +18,7 @@ Needs WordPress 6.6+ and PHP 8.0+. No other plugins are needed.
 
 - **Prices, contact details, launch offer:** Settings > Byco. Changes show everywhere.
 - **Projects:** Projects > Add project. Set the main image (desktop), phone image, colour, link and whether it is a client site, your own or a concept. Order by the Order field.
+- **Chat box:** switch it on or off in Settings > Byco. The starting replies are in `plugins/byco-core/chat/replies.txt`. Add your own under Chat replies; one with the same question replaces the original. Matching happens in the visitor's browser and nothing they type is sent or saved.
 - **Enquiries:** emailed, and kept under Enquiries for 12 months.
 - **Pages and search text:** edit the page as normal; the search title and description are at the bottom.
 

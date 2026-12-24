@@ -63,3 +63,32 @@ add_action(
 		register_block_pattern_category( 'byco', array( 'label' => 'Byco' ) );
 	}
 );
+
+/** Gives each main page its own colour. The CSS does the rest. */
+add_filter(
+	'body_class',
+	static function ( array $classes ): array {
+		$tops = array(
+			'websites'     => 'lilac',
+			'prices'       => 'gold',
+			'videos'       => 'ink',
+			'about'        => 'violet',
+			'contact'      => 'lilac',
+			'thumbnails'   => 'gold',
+			'porthcawl'    => 'violet',
+			'bridgend'     => 'gold',
+			'website-cost' => 'lilac',
+		);
+		if ( is_front_page() ) {
+			$classes[] = 'top-violet';
+		} elseif ( is_post_type_archive( 'byco_project' ) || is_404() ) {
+			$classes[] = 'top-ink';
+		} elseif ( is_page() ) {
+			$slug = get_post_field( 'post_name', get_queried_object_id() );
+			if ( isset( $tops[ $slug ] ) ) {
+				$classes[] = 'top-' . $tops[ $slug ];
+			}
+		}
+		return $classes;
+	}
+);

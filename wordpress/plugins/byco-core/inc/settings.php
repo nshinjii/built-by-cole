@@ -18,6 +18,7 @@ function byco_defaults(): array {
 		'youtube'       => 'https://www.youtube.com/@builtbycolewales',
 		'offer_on'      => '1',
 		'offer_text'    => 'My next 5 clients get their first 3 months of hosting and updates free.',
+		'chat_on'       => '1',
 		'google_verify' => "google40c8d48fa863497b.html\ngoogle8729a245990f24ab.html",
 		'plans'         => array(
 			'starter'  => array(
@@ -102,6 +103,7 @@ function byco_sanitize_settings( $input ): array {
 		'youtube'       => esc_url_raw( $input['youtube'] ?? '', array( 'https' ) ),
 		'offer_on'      => empty( $input['offer_on'] ) ? '' : '1',
 		'offer_text'    => sanitize_text_field( $input['offer_text'] ?? '' ),
+		'chat_on'       => empty( $input['chat_on'] ) ? '' : '1',
 		'google_verify' => sanitize_textarea_field( $input['google_verify'] ?? '' ),
 		'plans'         => array(),
 	);
@@ -177,6 +179,9 @@ function byco_settings_page(): void {
 			<h2>Launch offer</h2>
 			<p><label><input type="checkbox" name="byco_settings[offer_on]" value="1" <?php checked( $s['offer_on'], '1' ); ?>> Show the offer on the site</label></p>
 			<p><label for="byco-offer">Offer text</label><br><input class="large-text" id="byco-offer" name="byco_settings[offer_text]" value="<?php echo esc_attr( $s['offer_text'] ); ?>"></p>
+			<h2>Chat box</h2>
+			<p><label><input type="checkbox" name="byco_settings[chat_on]" value="1" <?php checked( $s['chat_on'], '1' ); ?>> Show the chat box on the site</label></p>
+			<p>Add or change what it says under Chat replies.</p>
 			<?php foreach ( $s['plans'] as $key => $plan ) : ?>
 				<h2><?php echo esc_html( $plan['name'] ); ?> plan</h2>
 				<table class="form-table" role="presentation">

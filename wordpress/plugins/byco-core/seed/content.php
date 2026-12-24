@@ -351,11 +351,10 @@ function byco_seed_pages(): array {
 			'',
 			true
 		)
+		. "<!-- wp:byco/projects /-->\n\n"
 		. byco_split(
-			byco_h( 'Have a look first' ),
-			byco_p( 'My work is live and you can click around it yourself. That tells you more than I can.' )
-			. "<!-- wp:html -->\n<p class=\"actions\"><a class=\"btn btn--line\" href=\"/work/\">See my work</a></p>\n<!-- /wp:html -->\n\n"
-			. byco_p( 'You can also find me on <a href="https://www.instagram.com/builtbycolewales">Instagram</a>, <a href="https://www.tiktok.com/@builtbycolewales">TikTok</a> and <a href="https://www.youtube.com/@builtbycolewales">YouTube</a>.' )
+			byco_h( 'Find me online' ),
+			byco_p( 'I\'m on <a href="https://www.instagram.com/builtbycolewales">Instagram</a>, <a href="https://www.tiktok.com/@builtbycolewales">TikTok</a> and <a href="https://www.youtube.com/@builtbycolewales">YouTube</a>.' )
 		)
 		. byco_ask(),
 	);
@@ -400,6 +399,7 @@ function byco_seed_pages(): array {
 			byco_p( 'Cafés, takeaways, B&amp;Bs, holiday lets, surf schools, barbers, trades and gyms. If customers need to find you, see your prices and get hold of you, a proper website does that better than a Facebook page.' )
 			. byco_p( 'In summer the town fills up with people on their phones looking for somewhere to eat or stay. A page that loads fast, with a call button and a map, puts you in front of them.' )
 		)
+		. "<!-- wp:byco/projects {\"limit\":1} /-->\n\n"
 		. byco_split(
 			byco_h( 'What it costs' ),
 			byco_p( 'Plans start at £15 a month after £149 to build it, and that covers hosting and updates. You get a fixed price before I start. Have a look at <a href="/prices/">the plans</a>, or read <a href="/website-cost/">what websites usually cost</a> if you\'re shopping around.' )
@@ -426,6 +426,7 @@ function byco_seed_pages(): array {
 			byco_p( 'A clean, quick site that works properly on phones. Your services, prices, photos and opening hours, with buttons so people can call, WhatsApp or send a booking request.' )
 			. byco_p( 'It suits trades, salons, barbers, cafés, gyms, coaches and cleaners: anyone who gets most of their work from people nearby searching on Google. Bigger plans add more pages, a gallery or reviews page, and a blog.' )
 		)
+		. "<!-- wp:byco/projects {\"limit\":1} /-->\n\n"
 		. byco_split(
 			byco_h( 'What it costs' ),
 			byco_p( 'Plans start at £15 a month after £149 to build it. That covers hosting and updates, and I tell you the price before I start. See <a href="/prices/">the plans</a>, or <a href="/website-cost/">what each option really costs</a> if you\'re thinking of doing it yourself.' )

@@ -67,7 +67,7 @@ function byco_block_logo(): string {
 function byco_block_cut_heading( array $a ): string {
 	$one  = esc_html( $a['line1'] );
 	$two  = esc_html( $a['line2'] );
-	return '<h1 class="cut-heading"><span class="screen-reader-text">' . "$one $two" . '</span><span class="cut-heading__line" aria-hidden="true">' . $one . '</span><span class="cut-heading__cut" aria-hidden="true"><span class="cut-heading__top">' . $two . '</span><span class="cut-heading__bottom">' . $two . '</span></span></h1>';
+	return '<h1 class="cut-heading"><span class="screen-reader-text">' . "$one $two" . '</span><span class="cut-heading__line" aria-hidden="true">' . $one . '</span><span class="cut-heading__cut" aria-hidden="true">' . str_repeat( '<span class="cut-heading__slice">' . $two . '</span>', 4 ) . '</span></h1>';
 }
 
 /**
