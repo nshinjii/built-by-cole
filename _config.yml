@@ -1,0 +1,4 @@
+# GitHub Pages: files that stay in the repository but are not part of the website.
+exclude:
+  - README.md
+  - downloaded-skills

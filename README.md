@@ -1,67 +1,44 @@
-# Built by Cole
+# Byco
 
-The website for **Built by Cole**: websites and 60-second videos for small businesses in Porthcawl and South Wales.
+The website for **Byco** (Built by Cole): websites and short videos for small businesses in Porthcawl and South Wales.
 
 **Live site:** [byco.dev](https://byco.dev) · **Contact:** [hello@byco.dev](mailto:hello@byco.dev)
 
----
+Plain HTML, CSS and JavaScript, served free by GitHub Pages from the `main` branch. There is no build step. Anything merged into `main` is live about a minute later.
 
-## About
+## Where things are
 
-A fast, static site written in plain HTML, CSS and JavaScript, with no frameworks and no build step. It has a dark, Apple-inspired design (true black, graphite panels, system fonts, one purple accent), works on any screen size, and is set up for local search (page titles, descriptions, sitemap and business info for Google).
-
-## Pages
-
-| Page | What it's for |
+| Path | What it is |
 | --- | --- |
-| [`index.html`](index.html) | Homepage: what I do, recent work, plans and the quote form |
-| [`work.html`](work.html) | Client and personal projects |
-| [`prices.html`](prices.html) | Website plans: one-off setup plus a monthly fee |
-| [`videos.html`](videos.html) | Short-form videos for Shorts, TikTok and Reels |
-| [`thumbnails.html`](thumbnails.html) | Thumbnail design for YouTube, TikTok and Instagram, kept separate from the main site |
-| [`about.html`](about.html) | About me |
-| [`contact.html`](contact.html) | Free quote form |
-| [`privacy.html`](privacy.html), [`terms.html`](terms.html), [`404.html`](404.html) | Legal pages and the not-found page |
+| `index.html` | Homepage |
+| `work/`, `work/sg0hann/`, `work/nshinji-media/` | Work, and one page per project |
+| `websites/`, `prices/`, `videos/`, `thumbnails/` | What I offer |
+| `porthcawl/`, `bridgend/`, `website-cost/` | Pages for local searches and price questions |
+| `about/`, `contact/`, `thanks/`, `privacy/`, `terms/`, `404.html` | Everything else. `thanks/` shows after an enquiry is sent |
+| `work.html`, `prices.html` and the other `.html` files at the top | Old addresses. Each one only moves people to the new page. Keep them |
+| `css/site.css` | The design |
+| `css/base.css` | Layout basics carried over from the WordPress version. Rarely needs touching |
+| `js/form.js` | The enquiry form, sent through [Web3Forms](https://web3forms.com) |
+| `js/chat.js`, `chat/replies.json` | The chat box and its replies |
+| `js/site.js` | Phone menu and small touches |
+| `google*.html`, `CNAME` | Google verification and the web address. Leave these alone |
 
-## Folder layout
+## Changing things
 
-```
-css/style.css     shared styles
-js/main.js        shared scripts (plans, currency, forms, animations)
-img/              screenshots of client work
-thumbnails/       thumbnail images shown on thumbnails.html
-CNAME             custom domain (byco.dev)
-sitemap.xml       pages listed for search engines
-robots.txt        crawler rules
-```
+- **Words or prices:** edit the page's `index.html`. Prices also appear on the homepage, `prices/`, `website-cost/`, the local pages and in `chat/replies.json`, so search the whole project for the old number.
+- **Header or footer:** they are repeated in every page, so change every page.
+- **CSS or JavaScript:** after a change, change the `?v=` code after that file's name in every page, so browsers fetch the new copy.
+- **A new page:** copy an existing folder, change the title, description, canonical address and share tags at the top, then add it to `sitemap.xml`.
+- **Where enquiries go:** set in the Web3Forms account that owns the form's access key. The key in the page is made to be public.
 
-## Running it locally
-
-No install needed. Open `index.html` in a browser, or run a small local server so links work the same as on the live site:
+## Running it on your computer
 
 ```bash
 python -m http.server 8000
 ```
 
-Then go to http://localhost:8000.
-
-## Adding a thumbnail
-
-1. Put the image in `thumbnails/` (.jpg or .webp, about 1280px wide, under 300KB).
-2. In `thumbnails.html`, add it to the `THUMBS` list near the top of the script:
-   ```js
-   {src:'/thumbnails/my-thumb.jpg', alt:'What the thumbnail shows', platform:'youtube'},
-   ```
-   `platform` is `youtube`, `tiktok` or `instagram`.
-
-Thumbnail prices are in the `PACKS` list in the same script, in US dollars; the £ price is worked out automatically.
-
-## Find me
-
-- YouTube: [@builtbycolewales](https://www.youtube.com/@builtbycolewales)
-- TikTok: [@builtbycolewales](https://www.tiktok.com/@builtbycolewales)
-- Instagram: [@builtbycolewales](https://www.instagram.com/builtbycolewales)
+Then open http://localhost:8000.
 
 ---
 
-© Built by Cole. All rights reserved. The code and content are here so you can see how the site is built, not for reuse.
+© Byco. All rights reserved. The code and content are here so you can see how the site is built, not for reuse.
