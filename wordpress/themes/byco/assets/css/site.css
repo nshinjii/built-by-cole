@@ -57,13 +57,13 @@ body { --top: #fff; --top-ink: var(--ink); }
 .top-gold { --top: #f2b544; }
 .top-lilac { --top: #c9b4ff; }
 [class*="top-"] .site-header, [class*="top-"] .page-top, .top-violet .hero { background: var(--top); color: var(--top-ink); }
-[class*="top-"] .page-top { width: 100vw; max-width: none !important; margin-inline: calc(50% - 50vw) !important; padding: clamp(2rem, 6vw, 5.5rem) max(var(--edge), (100vw - 91rem) / 2) calc(var(--cut) + clamp(1rem, 3vw, 2.5rem)); clip-path: polygon(0 -1px, 100% -1px, 100% calc(100% - var(--cut)), 0 100%); }
+[class*="top-"] .page-top { width: 100vw; max-width: none !important; margin-inline: calc(50% - 50vw) !important; padding: clamp(2rem, 6vw, 5.5rem) max(50vw - 50%, 50vw - 45.5rem) calc(var(--cut) + clamp(1rem, 3vw, 2.5rem)); clip-path: polygon(0 -1px, 100% -1px, 100% calc(100% - var(--cut)), 0 100%); }
 [class*="top-"] .page-top h1 { font-size: clamp(3rem, 9vw, 9rem); line-height: 0.93; letter-spacing: -0.05em; max-width: 10em; }
 [class*="top-"] .wp-block-post-content > .split:first-child { margin-top: clamp(1.5rem, 3vw, 2.5rem) !important; }
 :is(.top-violet, .top-ink) .site-header :focus-visible, :is(.top-violet, .top-ink) .hero :focus-visible { outline-color: #fff; }
 
 /* Header */
-.site-header { padding: 0.9rem var(--edge); min-height: 4.75rem; background: #fff; position: relative; z-index: 2; }
+.site-header { padding: 0.9rem max(var(--edge), (100% - 91rem) / 2); min-height: 4.75rem; background: #fff; position: relative; z-index: 2; }
 .logo { display: inline-flex; align-items: baseline; font-size: 1.85rem; font-weight: 720; letter-spacing: -0.05em; line-height: 1; text-decoration: none; color: inherit; padding: 0.35rem 0; }
 .mark { height: 0.735em; width: auto; margin-right: 0.015em; }
 .site-nav { font-weight: 560; font-size: 1.05rem; }
@@ -134,6 +134,7 @@ body { --top: #fff; --top-ink: var(--ink); }
 .stages .stage:nth-child(even) .stage__shots { padding: 0 0 0 7%; }
 @media (min-width: 900px) {
 	.stage__head { grid-template-columns: minmax(0, 1fr) minmax(16rem, 24rem); align-items: end; }
+	.stages .stage__name { font-size: clamp(3.25rem, 19vw - 5.6rem, 13rem); }
 }
 
 /* Screenshots, cut on the same line. --at is where the cut crosses the middle. */

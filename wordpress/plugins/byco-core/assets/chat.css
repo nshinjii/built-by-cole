@@ -51,3 +51,7 @@
 }
 @media (prefers-reduced-motion: reduce) { .chat, .chat__cole, .chat__you { animation: none; } }
 @media print { .chat, .chat-launch { display: none; } }
+
+/* WordPress.com pins a badge to the corner until the site is launched. Keep the chat and contact bar usable while it's there. */
+body:has(#wpcom-preview-site-badge) :is(.chat, .contact-bar) { z-index: 99999; }
+body:has(#wpcom-preview-site-badge) .chat-launch { bottom: 6.75rem; }
