@@ -2,7 +2,7 @@
 
 The website for **Byco** (Built by Cole): websites and short videos for small businesses in Porthcawl and South Wales.
 
-**Live site:** [byco.dev](https://byco.dev) · **Contact:** [hello@byco.dev](mailto:hello@byco.dev)
+**Live site:** [byco.dev](https://byco.dev) · **Contact:** [projects@byco.dev](mailto:projects@byco.dev)
 
 Plain HTML, CSS and JavaScript, served free by GitHub Pages from the `main` branch. There is no build step. Anything merged into `main` is live about a minute later.
 
