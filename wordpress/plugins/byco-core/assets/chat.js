@@ -140,7 +140,7 @@
 			el(
 				'div',
 				{ class: 'chat__top' },
-				el( 'div', {}, el( 'h2', { id: 'byco-chat-title' }, 'Ask Byco' ), el( 'p', {}, 'Written by Cole, sent automatically' ) ),
+				el( 'div', {}, el( 'h2', { id: 'byco-chat-title' }, 'Ask Byco' ), el( 'p', {}, 'Automatic replies' ) ),
 				el( 'button', { type: 'button', class: 'chat__close', 'aria-label': 'Close chat', onclick: () => toggle( false ) } )
 			),
 			log,
