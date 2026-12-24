@@ -1,0 +1,2510 @@
+[
+ {
+  "q": "Hello",
+  "w": "hi hey hiya yo alright mate morning afternoon evening sup shwmae helo greetings",
+  "a": "Hi! Ask me about prices, how it works, or what a site for your business could look like.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ],
+   [
+    "See my work",
+    "/work/"
+   ]
+  ]
+ },
+ {
+  "q": "How are you?",
+  "w": "how you doing hows it going you ok you alright",
+  "a": "All good, thanks. What can I help with?",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ],
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Thank you",
+  "w": "thanks cheers ta diolch nice one appreciated brilliant",
+  "a": "No problem. If anything else comes up, just ask.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Goodbye",
+  "w": "bye see you later cya laters im done thats all",
+  "a": "See you. Your quote is a couple of lines away whenever you want it.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Okay",
+  "w": "ok cool great sound fine alright then perfect lovely",
+  "a": "Good stuff. Anything else you want to know?",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ],
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Is this a real person?",
+  "w": "robot bot ai human automatic are you real am i talking to cole automated chatbot",
+  "a": "These replies are automatic. To get me, Cole, send a WhatsApp or call.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "Call Cole",
+    "tel:+447865606629"
+   ]
+  ]
+ },
+ {
+  "q": "Can I talk to Cole?",
+  "w": "speak person human someone chat to talk to you directly real",
+  "a": "Yes. WhatsApp is the easiest way to get me, or you can call.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "Call Cole",
+    "tel:+447865606629"
+   ]
+  ]
+ },
+ {
+  "q": "What can you help with?",
+  "w": "help what can you do options menu what do i ask",
+  "a": "Prices, plans, how long things take, what you need to send, videos, thumbnails, and what a site for your type of business would include.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ],
+   [
+    "About websites",
+    "/websites/"
+   ],
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "That did not answer my question",
+  "w": "wrong not helpful useless didnt help confused dont understand what",
+  "a": "Sorry about that. Send me the question on WhatsApp and I'll answer it myself.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "What is your name?",
+  "w": "whats your name who am i speaking to",
+  "a": "I'm Cole. Byco is short for Built by Cole.",
+  "l": [
+   [
+    "About me",
+    "/about/"
+   ]
+  ]
+ },
+ {
+  "q": "Who are you?",
+  "w": "who is cole who runs byco about you owner who is behind this",
+  "a": "I'm Cole. I'm based in Porthcawl and I make websites and short videos for small businesses and creators.",
+  "l": [
+   [
+    "About me",
+    "/about/"
+   ]
+  ]
+ },
+ {
+  "q": "What does Byco mean?",
+  "w": "byco name meaning stand for built by cole",
+  "a": "It's short for Built by Cole.",
+  "l": [
+   [
+    "About me",
+    "/about/"
+   ]
+  ]
+ },
+ {
+  "q": "What do you do?",
+  "w": "services offer what do you make what is this what does byco do",
+  "a": "I design and build websites, host them and keep them up to date. I also make short videos and thumbnails.",
+  "l": [
+   [
+    "About websites",
+    "/websites/"
+   ],
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "Where are you based?",
+  "w": "location where are you located address office from town",
+  "a": "Porthcawl, in South Wales.",
+  "l": [
+   [
+    "Porthcawl",
+    "/porthcawl/"
+   ]
+  ]
+ },
+ {
+  "q": "Is it just you?",
+  "w": "who made this site one person team staff agency company how many people solo freelancer",
+  "a": "Just me. You message me, I build it, and I'm still the one who answers afterwards.",
+  "l": [
+   [
+    "About me",
+    "/about/"
+   ]
+  ]
+ },
+ {
+  "q": "Who will I deal with?",
+  "w": "point of contact account manager who do i speak to",
+  "a": "Me, from the first message to long after your site is live.",
+  "l": [
+   [
+    "About me",
+    "/about/"
+   ],
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you outsource?",
+  "w": "subcontract someone else build abroad overseas who builds it",
+  "a": "No. I build every site myself.",
+  "l": [
+   [
+    "About me",
+    "/about/"
+   ]
+  ]
+ },
+ {
+  "q": "What makes you different?",
+  "w": "why choose you why byco better than others why should i pick you",
+  "a": "The price is fixed before you pay, the web address is in your name, and updates are included every month. And you deal with one person.",
+  "l": [
+   [
+    "See my work",
+    "/work/"
+   ],
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Are you an agency?",
+  "w": "big company agency freelancer",
+  "a": "No, I'm one person. You get my number instead of an account manager.",
+  "l": [
+   [
+    "About me",
+    "/about/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I trust you?",
+  "w": "legit scam safe real business genuine trustworthy reliable",
+  "a": "Fair question. Have a click around the sites I've made, get your price in writing first, and don't pay anything until you say yes.",
+  "l": [
+   [
+    "See my work",
+    "/work/"
+   ],
+   [
+    "See sg0hann",
+    "/work/sg0hann/"
+   ]
+  ]
+ },
+ {
+  "q": "How long have you been doing this?",
+  "w": "experience years started qualified how old is byco",
+  "a": "Ask me directly and I'll tell you. My work is live, so you can also judge it for yourself.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "See my work",
+    "/work/"
+   ]
+  ]
+ },
+ {
+  "q": "Are you on social media?",
+  "w": "instagram facebook follow socials handle your",
+  "a": "Yes, I'm @builtbycolewales on Instagram, TikTok and YouTube.",
+  "l": [
+   [
+    "About me",
+    "/about/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you speak Welsh?",
+  "w": "cymraeg welsh language bilingual siarad",
+  "a": "Ask me about Welsh or bilingual pages on WhatsApp and I'll tell you what I can do for your site.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Can I see your work?",
+  "w": "see examples portfolio examples projects sites youve made previous show me samples case studies",
+  "a": "Yes. Every site on the work page is live, so you can open it and look around.",
+  "l": [
+   [
+    "See my work",
+    "/work/"
+   ]
+  ]
+ },
+ {
+  "q": "Who have you worked with?",
+  "w": "clients customers who else",
+  "a": "sg0hann, a Fortnite creator, is the client site on show. nshinji media is my own channel's site.",
+  "l": [
+   [
+    "See sg0hann",
+    "/work/sg0hann/"
+   ],
+   [
+    "See nshinji media",
+    "/work/nshinji-media/"
+   ]
+  ]
+ },
+ {
+  "q": "Tell me about the sg0hann site",
+  "w": "sgohann sg0hann fortnite creator website gaming",
+  "a": "It's an official site for an OG Fortnite creator: videos, maps, community links and sponsors. It updates itself every hour.",
+  "l": [
+   [
+    "See sg0hann",
+    "/work/sg0hann/"
+   ]
+  ]
+ },
+ {
+  "q": "What is nshinji media?",
+  "w": "nshinji media link in bio page music",
+  "a": "It's my own gaming, music and streams channel. The site puts the videos, music and streams on one page.",
+  "l": [
+   [
+    "See nshinji media",
+    "/work/nshinji-media/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you have reviews?",
+  "w": "any reviews testimonials feedback ratings what do people say recommend google reviews trustpilot",
+  "a": "sg0hann said: \"Cole cooked. 100% worth it.\" You can see the site that's about.",
+  "l": [
+   [
+    "See sg0hann",
+    "/work/sg0hann/"
+   ]
+  ]
+ },
+ {
+  "q": "Have you worked with businesses like mine?",
+  "w": "my industry similar business same trade sector",
+  "a": "Tell me what you do and I'll tell you straight whether I've made one like it, and what I'd build for you.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "See my work",
+    "/work/"
+   ]
+  ]
+ },
+ {
+  "q": "Can you make a site like that for me?",
+  "w": "same as sg0hann like this one copy that style want one like",
+  "a": "I can make something in that spirit that fits your business. Tell me which site you liked.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=website"
+   ]
+  ]
+ },
+ {
+  "q": "Will my site look like a template?",
+  "w": "unique custom design template same as everyone generic",
+  "a": "It's designed around your business: your photos, colours and what your customers look for.",
+  "l": [
+   [
+    "See my work",
+    "/work/"
+   ]
+  ]
+ },
+ {
+  "q": "How much is a website?",
+  "w": "whats the price prices cost price how much charge fee pricing quote rates expensive money website site",
+  "a": "From £15 a month, plus £149 to build it. Hosting and updates are included. Bigger sites are £29 or £49 a month.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ],
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "What plans do you have?",
+  "w": "packages tiers options compare difference between plans",
+  "a": "Three. Starter is one page at £15 a month, Business is up to 5 pages at £29, and Pro is up to 10 pages at £49. Each has a one-off build cost.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "How much is Starter?",
+  "w": "starter plan cheapest basic one page single page small",
+  "a": "£149 to build, then £15 a month. You get one page with your services, prices, opening hours, a map and contact buttons.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ],
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "How much is Business?",
+  "w": "business plan middle five pages 5 pages",
+  "a": "£249 to build, then £29 a month. Up to 5 pages, a booking or quote button, and local SEO. It's the one I suggest to most businesses.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ],
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "How much is Pro?",
+  "w": "pro plan biggest ten pages 10 pages top",
+  "a": "£399 to build, then £49 a month. Up to 10 pages, with a booking request form, a blog and monthly visitor stats.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=pro"
+   ],
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Which plan should I pick?",
+  "w": "which plan best for me recommend right one help me choose what do i need",
+  "a": "If people only need to find you and call, go Starter. If you have several services or want bookings, go Business. If you want a blog, stats and lots of pages, go Pro.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=not-sure"
+   ]
+  ]
+ },
+ {
+  "q": "What is your cheapest option?",
+  "w": "cheap budget lowest low cost affordable least cant afford tight",
+  "a": "Starter: £149 to build, then £15 a month with hosting and updates included.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ]
+  ]
+ },
+ {
+  "q": "Are there hidden costs?",
+  "w": "hidden fees extra charges surprise catch anything else to pay",
+  "a": "No. The price is agreed in writing first. The one thing on top is your web address, usually about £8 to £16 a year.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "What does the setup fee cover?",
+  "w": "setup fee build cost one off upfront why pay setup",
+  "a": "Designing and building the site and putting it live. You pay it once.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "What does the monthly price cover?",
+  "w": "can i pay monthly monthly fee what for why monthly included upkeep subscription",
+  "a": "Hosting, fixes, and update time each month: 1 hour on Starter, 2 on Business and 4 on Pro.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I pay yearly?",
+  "w": "annual yearly year upfront pay for the year",
+  "a": "Yes, and you get 2 months free. The first year including the build is £299, £539 or £889.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "How much is it after the first year?",
+  "w": "second year renew renewal next year after a year",
+  "a": "If you pay yearly it's £150, £290 or £490 a year after the first. Monthly stays at the monthly price.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I pay once and own it?",
+  "w": "one off payment no monthly pay outright buy it no subscription",
+  "a": "The plans are built around monthly care. If you'd rather not have that, tell me what you need and I'll tell you what's possible.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I pay in instalments?",
+  "w": "installments split payments finance spread pay later stages klarna deposit",
+  "a": "Custom sites are paid in stages as the work gets done. For the other plans, ask me and I'll see what works.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "When do I pay?",
+  "w": "when is payment due pay first before after upfront invoice",
+  "a": "Nothing until you've said yes to a fixed price. Then the build cost, then the monthly price once your site is live.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ],
+   [
+    "Read the terms",
+    "/terms/"
+   ]
+  ]
+ },
+ {
+  "q": "How do I pay?",
+  "w": "do you take card payment method bank transfer card cash paypal apple pay direct debit",
+  "a": "I'll send the payment details with your invoice, once you've agreed the price. Ask me if you need to pay a certain way.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Do you charge VAT?",
+  "w": "vat tax registered receipt invoice for accounts",
+  "a": "Ask me before you order and I'll confirm how your invoice will look.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Is the quote free?",
+  "w": "free quote cost to ask estimate obligation commit no strings",
+  "a": "Yes, it's free and there's no obligation. You'll have a fixed price within 24 hours.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Can you do it cheaper?",
+  "w": "discount deal haggle negotiate too expensive lower price mates rates student charity",
+  "a": "Tell me your budget and I'll tell you honestly what fits it.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ]
+  ]
+ },
+ {
+  "q": "Why should I pay when I can do it myself?",
+  "w": "diy wix squarespace godaddy free builder myself canva",
+  "a": "You can, if you have the time and an eye for it. People come to me because they'd rather it was done, looked after, and off their list.",
+  "l": [
+   [
+    "What websites cost",
+    "/website-cost/"
+   ]
+  ]
+ },
+ {
+  "q": "How do your prices compare?",
+  "w": "compare market average what do websites cost usually others charge",
+  "a": "I wrote a page on what websites really cost, including doing it yourself and using an agency.",
+  "l": [
+   [
+    "What websites cost",
+    "/website-cost/"
+   ]
+  ]
+ },
+ {
+  "q": "Is there an offer on?",
+  "w": "offer deal promotion sale launch free months discount code voucher",
+  "a": "Yes. My next 5 clients get their first 3 months of hosting and updates free.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ],
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "How does the launch offer work?",
+  "w": "free 3 months first three months how offer works terms",
+  "a": "You pay the build cost as normal. Your first 3 months of hosting and updates are free, so monthly payments start in month 4. Pay yearly and you get 15 months for the price of 12.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ],
+   [
+    "Read the terms",
+    "/terms/"
+   ]
+  ]
+ },
+ {
+  "q": "Do prices include hosting?",
+  "w": "hosting included price extra host",
+  "a": "Yes, on every plan.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you do refunds?",
+  "w": "refund money back cancel order change my mind guarantee",
+  "a": "If you cancel before I start, you get a full refund. Once work has started, the deposit covers time already spent. Your legal rights as a consumer aren't affected.",
+  "l": [
+   [
+    "Read the terms",
+    "/terms/"
+   ]
+  ]
+ },
+ {
+  "q": "What extras can I add?",
+  "w": "add ons addons extras optional upgrades",
+  "a": "Things like an extra page, a logo, writing your text, or setting up your Google Business profile. They're all priced on the prices page.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "How much is an extra page?",
+  "w": "additional page more pages add a page",
+  "a": "£20 a page.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can you make me a logo?",
+  "w": "logo design branding brand need a logo",
+  "a": "Yes, a simple logo is £75.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=website"
+   ],
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can you write the text?",
+  "w": "copywriting words content write write it for me wording",
+  "a": "Yes, it's £24 a page. You tell me the facts and I'll write it.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=website"
+   ]
+  ]
+ },
+ {
+  "q": "Can you set up Google Business?",
+  "w": "google business profile google maps listing gmb my business",
+  "a": "Yes, for £35. Help with it is also included in the Pro plan.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "How much is an extra round of changes?",
+  "w": "extra revision more revisions additional changes",
+  "a": "£16 a round, on top of the ones your plan includes.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "I need it fast. Do you do rush jobs?",
+  "w": "urgent friday monday by the weekend need it by urgent rush quick asap express priority tomorrow deadline hurry",
+  "a": "Yes. Rush delivery adds 30% to the build cost. Tell me your deadline first so I can say if it's doable.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "What is Priority Care?",
+  "w": "priority care faster replies more hours support upgrade",
+  "a": "It's £12 a month on top of any plan. You get faster replies and double the update hours.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=care"
+   ]
+  ]
+ },
+ {
+  "q": "Can you take photos for me?",
+  "w": "photography photographer photos pictures shoot take images",
+  "a": "Send what you've got first, phone photos are often fine. If you need more, ask me and we'll work out the best way.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Can I use stock photos?",
+  "w": "stock images no photos dont have any pictures",
+  "a": "Real photos of your work or shop nearly always do better. If you don't have enough, tell me and we'll find a way round it.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "How does it work?",
+  "w": "process steps how do we start what happens",
+  "a": "You tell me about your business, I send a fixed price within 24 hours, then I build it and you check it before it goes live.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ],
+   [
+    "About websites",
+    "/websites/"
+   ]
+  ]
+ },
+ {
+  "q": "How do I get started?",
+  "w": "start begin sign up order next step i want one lets go ready book you",
+  "a": "Fill in the short form or send me a WhatsApp. A couple of lines about your business is enough.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ],
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "How long does a website take?",
+  "w": "how long will it take when would it be ready how long how fast time turnaround when ready days weeks delivery live",
+  "a": "About 3 days for one page, 10 for up to 5 pages, and 18 for up to 10. The clock starts once I have everything from you.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "How fast do you reply?",
+  "w": "response time reply when will i hear back answer quick",
+  "a": "Within 24 hours.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "What do I need to give you?",
+  "w": "what do you need from me send provide information materials",
+  "a": "Your logo if you have one, a few photos, your services and prices, and your opening hours.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "I don't have a logo or photos",
+  "w": "no logo no photos no content nothing ready start from scratch",
+  "a": "That's fine. I can make a simple logo for £75 and write your text for £24 a page. Phone photos of your work are a good start.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ],
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Do I need to know about tech?",
+  "w": "technical not technical dont understand computers complicated jargon old school",
+  "a": "No. You tell me about your business and I handle the rest, in plain English.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Do we need to meet?",
+  "w": "meeting meet in person come to see face to face visit zoom video call",
+  "a": "Most of it works over WhatsApp, a call or email. If you'd rather meet, ask me and we'll see what we can do.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Can I see it before it goes live?",
+  "w": "preview check approve look at first before launch",
+  "a": "Yes, always. Nothing goes live until you've checked it.",
+  "l": [
+   [
+    "About websites",
+    "/websites/"
+   ]
+  ]
+ },
+ {
+  "q": "What if I don't like it?",
+  "w": "dont like design unhappy not happy hate change it",
+  "a": "Tell me and I'll change it. Starter includes 2 rounds of changes, Business 2 and Pro 3.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "How many changes can I have?",
+  "w": "revisions amendments edits rounds number of changes",
+  "a": "2 rounds on Starter, 2 on Business and 3 on Pro before launch. After that you have monthly update time.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "What counts as a change?",
+  "w": "revision mean counts as extra work new page scope",
+  "a": "Changes to the design we agreed. New pages, new features or a completely new idea are quoted separately.",
+  "l": [
+   [
+    "Read the terms",
+    "/terms/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I choose the colours?",
+  "w": "colours colors style pick fonts own design look my brand",
+  "a": "Yes. Send me your colours, or a couple of sites you like, and I'll work from there.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I send you websites I like?",
+  "w": "inspiration ideas examples i like reference similar to",
+  "a": "Please do. It helps a lot. Put the links in the form.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "What if I'm late sending things?",
+  "w": "late delay havent got everything not ready slow",
+  "a": "No drama. The delivery time starts when I have what I need, so it just moves back.",
+  "l": [
+   [
+    "Read the terms",
+    "/terms/"
+   ]
+  ]
+ },
+ {
+  "q": "Is there a contract?",
+  "w": "contract sign agreement paperwork terms and conditions legal",
+  "a": "The terms are on the site in plain English, and your quote sets out what you're getting.",
+  "l": [
+   [
+    "Read the terms",
+    "/terms/"
+   ]
+  ]
+ },
+ {
+  "q": "What happens after it goes live?",
+  "w": "after launch once live then what ongoing afterwards",
+  "a": "I host it, fix anything that breaks, and make your changes each month.",
+  "l": [
+   [
+    "About websites",
+    "/websites/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I start next month?",
+  "w": "later future not yet when can you start availability busy waiting list",
+  "a": "Tell me when you need it and I'll tell you honestly if I can fit it.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "What is hosting?",
+  "w": "hosting explain server mean what does hosting do",
+  "a": "It's what keeps your site online so people can open it. It's included in every plan.",
+  "l": [
+   [
+    "About websites",
+    "/websites/"
+   ]
+  ]
+ },
+ {
+  "q": "How do I get changes made?",
+  "w": "update my site change something edit prices hours how to request",
+  "a": "Message me with what's changed and I'll do it. New prices, photos and opening hours are all covered by your monthly time.",
+  "l": [
+   [
+    "About websites",
+    "/websites/"
+   ]
+  ]
+ },
+ {
+  "q": "How many updates do I get?",
+  "w": "update hours per month how many changes monthly included",
+  "a": "1 hour a month on Starter, 2 on Business and 4 on Pro. Priority Care doubles it.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Do unused hours roll over?",
+  "w": "roll over unused carry over save hours",
+  "a": "No, they start fresh each month.",
+  "l": [
+   [
+    "Read the terms",
+    "/terms/"
+   ]
+  ]
+ },
+ {
+  "q": "What if my site breaks?",
+  "w": "broken down offline not working error fix problem crash",
+  "a": "Message me and I'll fix it. That's what the monthly price is for.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Can I edit the site myself?",
+  "w": "edit it myself login cms wordpress admin access change own content",
+  "a": "Tell me what you'd want to change yourself and I'll tell you the best way to set it up. Otherwise just message me and I'll do it.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Can you look after a site someone else built?",
+  "w": "maintain existing care plan only support my current site other developer",
+  "a": "Send me the address and I'll tell you if I can take it on. Sometimes moving it over, from £48, is the better option.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=redesign"
+   ]
+  ]
+ },
+ {
+  "q": "Is my site backed up?",
+  "w": "backup backups lose lost copy saved",
+  "a": "Ask me and I'll explain how your site would be kept safe.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Will my site be secure?",
+  "w": "security secure hacked https ssl padlock safe",
+  "a": "I keep sites simple, which leaves less to go wrong, and fixes are part of your plan. Ask me if you have something specific in mind.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "What is the minimum term?",
+  "w": "minimum contract length tied in commitment how long 12 months locked in",
+  "a": "12 months on monthly plans. After that it's month to month.",
+  "l": [
+   [
+    "Read the terms",
+    "/terms/"
+   ],
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "How do I cancel?",
+  "w": "cancel stop leave end subscription quit finish",
+  "a": "After the first 12 months you can stop whenever you like. Leaving earlier means paying the rest of the 12 months.",
+  "l": [
+   [
+    "Read the terms",
+    "/terms/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I take my site with me if I leave?",
+  "w": "take files leave move away own transfer keep website export",
+  "a": "Yes. Your web address is already yours, and the site files are a one-off £79.",
+  "l": [
+   [
+    "Read the terms",
+    "/terms/"
+   ],
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I change plan later?",
+  "w": "upgrade downgrade switch plan add more pages later grow",
+  "a": "Yes, tell me what you need and I'll price the change. An extra page on its own is £20.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "What if I stop paying?",
+  "w": "miss payment stop paying what happens dont pay cancel hosting",
+  "a": "The site's hosting is part of the plan, so it would come offline. Your web address stays yours. Talk to me first if money's tight.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "Read the terms",
+    "/terms/"
+   ]
+  ]
+ },
+ {
+  "q": "Do I need a domain?",
+  "w": "domain web address url .com .co.uk need a name buy",
+  "a": "You'll want one, like yourbusiness.co.uk. I'll set it up for you, in your name.",
+  "l": [
+   [
+    "About websites",
+    "/websites/"
+   ]
+  ]
+ },
+ {
+  "q": "How much is a domain?",
+  "w": "domain cost price web address yearly",
+  "a": "Usually about £8 to £16 a year.",
+  "l": [
+   [
+    "What websites cost",
+    "/website-cost/"
+   ]
+  ]
+ },
+ {
+  "q": "Who owns the domain?",
+  "w": "do i own my domain own domain my name whose is it ownership",
+  "a": "You do. It's in your name from day one.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "I already have a domain",
+  "w": "already own domain got a web address existing godaddy namecheap use my domain",
+  "a": "Good, we'll use it. I'll tell you what needs changing, and it stays in your name.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "What domain should I pick?",
+  "w": "domain name ideas choose which .wales .cymru .co.uk or .com",
+  "a": "Short, easy to say out loud, and close to your business name. Send me a few ideas and I'll tell you which I'd go for.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Can I get a business email?",
+  "w": "email address info@ professional email mailbox hello@",
+  "a": "Ask me about this one. It depends on your domain and what you use now.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Will my email stop working if I move?",
+  "w": "existing email lose email moving domain change",
+  "a": "It shouldn't, as long as the email settings are kept. Tell me what you use and I'll check before anything moves.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Will it work on phones?",
+  "w": "mobile phone friendly responsive tablet iphone android",
+  "a": "Yes. I design for phones first, because that's where most people will look you up.",
+  "l": [
+   [
+    "See my work",
+    "/work/"
+   ]
+  ]
+ },
+ {
+  "q": "Can people book online?",
+  "w": "booking bookings appointments calendar schedule reserve system",
+  "a": "Business has a booking or quote button, and Pro has a booking request form that goes straight to your email. If you already use a booking app, I can link to it.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I sell things online?",
+  "w": "shop ecommerce online store sell products checkout cart shopify",
+  "a": "Tell me what you sell and how many products you have. A shop is a bigger job, so I'll price it for you.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=custom"
+   ]
+  ]
+ },
+ {
+  "q": "Can I take payments on the site?",
+  "w": "payments stripe paypal card deposits take money",
+  "a": "It's possible, but it changes the price. Tell me what you'd be taking payment for.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=custom"
+   ]
+  ]
+ },
+ {
+  "q": "Can I have a contact form?",
+  "w": "form enquiry form quote form messages",
+  "a": "Yes. Business has a quote button and Pro has a booking request form. Every site has call, WhatsApp and email buttons.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can you add a WhatsApp button?",
+  "w": "whatsapp button chat link tap to message",
+  "a": "Yes, it's on every plan along with call and email buttons.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can you add a chat like this?",
+  "w": "live chat chatbot this chat widget on my site",
+  "a": "Yes, ask me about it. I built this one, and I can price one for your site.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Can you add a map?",
+  "w": "google map directions location find us",
+  "a": "Yes, opening hours and a Google Map are part of every plan.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I have a gallery?",
+  "w": "gallery photos pictures show my work before after",
+  "a": "Yes. A gallery or reviews page comes with Business and Pro.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I show my reviews?",
+  "w": "show reviews testimonials on my site google reviews display",
+  "a": "Yes, on Business and Pro. Only real ones, though.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I have a blog?",
+  "w": "blog news articles posts write updates",
+  "a": "Yes, a blog or news section comes with Pro.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=pro"
+   ]
+  ]
+ },
+ {
+  "q": "Can I see how many visitors I get?",
+  "w": "analytics stats traffic visitors how many people numbers",
+  "a": "Yes, Pro includes monthly visitor stats.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=pro"
+   ]
+  ]
+ },
+ {
+  "q": "Can I add videos to my site?",
+  "w": "embed video youtube on my website clip",
+  "a": "Yes. I can also make you a short one for £30 with any website plan.",
+  "l": [
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "Can you link my Instagram or Facebook?",
+  "w": "social links instagram feed facebook connect",
+  "a": "Yes, I'll link your accounts so people can find you there too.",
+  "l": [
+   [
+    "About websites",
+    "/websites/"
+   ]
+  ]
+ },
+ {
+  "q": "Can you show a menu?",
+  "w": "menu food drinks price list pdf",
+  "a": "Yes, and as a proper page people can read on a phone, not a PDF they have to pinch at.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=website"
+   ]
+  ]
+ },
+ {
+  "q": "Can I have a members area?",
+  "w": "login members portal accounts password area customers sign in",
+  "a": "That's a custom job. Tell me what members would do there and I'll price it.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=custom"
+   ]
+  ]
+ },
+ {
+  "q": "Can you build an app?",
+  "w": "app mobile app ios android application software",
+  "a": "I make websites and videos. A good mobile site covers most of what people want an app for, so tell me the idea and I'll be honest about it.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Can the site update itself?",
+  "w": "automatic update auto refresh live data feed",
+  "a": "Sometimes, yes. The sg0hann site picks up new videos and stats every hour.",
+  "l": [
+   [
+    "See sg0hann",
+    "/work/sg0hann/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I have more than ten pages?",
+  "w": "more than 10 pages big website large lots of pages custom",
+  "a": "Yes, that's a custom site. They start at £1,200 and are paid in stages.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=custom"
+   ]
+  ]
+ },
+ {
+  "q": "How much is a custom site?",
+  "w": "custom bespoke big project own design complex",
+  "a": "From £1,200, paid in stages as the work is done.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=custom"
+   ]
+  ]
+ },
+ {
+  "q": "Do I need more than one page?",
+  "w": "one page enough how many pages do i need single or multi",
+  "a": "If you do one main thing locally, one page is often plenty. If you have several services people search for separately, go for more.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Will it be accessible?",
+  "w": "accessibility disabled screen reader readable large text",
+  "a": "I aim for clear text, good contrast and pages that work with a keyboard. Tell me if your customers have particular needs.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Can you do a landing page?",
+  "w": "landing page campaign ads single page event page",
+  "a": "Yes, that's what a one-page Starter site is good at.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ]
+  ]
+ },
+ {
+  "q": "Can you make a link in bio page?",
+  "w": "linktree link in bio one link instagram bio",
+  "a": "Yes. One page with your links and contact details. My own channel's site is one page too.",
+  "l": [
+   [
+    "See nshinji media",
+    "/work/nshinji-media/"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ]
+  ]
+ },
+ {
+  "q": "Will I show up on Google?",
+  "w": "google search found seo ranking rank appear find me",
+  "a": "Every site is set up so Google can read it, and Business and Pro add local SEO. Nobody can honestly promise you the top spot.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "What is local SEO?",
+  "w": "local seo explain meaning nearby search near me",
+  "a": "It means setting your pages up so people searching nearby, like \"barber in Bridgend\", are more likely to find you.",
+  "l": [
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can you get me to number one?",
+  "w": "number one top of google first page guarantee rank 1",
+  "a": "Nobody can promise that, and I'd be wary of anyone who does. I can give you a site that's set up properly.",
+  "l": [
+   [
+    "What websites cost",
+    "/website-cost/"
+   ]
+  ]
+ },
+ {
+  "q": "How long until Google finds me?",
+  "w": "how long google show up index appear weeks",
+  "a": "It varies. New sites often take a few days to a few weeks to appear, and longer to climb.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you run Google Ads?",
+  "w": "ads adwords google ads facebook ads ppc advertising paid",
+  "a": "No, I don't run ads. I make the site and videos you'd send people to.",
+  "l": [
+   [
+    "About websites",
+    "/websites/"
+   ],
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "Do I need a website if I have Facebook?",
+  "w": "facebook page enough instagram only why website need one",
+  "a": "Not everyone uses Facebook, and it's hard to find prices and hours on there. A site gives people one clear place to check you and get in touch.",
+  "l": [
+   [
+    "What websites cost",
+    "/website-cost/"
+   ]
+  ]
+ },
+ {
+  "q": "Do I need a website at all?",
+  "w": "is it worth it worth having point of website benefit why",
+  "a": "If people look you up before they call, yes. If all your work comes from regulars and you're full, maybe not yet.",
+  "l": [
+   [
+    "What websites cost",
+    "/website-cost/"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=not-sure"
+   ]
+  ]
+ },
+ {
+  "q": "Can you redo my website?",
+  "w": "hate my current website redesign rebuild old website update refresh new version existing improve better",
+  "a": "Yes. Send me the address and tell me what bugs you about it. I'll rebuild it on one of the plans.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=redesign"
+   ]
+  ]
+ },
+ {
+  "q": "How much is a redesign?",
+  "w": "redesign cost rebuild price redo how much",
+  "a": "You pay for the plan that fits, and moving an existing site over starts from £48. I'll give you one fixed price.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=redesign"
+   ],
+   [
+    "See prices",
+    "/prices/"
+   ]
+  ]
+ },
+ {
+  "q": "Can you move my website?",
+  "w": "move transfer migrate switch from wix host change provider",
+  "a": "Yes, from £48.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=redesign"
+   ]
+  ]
+ },
+ {
+  "q": "My website is slow",
+  "w": "slow loading speed takes ages fast performance",
+  "a": "That usually costs you visitors, because people don't wait. Send me the link and I'll take a look.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=redesign"
+   ]
+  ]
+ },
+ {
+  "q": "I've lost touch with my web designer",
+  "w": "old developer disappeared cant contact ghosted designer gone access",
+  "a": "It happens a lot. Find out who the web address is registered with, then message me and we'll work out what you can get back.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Will I lose my Google ranking if I redesign?",
+  "w": "lose ranking seo old links redirect",
+  "a": "There's always some movement, but I can point your old addresses at the new pages so people and Google still get there.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=redesign"
+   ]
+  ]
+ },
+ {
+  "q": "Can you check my website?",
+  "w": "audit review look at my site feedback opinion",
+  "a": "Send me the link and I'll tell you what I'd change.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=redesign"
+   ]
+  ]
+ },
+ {
+  "q": "Do you make videos?",
+  "w": "do you do tiktoks video videos short form reels shorts tiktok clips content",
+  "a": "Yes, vertical videos up to a minute long for TikTok, Reels and Shorts.",
+  "l": [
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "How much is a video?",
+  "w": "video cost price reel tiktok how much per video",
+  "a": "£40 for one, or £140 a month for 4.",
+  "l": [
+   [
+    "About videos",
+    "/videos/"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=one-video"
+   ]
+  ]
+ },
+ {
+  "q": "What is the monthly video pack?",
+  "w": "4 videos a month pack monthly videos subscription four",
+  "a": "4 videos a month for £140, so you have one to post each week.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=video-pack"
+   ]
+  ]
+ },
+ {
+  "q": "Can I get a video with my website?",
+  "w": "launch video website and video both together bundle",
+  "a": "Yes. A 60-second launch video is £30 with any website plan, instead of £40.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=launch-video"
+   ]
+  ]
+ },
+ {
+  "q": "How long are the videos?",
+  "w": "video length seconds minute duration",
+  "a": "Up to a minute.",
+  "l": [
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "What kind of videos do you make?",
+  "w": "types video ideas what sort showcase event",
+  "a": "Website walkthroughs, videos about your business, and event highlights.",
+  "l": [
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I see your videos?",
+  "w": "video examples samples showreel",
+  "a": "I post them on Instagram, TikTok and YouTube as @builtbycolewales.",
+  "l": [
+   [
+    "About me",
+    "/about/"
+   ],
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you film it?",
+  "w": "filming come and film shoot footage camera location",
+  "a": "Tell me what you want to show and where. I'll tell you if it's best that I film or you send me clips.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Can I send my own footage?",
+  "w": "own clips footage edit my video editing editor",
+  "a": "Ask me about this. Send a couple of clips on WhatsApp and tell me what you want them to do.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Will you post the videos for me?",
+  "w": "post manage social media run my accounts schedule management",
+  "a": "No, I don't run accounts. You get the finished video ready to post.",
+  "l": [
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "Who owns the video?",
+  "w": "own video rights use anywhere licence",
+  "a": "You can post it on your own accounts or use it however you like.",
+  "l": [
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "Will my video go viral?",
+  "w": "viral views guarantee followers how many views",
+  "a": "I can't promise that, and nobody can. I start with the most interesting bit so people don't scroll straight past.",
+  "l": [
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "Can you film my event?",
+  "w": "event wedding gig match launch party highlights",
+  "a": "Event highlights are something I do. Send me the date and place first so I can check.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "About videos",
+    "/videos/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you make long videos?",
+  "w": "youtube video long form documentary horizontal longer",
+  "a": "I do short vertical videos up to a minute. If you need something longer, ask me and I'll be honest about it.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "Can you edit in captions?",
+  "w": "captions subtitles text on screen music sound",
+  "a": "Tell me how you want it to feel, captions and music included, and I'll put it in your quote.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=one-video"
+   ]
+  ]
+ },
+ {
+  "q": "Do you make thumbnails?",
+  "w": "thumbnail thumbnails youtube cover custom thumb",
+  "a": "Yes, for YouTube, Shorts, TikTok and Instagram.",
+  "l": [
+   [
+    "Thumbnails",
+    "/thumbnails/"
+   ]
+  ]
+ },
+ {
+  "q": "How much is a thumbnail?",
+  "w": "youtube thumbnail price thumbnail price cost each pack",
+  "a": "£12 for one, £31 for 3, or £92 for 10. A cover for a Short, TikTok or Reel is £6.",
+  "l": [
+   [
+    "Thumbnails",
+    "/thumbnails/"
+   ]
+  ]
+ },
+ {
+  "q": "How long does a thumbnail take?",
+  "w": "thumbnail time fast ready hours",
+  "a": "48 hours for one, 24 hours for a cover, and 4 days for a pack of 3. Within 24 hours is 50% on top.",
+  "l": [
+   [
+    "Thumbnails",
+    "/thumbnails/"
+   ]
+  ]
+ },
+ {
+  "q": "What do you need for a thumbnail?",
+  "w": "thumbnail send need title screenshot",
+  "a": "The video title or topic, any photos or screenshots, and a link to thumbnails you like.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=thumbnails"
+   ]
+  ]
+ },
+ {
+  "q": "Can you match my channel style?",
+  "w": "match style channel consistent same look thumbnails brand",
+  "a": "Yes. Send me a few past thumbnails and I'll keep it consistent.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=thumbnails"
+   ]
+  ]
+ },
+ {
+  "q": "Who owns the thumbnail?",
+  "w": "own thumbnail rights",
+  "a": "You do, once it's paid for.",
+  "l": [
+   [
+    "Read the terms",
+    "/terms/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I get two versions of a thumbnail?",
+  "w": "a/b test two versions second thumbnail compare",
+  "a": "Yes, a second version to test is £8.",
+  "l": [
+   [
+    "Thumbnails",
+    "/thumbnails/"
+   ]
+  ]
+ },
+ {
+  "q": "What size are the thumbnails?",
+  "w": "thumbnail size dimensions 1280 720 1080 resolution",
+  "a": "1280 × 720 for YouTube, 1080 × 1920 for Shorts and TikTok, and 1080 × 1350 for Instagram.",
+  "l": [
+   [
+    "Thumbnails",
+    "/thumbnails/"
+   ]
+  ]
+ },
+ {
+  "q": "How many changes do I get on a thumbnail?",
+  "w": "thumbnail revisions changes edits",
+  "a": "2 on a single thumbnail and 1 on a cover. Extra ones are £4.",
+  "l": [
+   [
+    "Thumbnails",
+    "/thumbnails/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you only work in Porthcawl?",
+  "w": "porthcawl area cover where do you work local",
+  "a": "No. I work with businesses all over South Wales, and creators anywhere in the UK.",
+  "l": [
+   [
+    "Porthcawl",
+    "/porthcawl/"
+   ],
+   [
+    "Bridgend",
+    "/bridgend/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you cover Bridgend?",
+  "w": "bridgend pencoed maesteg pyle kenfig hill cornelly brackla",
+  "a": "Yes, all of Bridgend county: the town, Pencoed, Maesteg, Pyle and Kenfig Hill too.",
+  "l": [
+   [
+    "Bridgend",
+    "/bridgend/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you cover Cardiff?",
+  "w": "cardiff barry penarth vale glamorgan cowbridge llantwit",
+  "a": "Yes. I'm in Porthcawl, so it's all South Wales to me.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you cover Swansea?",
+  "w": "swansea neath port talbot gower mumbles llanelli",
+  "a": "Yes. I'm just along the coast in Porthcawl.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you cover the Valleys?",
+  "w": "valleys rhondda merthyr caerphilly pontypridd aberdare tonypandy",
+  "a": "Yes, anywhere in South Wales.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you cover Newport?",
+  "w": "newport cwmbran monmouth chepstow gwent torfaen",
+  "a": "Yes, anywhere in South Wales.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Do you work outside Wales?",
+  "w": "england scotland uk outside wales remote anywhere london abroad international",
+  "a": "I mostly work with South Wales businesses, and with creators anywhere in the UK. If you're further away, ask me.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "I'm a plumber or electrician",
+  "w": "plumber electrician heating gas engineer sparky boiler",
+  "a": "One page usually does it: what you fix, the areas you cover, any registrations you hold, and a big call button. Look at Starter. Starter is £15 a month plus £149 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ]
+  ]
+ },
+ {
+  "q": "I'm a builder",
+  "w": "builder roofer plasterer construction joiner carpenter bricklayer tiler extension",
+  "a": "Lead with photos of finished jobs, then your areas and a quote button. Business gives you room for a gallery. Business is £29 a month plus £249 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I'm a cleaner",
+  "w": "cleaner cleaning domestic window oven carpet",
+  "a": "What you clean, where you go, roughly what it costs, and a WhatsApp button. Starter covers that. Starter is £15 a month plus £149 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ]
+  ]
+ },
+ {
+  "q": "I'm a gardener",
+  "w": "gardener landscaper landscaping tree surgeon fencing garden",
+  "a": "Before and after photos do the selling. Add your areas and a quick way to ask for a price. Starter is £15 a month plus £149 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I'm a painter or decorator",
+  "w": "painter decorator painting decorating wallpaper",
+  "a": "Photos of finished rooms, the areas you cover and a quote button. Starter is a good place to start. Starter is £15 a month plus £149 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ]
+  ]
+ },
+ {
+  "q": "I have a barber shop",
+  "w": "cut hair barber barbers barbershop fades haircut",
+  "a": "Prices, opening hours, photos of cuts and a booking link. That fits on one page. Starter is £15 a month plus £149 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ]
+  ]
+ },
+ {
+  "q": "I have a salon",
+  "w": "cut hair do nails salon hairdresser hair beauty nails lashes brows aesthetics beautician",
+  "a": "A clear price list, photos of your work and a booking button. Business gives each treatment room to breathe. Business is £29 a month plus £249 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I have a café",
+  "w": "cafe coffee shop tearoom bakery cake cakes baker",
+  "a": "Menu, opening hours, a map and a few good photos. People checking on their phone want those four things fast. Business is £29 a month plus £249 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I have a restaurant or takeaway",
+  "w": "restaurant takeaway pub bar food chippy pizza street food catering",
+  "a": "A menu people can read on a phone, opening hours, a map and a button to call or book. Business is £29 a month plus £249 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I have a B&B or holiday let",
+  "w": "b&b bnb guest house hotel holiday let airbnb caravan accommodation rental",
+  "a": "Photos of the rooms, what's nearby, prices, and a way to ask about dates. Business is £29 a month plus £249 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I run a gym or I'm a coach",
+  "w": "gym coach personal trainer pt fitness yoga pilates classes bootcamp",
+  "a": "Your classes or sessions, prices, who it's for, and one easy way to try the first one. Business is £29 a month plus £249 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I run a surf school",
+  "w": "surf school lessons watersports paddleboard sup beach activity",
+  "a": "Lesson types, prices, what to bring, and a booking request. Plenty of people will find you on their phone the same day. Business is £29 a month plus £249 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I'm a tutor",
+  "w": "tutor tutoring teacher lessons music driving instructor school maths",
+  "a": "What you teach, who for, your prices, and how to ask about a slot. Starter does that well. Starter is £15 a month plus £149 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ]
+  ]
+ },
+ {
+  "q": "I'm a photographer",
+  "w": "photographer photography weddings portraits",
+  "a": "Big photos first, then your packages and a way to check a date. Business has the gallery page. Business is £29 a month plus £249 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I'm a creator or streamer",
+  "w": "creator streamer youtuber gamer influencer twitch kick musician artist band dj",
+  "a": "One home for your videos, socials, sponsors and links. That's what I built for sg0hann.",
+  "l": [
+   [
+    "See sg0hann",
+    "/work/sg0hann/"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=website"
+   ]
+  ]
+ },
+ {
+  "q": "I have a shop",
+  "w": "shop retail store boutique florist flowers gift butcher",
+  "a": "Opening hours, what you stock, a map and photos. If you want to sell online too, tell me and I'll price it. Business is £29 a month plus £249 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I run a garage",
+  "w": "garage mechanic mot car valeting detailing tyres vehicle mobile mechanic",
+  "a": "What you do, your prices where you can show them, opening hours and a call button. Starter is £15 a month plus £149 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I have a dog grooming or pet business",
+  "w": "dog groomer grooming walker kennels pet vet cattery",
+  "a": "Services by size of dog, prices, photos and a booking link. Starter is £15 a month plus £149 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I'm an accountant or consultant",
+  "w": "accountant solicitor consultant bookkeeper finance professional services adviser",
+  "a": "Who you help, what you do for them, and an easy way to book a first call. Separate pages for each service work well. Business is £29 a month plus £249 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I run a charity or club",
+  "w": "charity club community group church sports team non profit",
+  "a": "What you do, when you meet, how to join or give, and who to contact. Tell me your budget and I'll be straight with you. Starter is £15 a month plus £149 to build.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ]
+  ]
+ },
+ {
+  "q": "I'm a childminder or nursery",
+  "w": "childminder nursery childcare preschool babysitter",
+  "a": "Hours, ages, fees, and what a day looks like. Any registration details you have should be easy to find. Starter is £15 a month plus £149 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=business"
+   ]
+  ]
+ },
+ {
+  "q": "I'm just starting out",
+  "w": "new business startup start up starting just started side hustle",
+  "a": "Then keep it small. One page with what you do, what it costs and how to reach you is enough to start, and we can add to it later. Starter is £15 a month plus £149 to build.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/?need=starter"
+   ]
+  ]
+ },
+ {
+  "q": "My type of business isn't listed",
+  "w": "other business something else different type",
+  "a": "Tell me what you do and I'll tell you what I'd put on the site.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "Get a quote",
+    "/contact/?need=website"
+   ]
+  ]
+ },
+ {
+  "q": "What's your number?",
+  "w": "phone number call ring telephone mobile",
+  "a": "It's 07865 606629.",
+  "l": [
+   [
+    "Call Cole",
+    "tel:+447865606629"
+   ],
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "What's your email?",
+  "w": "email address mail contact email",
+  "a": "It's hello@byco.dev.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "What are your opening hours?",
+  "w": "open hours available weekend sunday evening closed time",
+  "a": "I reply within 24 hours. WhatsApp me whenever suits you.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "How do I send you photos or files?",
+  "w": "send files upload attach pictures documents",
+  "a": "WhatsApp or email is easiest.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ]
+  ]
+ },
+ {
+  "q": "What happens to my details?",
+  "w": "do you store my data privacy data gdpr personal information share sell details",
+  "a": "If you use the form, it's emailed to me through a service called Web3Forms, and I delete enquiries within 12 months. I never sell it. This chat doesn't save what you type.",
+  "l": [
+   [
+    "Privacy policy",
+    "/privacy/"
+   ]
+  ]
+ },
+ {
+  "q": "Does this chat save what I type?",
+  "w": "chat history recorded store saved log private",
+  "a": "No. It works in your browser and nothing you type here is sent to me. If you want me to see it, use WhatsApp or the form.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "Where are your terms?",
+  "w": "terms conditions small print legal policy",
+  "a": "They're here, in plain English.",
+  "l": [
+   [
+    "Read the terms",
+    "/terms/"
+   ]
+  ]
+ },
+ {
+  "q": "Are you hiring?",
+  "w": "job jobs work for you hiring vacancy apprentice placement career",
+  "a": "It's just me at the moment.",
+  "l": [
+   [
+    "About me",
+    "/about/"
+   ]
+  ]
+ },
+ {
+  "q": "Can I sell you something?",
+  "w": "sales pitch partnership collaborate marketing agency guest post backlinks seo services",
+  "a": "Email me, and keep it short.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ },
+ {
+  "q": "I have a complaint",
+  "w": "complaint complain unhappy problem issue bad service",
+  "a": "I want to know about it. Message or call me and I'll sort it with you directly.",
+  "l": [
+   [
+    "WhatsApp Cole",
+    "https://wa.me/447865606629?text=Hi%20Cole%2C%20I%20have%20a%20question%20about%20"
+   ],
+   [
+    "Call Cole",
+    "tel:+447865606629"
+   ]
+  ]
+ },
+ {
+  "q": "Can I recommend you to someone?",
+  "w": "refer referral recommend friend commission",
+  "a": "Please do. Send them here or give them my number.",
+  "l": [
+   [
+    "Get a quote",
+    "/contact/"
+   ]
+  ]
+ }
+]

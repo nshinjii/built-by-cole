@@ -1,583 +1,200 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-GB">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://api.web3forms.com https://open.er-api.com; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests"
-    />
-    <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Byco · Websites &amp; short videos for small businesses in Porthcawl, South Wales</title>
-    <meta
-      name="description"
-      content="Byco (Built by Cole) makes websites for small businesses in Porthcawl, Bridgend and South Wales, built, hosted and kept updated for you. From £15 a month after a £149 setup. Free quote within 24 hours."
-    />
-    <link rel="canonical" href="https://byco.dev/" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Byco" />
-    <meta
-      property="og:title"
-      content="Byco · Websites &amp; short videos for small businesses in Porthcawl, South Wales"
-    />
-    <meta
-      property="og:description"
-      content="Byco (Built by Cole) makes websites for small businesses in Porthcawl, Bridgend and South Wales, built, hosted and kept updated for you. From £15 a month after a £149 setup. Free quote within 24 hours."
-    />
-    <meta property="og:url" content="https://byco.dev/" />
-    <meta property="og:image" content="https://byco.dev/og-image.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta property="og:locale" content="en_GB" />
-    <meta name="theme-color" content="#07060a" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Byco",
-        "alternateName": ["Built by Cole", "byco.dev"],
-        "url": "https://byco.dev/"
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Byco",
-        "alternateName": "Built by Cole",
-        "description": "Website design for small businesses and creators, with bookings and enquiry forms, plus short-form video (60-second Shorts, TikToks and Reels). Hosting and updates included.",
-        "url": "https://byco.dev/",
-        "image": "https://byco.dev/og-image.png",
-        "logo": "https://byco.dev/apple-touch-icon.png",
-        "email": "hello@byco.dev",
-        "telephone": "+447865606629",
-        "priceRange": "££",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Porthcawl",
-          "addressRegion": "Wales",
-          "addressCountry": "GB"
-        },
-        "areaServed": [
-          { "@type": "Place", "name": "Porthcawl" },
-          { "@type": "Place", "name": "Bridgend" },
-          { "@type": "Place", "name": "South Wales" },
-          { "@type": "Country", "name": "United Kingdom" }
-        ],
-        "sameAs": [
-          "https://www.youtube.com/@builtbycolewales",
-          "https://www.tiktok.com/@builtbycolewales",
-          "https://www.instagram.com/builtbycolewales",
-          "https://nshinjimedia.co.uk"
-        ],
-        "makesOffer": [
-          {
-            "@type": "Offer",
-            "name": "Business website, Starter",
-            "priceCurrency": "GBP",
-            "price": "15",
-            "description": "One-page business website with hosting and upkeep, per month, plus a £149 one-off setup"
-          },
-          {
-            "@type": "Offer",
-            "name": "Business website, Business plan",
-            "priceCurrency": "GBP",
-            "price": "29",
-            "description": "Up to 5 pages with your own domain and local SEO, per month, plus a £249 one-off setup"
-          },
-          {
-            "@type": "Offer",
-            "name": "Business website, Pro",
-            "priceCurrency": "GBP",
-            "price": "49",
-            "description": "Up to 10 pages with a booking request form that goes straight to your email, and a blog, per month, plus a £399 one-off setup"
-          }
-        ]
-      }
-    </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="/css/style.css?v=10" />
-    <script src="/js/main.js?v=8" defer></script>
-  </head>
-  <body>
-    <a class="skip" href="#main">Skip to content</a>
-    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
-      <symbol id="i-wa" viewBox="0 0 24 24">
-        <path
-          fill="currentColor"
-          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967c-.273-.099-.471-.148-.67.15c-.197.297-.767.966-.94 1.164c-.173.199-.347.223-.644.075c-.297-.15-1.255-.463-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059c-.173-.297-.018-.458.13-.606c.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372c-.272.297-1.04 1.016-1.04 2.479c0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625c.712.227 1.36.195 1.871.118c.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.870 9.870 0 0 1-5.031-1.378l-.361-.214l-3.741.982l.998-3.648l-.235-.374a9.860 9.860 0 0 1-1.510-5.260c.001-5.450 4.436-9.884 9.888-9.884c2.640 0 5.122 1.030 6.988 2.898a9.820 9.820 0 0 1 2.893 6.994c-.003 5.450-4.437 9.884-9.885 9.884m8.413-18.297A11.820 11.820 0 0 0 12.050 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.900 11.900 0 0 0 5.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.820 11.820 0 0 0-3.480-8.413"
-        />
-      </symbol>
-      <symbol id="i-arrow" viewBox="0 0 16 16">
-        <path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.8" />
-      </symbol>
-      <symbol id="i-phone" viewBox="0 0 24 24">
-        <rect
-          x="6"
-          y="2.5"
-          width="12"
-          height="19"
-          rx="2.5"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-        />
-        <path d="M10.5 18h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-      </symbol>
-      <symbol id="i-call" viewBox="0 0 24 24">
-        <path
-          d="M5 3.5h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.6 6.6l1.4-2.3 4.5 1.8V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5.5a2 2 0 0 1 2-2z"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linejoin="round"
-        />
-      </symbol>
-      <symbol id="i-search" viewBox="0 0 24 24">
-        <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8" />
-        <path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-      </symbol>
-      <symbol id="i-server" viewBox="0 0 24 24">
-        <rect
-          x="3.5"
-          y="4"
-          width="17"
-          height="7"
-          rx="2"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-        />
-        <rect
-          x="3.5"
-          y="13"
-          width="17"
-          height="7"
-          rx="2"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-        />
-        <circle cx="7.5" cy="7.5" r="1" fill="currentColor" />
-        <circle cx="7.5" cy="16.5" r="1" fill="currentColor" />
-      </symbol>
-      <symbol id="i-lock" viewBox="0 0 24 24">
-        <rect
-          x="4.5"
-          y="10.5"
-          width="15"
-          height="10"
-          rx="2"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-        />
-        <path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8" />
-      </symbol>
-      <symbol id="i-chat" viewBox="0 0 24 24">
-        <path
-          d="M4 5.5h16v10H9l-5 4z"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linejoin="round"
-        />
-      </symbol>
-      <symbol id="i-key" viewBox="0 0 24 24">
-        <circle cx="8" cy="15" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
-        <path
-          d="m11 12 8.5-8.5M16.5 6.5l2.5 2.5"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linecap="round"
-        />
-      </symbol>
-      <symbol id="i-pin" viewBox="0 0 24 24">
-        <path
-          d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-        />
-        <circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8" />
-      </symbol>
-      <symbol id="i-mail" viewBox="0 0 24 24">
-        <rect
-          x="3"
-          y="5.5"
-          width="18"
-          height="13"
-          rx="2"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-        />
-        <path d="m3.5 7 8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.8" />
-      </symbol>
-    </svg>
-    <header class="top" id="top-bar">
-      <div class="wrap">
-        <nav class="nav" aria-label="Main">
-          <a class="mark" href="/" aria-label="Byco, home"
-            >Byco</a
-          >
-          <ul id="nav-links">
-            <li><a href="/work.html">Work</a></li>
-            <li><a href="/prices.html">Prices</a></li>
-            <li><a href="/videos.html">Videos</a></li>
-            <li><a href="/about.html">About</a></li>
-            <li><a href="/contact.html">Contact</a></li>
-          </ul>
-          <div class="nav-end">
-            <div class="cur" id="cur">
-              <button
-                class="cur-btn"
-                id="cur-btn"
-                type="button"
-                aria-haspopup="listbox"
-                aria-expanded="false"
-                aria-controls="cur-menu"
-                title="Show prices in your currency"
-              >
-                <span class="cur-sym" id="cur-sym">£</span><span class="cur-code" id="cur-code">GBP</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path
-                    d="m6 9 6 6 6-6"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2.4"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-              </button>
-              <ul
-                class="cur-menu"
-                id="cur-menu"
-                role="listbox"
-                aria-label="Show prices in"
-                tabindex="-1"
-              ></ul>
-            </div>
-            <button
-              class="menu-btn"
-              id="menu-btn"
-              type="button"
-              aria-expanded="false"
-              aria-controls="nav-links"
-              aria-label="Open menu"
-            >
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M3 7h18M3 12h18M3 17h18"
-                  stroke="currentColor"
-                  stroke-width="2.2"
-                  stroke-linecap="round"
-                />
-              </svg>
-            </button>
-            <a class="btn btn-p nav-cta" href="#quote">Get a free quote</a>
-          </div>
-        </nav>
-      </div>
-    </header>
-
-    <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-h">
-        <div class="wrap">
-          <div class="hero-top">
-            <p class="pill"><b aria-hidden="true"></b>Launch offer: 3 months free for my next 5 clients</p>
-            <p class="hero-loc">Byco · Websites &amp; 60s video · Porthcawl, Wales</p>
-          </div>
-          <div class="hero-grid">
-            <div class="hero-copy">
-              <h1 id="hero-h">
-                <span class="ln"><span>Your website,</span></span
-                ><span class="ln"
-                  ><span><em>sorted.</em></span></span
-                >
-              </h1>
-              <p class="hero-sub">
-                I build websites for small businesses in Porthcawl and South Wales, then host them and keep
-                them updated. <strong>Live in about 3 days</strong>, and you never have to touch it again.
-              </p>
-              <div class="hero-acts">
-                <a
-                  class="btn btn-wa btn-big"
-                  href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website"
-                  target="_blank"
-                  rel="noopener"
-                  ><svg aria-hidden="true"><use href="#i-wa" /></svg>WhatsApp me</a
-                >
-                <a class="btn btn-q btn-big" href="tel:+447865606629"
-                  ><svg aria-hidden="true"><use href="#i-call" /></svg>07865 606629</a
-                >
-              </div>
-              <ul class="trust">
-                <li>Fixed price before you pay</li>
-                <li>Live in about 3 days</li>
-                <li>Booking and enquiry buttons</li>
-                <li>Your domain, in your name</li>
-              </ul>
-            </div>
-            <form class="quick quote-form" id="quote" novalidate aria-labelledby="quote-h">
-              <h2 id="quote-h">Get a price in 24 hours</h2>
-              <p class="muted small">Free, and you don't pay anything until you say yes.</p>
-              <input
-                class="hp"
-                type="text"
-                name="_honey"
-                tabindex="-1"
-                autocomplete="off"
-                aria-hidden="true"
-              />
-              <input type="hidden" name="_subject" value="Quote request (homepage)" />
-              <div class="f">
-                <label for="q-name">Your name</label
-                ><input id="q-name" name="name" autocomplete="name" required aria-describedby="q-name-err" />
-                <p class="err" id="q-name-err"></p>
-              </div>
-              <div class="f">
-                <label for="q-contact">Email or phone</label
-                ><input
-                  id="q-contact"
-                  name="email"
-                  autocomplete="email"
-                  required
-                  aria-describedby="q-contact-err"
-                  data-rule="contact"
-                />
-                <p class="err" id="q-contact-err"></p>
-              </div>
-              <div class="f">
-                <label for="q-need">What do you need?</label>
-                <select id="q-need" name="pack">
-                  <option>A website</option>
-                  <option>A short video</option>
-                  <option>Website and a video</option>
-                  <option>Not sure yet</option>
-                </select>
-              </div>
-              <div class="f">
-                <label for="q-biz">Your business <span class="muted">(optional)</span></label
-                ><input
-                  id="q-biz"
-                  name="business"
-                  autocomplete="organization"
-                  placeholder="e.g. a barber in Porthcawl"
-                />
-              </div>
-              <input type="hidden" name="currency" value="GBP" data-cur-field />
-              <button class="btn btn-p btn-big" type="submit">
-                Send <svg aria-hidden="true"><use href="#i-arrow" /></svg>
-              </button>
-              <div class="done" hidden tabindex="-1">
-                <h3>Got it, thanks.</h3>
-                <p class="muted">
-                  I'll get back to you within 24 hours. Need an answer sooner?
-                  <a
-                    href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website"
-                    target="_blank"
-                    rel="noopener"
-                    >Message me on WhatsApp</a
-                  >.
-                </p>
-              </div>
-            </form>
-          </div>
-        </div>
-      </section>
-
-      <section class="sec wrap" aria-labelledby="work-h">
-        <div class="s-head reveal">
-          <div>
-            <p class="tag">Real work</p>
-            <h2 id="work-h">Sites I've built.</h2>
-          </div>
-          <p class="lead muted">Both are live. Tap one and have a look around.</p>
-        </div>
-        <div class="work">
-          <a class="case reveal tilt" href="https://sg0hann.online" target="_blank" rel="noopener">
-            <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><em>sg0hann.online</em></span>
-            <span class="lbl">Client site</span>
-            <span class="shot"
-              ><img
-                src="/img/work-sg0hann.jpg"
-                width="800"
-                height="500"
-                loading="lazy"
-                alt="sg0hann.online homepage"
-            /></span>
-            <span class="meta"
-              ><span
-                ><h3>sg0hann.online</h3>
-                <span class="tl">Official site for a video creator</span></span
-              ><span class="go" aria-hidden="true"
-                ><svg><use href="#i-arrow" /></svg></span
-            ></span>
-          </a>
-          <a class="case reveal tilt" href="https://nshinjimedia.co.uk" target="_blank" rel="noopener">
-            <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><em>nshinjimedia.co.uk</em></span>
-            <span class="lbl">My own channel</span>
-            <span class="shot"
-              ><img
-                src="/img/work-nshinjimedia-2.jpg"
-                width="800"
-                height="500"
-                loading="lazy"
-                alt="nshinjimedia.co.uk link page"
-            /></span>
-            <span class="meta"
-              ><span
-                ><h3>nshinjimedia.co.uk</h3>
-                <span class="tl">Link page for my gaming, music and streams channel</span></span
-              ><span class="go" aria-hidden="true"
-                ><svg><use href="#i-arrow" /></svg></span
-            ></span>
-          </a>
-        </div>
-        <figure class="review reveal">
-          <p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
-          <blockquote><p>&ldquo;Cole cooked. 100% worth it.&rdquo;</p></blockquote>
-          <figcaption>
-            <b>sg0hann</b>
-            <span>Video creator · <a href="https://sg0hann.online" target="_blank" rel="noopener">sg0hann.online</a></span>
-          </figcaption>
-        </figure>
-        <p class="more reveal">
-          <a class="link-arrow" href="/work.html"
-            >More on what's included <svg aria-hidden="true"><use href="#i-arrow" /></svg
-          ></a>
-        </p>
-      </section>
-
-      <section class="sec wrap" aria-labelledby="plans-h" style="padding-top: 0">
-        <div class="s-head reveal">
-          <div>
-            <p class="tag">Prices</p>
-            <h2 id="plans-h">Three plans.</h2>
-          </div>
-          <p class="lead muted">
-            Every plan includes hosting and updates. There's a one-off setup fee, then a monthly price.
-          </p>
-        </div>
-        <ul class="plan-sum" id="plan-sum"></ul>
-        <p class="more reveal">
-          <a class="link-arrow" href="/prices.html"
-            >Full prices, yearly option and extras <svg aria-hidden="true"><use href="#i-arrow" /></svg
-          ></a>
-        </p>
-      </section>
-
-      <section class="sec wrap" id="how" aria-labelledby="how-h">
-        <div class="s-head reveal">
-          <div>
-            <h2 id="how-h">How it works.</h2>
-          </div>
-          <p class="lead muted">
-            You don't need a logo, any copy, or any idea what "hosting" means. A couple of lines about your
-            business is enough to get started.
-          </p>
-        </div>
-        <ol class="steps" id="steps">
-          <li class="step">
-            <span class="num" aria-hidden="true"></span><b>Tell me about your business</b>
-            <p>Fill in the quick form or WhatsApp me.</p>
-            <span class="when">2 minutes</span>
-          </li>
-          <li class="step">
-            <span class="num" aria-hidden="true"></span><b>Get a fixed price</b>
-            <p>I'll reply within 24 hours. You don't pay anything until you say yes.</p>
-            <span class="when">Within 24 hours</span>
-          </li>
-          <li class="step">
-            <span class="num" aria-hidden="true"></span><b>Your site goes live</b>
-            <p>
-              Send your logo and photos. I build the site, you check it, and it goes live. I'll keep it
-              updated after that.
-            </p>
-            <span class="when">From ~3 days</span>
-          </li>
-        </ol>
-      </section>
-
-      <section class="sec wrap" style="padding-top: 0">
-        <div class="next reveal">
-          <div>
-            <h2 class="h3">Want a price for yours?</h2>
-            <p>
-              Tell me what you need and I'll send a fixed price within 24 hours. You don't pay anything until
-              you say yes.
-            </p>
-          </div>
-          <div class="next-acts">
-            <a class="btn btn-p btn-big" href="/contact.html"
-              >Get a free quote <svg aria-hidden="true"><use href="#i-arrow" /></svg
-            ></a>
-            <a
-              class="btn btn-wa btn-big"
-              href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website"
-              target="_blank"
-              rel="noopener"
-              ><svg aria-hidden="true"><use href="#i-wa" /></svg>WhatsApp</a
-            >
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="foot" id="footer">
-      <div class="wrap">
-        <div class="foot-row">
-          <a class="mark" href="/" aria-label="Byco, home">Byco</a>
-          <div class="foot-links">
-            <a href="/work.html">Work</a><a href="/prices.html">Prices</a><a href="/videos.html">Videos</a
-            ><a href="/about.html">About</a><a href="/contact.html">Contact</a
-            ><a href="/thumbnails.html">YouTube thumbnails</a>
-          </div>
-        </div>
-        <div class="foot-row foot-contact">
-          <div class="foot-links">
-            <a href="/porthcawl.html">Websites in Porthcawl</a><a href="/bridgend.html">Websites in Bridgend</a
-            ><a href="/website-cost.html">What does a website cost?</a>
-          </div>
-        </div>
-        <div class="foot-row foot-contact">
-          <div class="foot-links">
-            <a href="tel:+447865606629">07865 606629</a><a href="mailto:hello@byco.dev">hello@byco.dev</a
-            ><a href="https://wa.me/447865606629" target="_blank" rel="noopener">WhatsApp</a>
-          </div>
-        </div>
-        <div class="foot-legal">
-          <span>© Byco (Built by Cole) · Websites and short videos, Porthcawl, South Wales</span
-          ><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
-        </div>
-      </div>
-    </footer>
-
-    <div class="mbar" id="mbar">
-      <a class="btn btn-p" href="#quote">Get a free quote</a>
-      <a class="btn btn-q" href="tel:+447865606629" aria-label="Call me"
-        ><svg aria-hidden="true"><use href="#i-call" /></svg
-      ></a>
-      <a
-        class="btn btn-wa"
-        href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27m%20interested%20in%20a%20website"
-        target="_blank"
-        rel="noopener"
-        aria-label="WhatsApp me"
-        ><svg aria-hidden="true"><use href="#i-wa" /></svg
-      ></a>
-    </div>
-  </body>
+<head>
+	<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name='robots' content='max-image-preview:large' />
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/base.css?v=fed61f2b">
+<link rel="stylesheet" href="/css/site.css?v=3060271f">
+<title>Byco | Website design in Porthcawl, South Wales</title>
+<meta name="description" content="Websites for small businesses in Porthcawl, Bridgend and South Wales. Designed, hosted and kept up to date by Cole. From £15 a month. Free quote in 24 hours.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Byco">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Byco | Website design in Porthcawl, South Wales">
+<meta property="og:description" content="Websites for small businesses in Porthcawl, Bridgend and South Wales. Designed, hosted and kept up to date by Cole. From £15 a month. Free quote in 24 hours.">
+<meta property="og:url" content="https://byco.dev/">
+<meta property="og:image" content="https://byco.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://byco.dev/#business","name":"Byco","alternateName":"Built by Cole","description":"Website design, hosting and updates for small businesses, plus short videos for TikTok, Reels and Shorts.","url":"https://byco.dev/","image":"https://byco.dev/og-image.png","email":"hello@byco.dev","telephone":"+447865606629","priceRange":"££","address":{"@type":"PostalAddress","addressLocality":"Porthcawl","addressRegion":"Wales","addressCountry":"GB"},"areaServed":["Porthcawl","Bridgend","South Wales","United Kingdom"],"sameAs":["https://www.youtube.com/@builtbycolewales","https://www.tiktok.com/@builtbycolewales","https://www.instagram.com/builtbycolewales"]},{"@type":"WebSite","@id":"https://byco.dev/#website","name":"Byco","url":"https://byco.dev/","publisher":{"@id":"https://byco.dev/#business"}}]}</script>
+<link rel="canonical" href="https://byco.dev/" />
+</head>
+<body class="home page top-ink">
+<a class="skip-link screen-reader-text" id="wp-skip-link" href="#wp--skip-link--target">Skip to content</a><div class="wp-site-blocks"><header class="wp-block-template-part">
+<div class="wp-block-group alignfull site-header is-content-justification-space-between is-nowrap is-layout-flex wp-container-core-group-is-layout-2f20ec05 wp-block-group-is-layout-flex"><a class="logo" href="/" aria-label="Byco, home"><svg class="mark" viewBox="15 9 35 44" aria-hidden="true" focusable="false"><clipPath id="bt1"><path d="M0 0H64V25.4L0 34.6Z"/></clipPath><clipPath id="bb1"><path d="M0 36.4L64 27.2V64H0Z"/></clipPath><g fill="currentColor" fill-rule="evenodd"><path clip-path="url(#bt1)" transform="translate(2.2 0)" d="M16 10H33C41 10 45.5 14 45.5 20.5 45.5 24.8 43.3 27.8 39.8 29.2 44.6 30.4 48 34.2 48 39.6 48 47 42.8 52 34 52H16ZM24.5 17V26.4H32C35.2 26.4 37 24.7 37 21.7 37 18.7 35.2 17 32 17ZM24.5 33V45H33C37.2 45 39.4 42.9 39.4 39 39.4 35.1 37.2 33 33 33Z"/><path clip-path="url(#bb1)" d="M16 10H33C41 10 45.5 14 45.5 20.5 45.5 24.8 43.3 27.8 39.8 29.2 44.6 30.4 48 34.2 48 39.6 48 47 42.8 52 34 52H16ZM24.5 17V26.4H32C35.2 26.4 37 24.7 37 21.7 37 18.7 35.2 17 32 17ZM24.5 33V45H33C37.2 45 39.4 42.9 39.4 39 39.4 35.1 37.2 33 33 33Z"/></g></svg><span aria-hidden="true">yco</span></a>
+<nav class="is-responsive items-justified-right site-nav wp-block-navigation is-content-justification-right is-layout-flex wp-container-core-navigation-is-layout-a904f976 wp-block-navigation-is-layout-flex" aria-label="Main"><button aria-haspopup="dialog" aria-label="Open menu" class="wp-block-navigation__responsive-container-open"
+			><svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7.5h16v1.5H4z"></path><path d="M4 15h16v1.5H4z"></path></svg></button>
+				<div class="wp-block-navigation__responsive-container"  id="modal-1"
+				tabindex="-1"
+			>
+					<div class="wp-block-navigation__responsive-close" tabindex="-1">
+						<div class="wp-block-navigation__responsive-dialog"
+			>
+							<button aria-label="Close menu" class="wp-block-navigation__responsive-container-close"
+			><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m13.06 12 6.47-6.47-1.06-1.06L12 10.94 5.53 4.47 4.47 5.53 10.94 12l-6.47 6.47 1.06 1.06L12 13.06l6.47 6.47 1.06-1.06L13.06 12Z"></path></svg></button>
+							<div class="wp-block-navigation__responsive-container-content"
+			 id="modal-1-content">
+								<ul class="wp-block-navigation__container is-responsive items-justified-right site-nav wp-block-navigation" aria-label="Main"><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/work/"><span class="wp-block-navigation-item__label">Work</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/websites/"><span class="wp-block-navigation-item__label">Websites</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/videos/"><span class="wp-block-navigation-item__label">Videos</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/prices/"><span class="wp-block-navigation-item__label">Prices</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/about/"><span class="wp-block-navigation-item__label">About</span></a></li><li class="wp-block-navigation-item nav-cta wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/contact/"><span class="wp-block-navigation-item__label">Get a quote</span></a></li></ul>
+							</div>
+						</div>
+					</div>
+				</div></nav></div>
+</header>
+<main id="wp--skip-link--target" class="wp-block-group alignfull site-main front has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<div class="entry-content alignfull wp-block-post-content has-global-padding is-layout-constrained wp-block-post-content-is-layout-constrained">
+<section class="wp-block-group alignfull hero has-global-padding is-layout-constrained wp-container-core-group-is-layout-7798c17a wp-block-group-is-layout-constrained"><h1 class="cut-heading"><span class="screen-reader-text">Your website, sorted.</span><span class="cut-heading__line" aria-hidden="true">Your website,</span><span class="cut-heading__cut" aria-hidden="true"><span class="cut-heading__slice">sorted.</span><span class="cut-heading__slice">sorted.</span><span class="cut-heading__slice">sorted.</span><span class="cut-heading__slice">sorted.</span></span></h1>
+<div class="wp-block-group hero__row is-layout-flow wp-block-group-is-layout-flow">
+<p class="hero__lead wp-block-paragraph">I&#8217;m Cole. I design and build websites for small businesses in Porthcawl and across South Wales, then host them and keep them up to date for you.</p>
+<div class="wp-block-group hero__side is-layout-flow wp-block-group-is-layout-flow">
+<p class="actions"><a class="btn" href="/contact/">Start a project</a> <a class="btn btn--line" href="/prices/">See prices</a></p>
+<p class="offer"><strong>Launch offer.</strong> My next 5 clients get their first 3 months of hosting and updates free.</p></div>
+</div>
+</section>
+<div class="stages alignfull"><article class="stage" style="--stage:#17573A;--stage-ink:#FFFFFF"><div class="stage__in"><header class="stage__head"><h2 class="stage__name"><a href="/work/sg0hann/">sg0hann</a></h2><div class="stage__about"><p class="stage__kind">Client site</p><p>The official site for an OG Fortnite creator. Videos, maps, community links and sponsors, all in one place.</p><p class="stage__more" aria-hidden="true">See how it was made</p></div></header><div class="stage__shots" style="view-transition-name:shot-317"><div class="shot shot--two"><div class="shot__top"><img decoding="async" width="2000" height="1250" src="/img/sg0hann-home-desktop.webp" class="attachment-full size-full" alt="sg0hann.online homepage on a desktop, in dark mode, with a featured Fortnite video" sizes="(min-width: 1500px) 1200px, 88vw" loading="eager" fetchpriority="high" srcset="/img/sg0hann-home-desktop.webp 2000w, /img/sg0hann-home-desktop-300x188.webp 300w, /img/sg0hann-home-desktop-1024x640.webp 1024w, /img/sg0hann-home-desktop-768x480.webp 768w, /img/sg0hann-home-desktop-1536x960.webp 1536w" /></div><div class="shot__bottom"><img decoding="async" width="2000" height="1250" src="/img/sg0hann-light-desktop.webp" class="attachment-full size-full" alt="The same homepage in light mode" sizes="(min-width: 1500px) 1200px, 88vw" loading="eager" srcset="/img/sg0hann-light-desktop.webp 2000w, /img/sg0hann-light-desktop-300x188.webp 300w, /img/sg0hann-light-desktop-1024x640.webp 1024w, /img/sg0hann-light-desktop-768x480.webp 768w, /img/sg0hann-light-desktop-1536x960.webp 1536w" /></div></div><div class="phone"><img decoding="async" width="900" height="1948" src="/img/sg0hann-home-mobile.webp" class="attachment-full size-full" alt="sg0hann.online homepage on a phone" sizes="auto, (min-width: 900px) 270px, 34vw" loading="lazy" srcset="/img/sg0hann-home-mobile.webp 900w, /img/sg0hann-home-mobile-139x300.webp 139w, /img/sg0hann-home-mobile-473x1024.webp 473w, /img/sg0hann-home-mobile-768x1662.webp 768w, /img/sg0hann-home-mobile-710x1536.webp 710w" /></div></div></div></article><article class="stage" style="--stage:#0B0B0C;--stage-ink:#FFFFFF"><div class="stage__in"><header class="stage__head"><h2 class="stage__name"><a href="/work/nshinji-media/">nshinji media</a></h2><div class="stage__about"><p class="stage__kind">My own site</p><p>The home for my own videos, music and streams. Pick one and it plays on the page.</p><p class="stage__more" aria-hidden="true">See how it was made</p></div></header><div class="stage__shots" style="view-transition-name:shot-327"><div class="shot"><div class="shot__top"><img decoding="async" width="2000" height="1250" src="/img/nshinji-home-desktop-2.webp" class="attachment-full size-full" alt="nshinjimedia.co.uk on a desktop: a big headline beside a player for videos, music and streams" sizes="auto, (min-width: 1500px) 1200px, 88vw" loading="lazy" srcset="/img/nshinji-home-desktop-2.webp 2000w, /img/nshinji-home-desktop-2-300x188.webp 300w, /img/nshinji-home-desktop-2-1024x640.webp 1024w, /img/nshinji-home-desktop-2-768x480.webp 768w, /img/nshinji-home-desktop-2-1536x960.webp 1536w" /></div><div class="shot__bottom"><img decoding="async" width="2000" height="1250" src="/img/nshinji-home-desktop-2.webp" class="attachment-full size-full" alt="" sizes="auto, (min-width: 1500px) 1200px, 88vw" loading="lazy" srcset="/img/nshinji-home-desktop-2.webp 2000w, /img/nshinji-home-desktop-2-300x188.webp 300w, /img/nshinji-home-desktop-2-1024x640.webp 1024w, /img/nshinji-home-desktop-2-768x480.webp 768w, /img/nshinji-home-desktop-2-1536x960.webp 1536w" /></div></div><div class="phone"><img decoding="async" width="900" height="1948" src="/img/nshinji-home-mobile-2.webp" class="attachment-full size-full" alt="nshinjimedia.co.uk on a phone" sizes="auto, (min-width: 900px) 270px, 34vw" loading="lazy" srcset="/img/nshinji-home-mobile-2.webp 900w, /img/nshinji-home-mobile-2-139x300.webp 139w, /img/nshinji-home-mobile-2-473x1024.webp 473w, /img/nshinji-home-mobile-2-768x1662.webp 768w, /img/nshinji-home-mobile-2-710x1536.webp 710w" /></div></div></div></article></div>
+<section class="wp-block-group alignfull section has-global-padding is-layout-constrained wp-container-core-group-is-layout-7798c17a wp-block-group-is-layout-constrained">
+<h2 class="wp-block-heading section__title">What I can do for your business</h2>
+<div class="wp-block-group offers is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group offers__row is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading"><a href="/websites/">New websites</a></h3>
+<p class="wp-block-paragraph">A site that shows what you do, what it costs and how to reach you. Designed for phones first, because that&#8217;s where people look you up.</p>
+<p class="offers__price wp-block-paragraph">From £15 a month, plus £149 to build</p>
+</div>
+<div class="wp-block-group offers__row is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading"><a href="/websites/#redesign">Redesigns</a></h3>
+<p class="wp-block-paragraph">Got a site that&#8217;s slow, dated or a pain to change? I&#8217;ll rebuild it and move it over. Your web address stays yours.</p>
+<p class="offers__price wp-block-paragraph">Moving your site over from £48</p>
+</div>
+<div class="wp-block-group offers__row is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading"><a href="/websites/#care">Hosting and care</a></h3>
+<p class="wp-block-paragraph">Hosting, fixes and updates every month. New prices, new photos, new hours: message me and it&#8217;s done.</p>
+<p class="offers__price wp-block-paragraph">Included in every plan</p>
+</div>
+<div class="wp-block-group offers__row is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading"><a href="/videos/">Short videos</a></h3>
+<p class="wp-block-paragraph">Videos up to a minute long for TikTok, Reels and Shorts. Get one, or four a month so there&#8217;s always something to post.</p>
+<p class="offers__price wp-block-paragraph">From £40 each, or 4 for £140 a month</p>
+</div>
+</div>
+</section>
+<section class="wp-block-group alignfull section why has-global-padding is-layout-constrained wp-container-core-group-is-layout-7798c17a wp-block-group-is-layout-constrained">
+<h2 class="wp-block-heading section__title">Why work with Byco</h2>
+<div class="wp-block-group why__grid is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group why__say is-layout-flow wp-block-group-is-layout-flow">
+<p class="wp-block-paragraph">Byco is me, Cole. You message me, I build it, and I&#8217;m still the one who answers when your opening hours change.</p>
+<p class="wp-block-paragraph">I make videos and run my own channel too, so I spend a lot of time on what makes someone stop, look and tap.</p>
+</div>
+<div class="wp-block-group facts is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group fact is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">The price is fixed</h3>
+<p class="wp-block-paragraph">You get it in writing before you pay anything.</p>
+</div>
+<div class="wp-block-group fact is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">The web address is yours</h3>
+<p class="wp-block-paragraph">I set it up, and it&#8217;s in your name from day one.</p>
+</div>
+<div class="wp-block-group fact is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Changes are part of the deal</h3>
+<p class="wp-block-paragraph">Every plan has update time each month, so your site doesn&#8217;t go stale.</p>
+</div>
+<div class="wp-block-group fact is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">You see it before it goes live</h3>
+<p class="wp-block-paragraph">Every plan includes at least two rounds of changes.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="wp-block-group alignfull section has-global-padding is-layout-constrained wp-container-core-group-is-layout-7798c17a wp-block-group-is-layout-constrained">
+<h2 class="wp-block-heading section__title">How it works</h2>
+<div class="wp-block-group steps is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group step is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Tell me about your business</h3>
+<p class="wp-block-paragraph">Fill in the form or send me a WhatsApp. A couple of lines is enough. You don&#8217;t need a logo, any text, or to know what hosting means.</p>
+<p class="when wp-block-paragraph">Takes about 2 minutes</p>
+</div>
+<div class="wp-block-group step is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Get a fixed price</h3>
+<p class="wp-block-paragraph">I&#8217;ll reply with what I&#8217;d build and exactly what it costs. You don&#8217;t pay anything until you say yes.</p>
+<p class="when wp-block-paragraph">Within 24 hours</p>
+</div>
+<div class="wp-block-group step is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Your site goes live</h3>
+<p class="wp-block-paragraph">Send your photos and details. I build it, you check it, and it goes live. After that I keep it updated.</p>
+<p class="when wp-block-paragraph">One page takes about 3 days, five pages about 10</p>
+</div>
+</div>
+</section>
+<section class="wp-block-group alignfull review has-global-padding is-layout-constrained wp-container-core-group-is-layout-7798c17a wp-block-group-is-layout-constrained">
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“Cole cooked. 100% worth it.”</p>
+<cite>sg0hann, video creator. <a href="/work/sg0hann/">See their site</a></cite></blockquote>
+</section>
+<div class="wp-block-group alignfull ask has-white-color has-green-background-color has-text-color has-background has-global-padding is-layout-constrained wp-container-core-group-is-layout-7798c17a wp-block-group-is-layout-constrained">
+<div class="wp-block-group ask__grid is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group ask__text is-layout-flow wp-block-group-is-layout-flow">
+<h2 class="wp-block-heading">Have a project in mind?</h2>
+<p class="has-large-font-size wp-block-paragraph">Tell me what you do. I&#8217;ll send a fixed price within 24 hours, and you don&#8217;t pay anything until you say yes.</p>
+<p class="offer"><strong>Launch offer.</strong> My next 5 clients get their first 3 months of hosting and updates free.</p>
+<ul class="contact-links"><li><span>WhatsApp</span><a href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27d%20like%20to%20talk%20about%20a%20website." aria-label="Message me on WhatsApp">Message me</a></li><li><span>Call</span><a href="tel:+447865606629">07865 606629</a></li><li><span>Email</span><a href="mailto:hello@byco.dev">hello@byco.dev</a></li></ul></div>
+	<form class="enquiry" id="enquiry" method="post" action="https://api.web3forms.com/submit">
+						<div class="field">
+			<label for="byco-name">Your name</label>
+			<input id="byco-name" name="name" autocomplete="name" maxlength="100" required value="">
+					</div>
+		<div class="field">
+			<label for="byco-contact">Email or phone number</label>
+			<input id="byco-contact" name="contact" autocomplete="email" maxlength="200" required value="" aria-describedby="byco-contact-hint">
+			<p class="field__hint" id="byco-contact-hint">Whichever you&#8217;d rather I reply to.</p>
+					</div>
+		<fieldset class="field">
+			<legend>What do you need?</legend>
+			<div class="choices">
+									<label><input type="radio" name="need" value="website"  checked='checked'><span>A new website</span></label>
+									<label><input type="radio" name="need" value="redesign" ><span>A better version of my current site</span></label>
+									<label><input type="radio" name="need" value="videos" ><span>Short videos</span></label>
+									<label><input type="radio" name="need" value="both" ><span>A website and videos</span></label>
+									<label><input type="radio" name="need" value="not-sure" ><span>Not sure yet</span></label>
+							</div>
+					</fieldset>
+		<div class="field">
+			<label for="byco-message">About your business</label>
+			<textarea id="byco-message" name="message" rows="4" maxlength="3000" required aria-describedby="byco-message-hint"></textarea>
+			<p class="field__hint" id="byco-message-hint">What you do and where. Add a link if you already have a site.</p>
+					</div>
+		<div class="enquiry__trap" aria-hidden="true"><label>Leave this empty <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+		<input type="hidden" name="access_key" value="f721d4f0-b55e-42cb-87f1-982c13390e7b">
+		<input type="hidden" name="subject" value="New enquiry from byco.dev">
+		<input type="hidden" name="from_name" value="byco.dev">
+		<input type="hidden" name="redirect" value="https://byco.dev/thanks/">
+		<button class="btn" type="submit">Send and get my price</button>
+		<p class="enquiry__small">I reply within 24 hours. Your details are only used to answer you. <a href="/privacy/">Privacy</a></p>
+	</form>
+	</div>
+</div>
+</div>
+</main>
+<footer class="wp-block-template-part">
+<div class="wp-block-group alignfull site-footer has-global-padding is-layout-constrained wp-container-core-group-is-layout-7798c17a wp-block-group-is-layout-constrained">
+<div class="wp-block-group site-footer__grid is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group site-footer__who is-layout-flow wp-block-group-is-layout-flow"><a class="logo" href="/" aria-label="Byco, home"><svg class="mark" viewBox="15 9 35 44" aria-hidden="true" focusable="false"><clipPath id="bt2"><path d="M0 0H64V25.4L0 34.6Z"/></clipPath><clipPath id="bb2"><path d="M0 36.4L64 27.2V64H0Z"/></clipPath><g fill="currentColor" fill-rule="evenodd"><path clip-path="url(#bt2)" transform="translate(2.2 0)" d="M16 10H33C41 10 45.5 14 45.5 20.5 45.5 24.8 43.3 27.8 39.8 29.2 44.6 30.4 48 34.2 48 39.6 48 47 42.8 52 34 52H16ZM24.5 17V26.4H32C35.2 26.4 37 24.7 37 21.7 37 18.7 35.2 17 32 17ZM24.5 33V45H33C37.2 45 39.4 42.9 39.4 39 39.4 35.1 37.2 33 33 33Z"/><path clip-path="url(#bb2)" d="M16 10H33C41 10 45.5 14 45.5 20.5 45.5 24.8 43.3 27.8 39.8 29.2 44.6 30.4 48 34.2 48 39.6 48 47 42.8 52 34 52H16ZM24.5 17V26.4H32C35.2 26.4 37 24.7 37 21.7 37 18.7 35.2 17 32 17ZM24.5 33V45H33C37.2 45 39.4 42.9 39.4 39 39.4 35.1 37.2 33 33 33Z"/></g></svg><span aria-hidden="true">yco</span></a>
+<p class="wp-block-paragraph">Websites and short videos for small businesses, built by Cole in Porthcawl, South Wales.</p>
+<ul class="contact-links"><li><span>WhatsApp</span><a href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27d%20like%20to%20talk%20about%20a%20website." aria-label="Message me on WhatsApp">Message me</a></li><li><span>Call</span><a href="tel:+447865606629">07865 606629</a></li><li><span>Email</span><a href="mailto:hello@byco.dev">hello@byco.dev</a></li></ul></div>
+<nav class="is-vertical footer-nav wp-block-navigation is-layout-flex wp-container-core-navigation-is-layout-df256b8f wp-block-navigation-is-layout-flex" aria-label="Pages"><ul class="wp-block-navigation__container is-vertical footer-nav wp-block-navigation" aria-label="Pages"><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/work/"><span class="wp-block-navigation-item__label">Work</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/websites/"><span class="wp-block-navigation-item__label">Websites and care</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/videos/"><span class="wp-block-navigation-item__label">Short videos</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/thumbnails/"><span class="wp-block-navigation-item__label">Thumbnails</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/prices/"><span class="wp-block-navigation-item__label">Prices</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/about/"><span class="wp-block-navigation-item__label">About Cole</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/contact/"><span class="wp-block-navigation-item__label">Get a quote</span></a></li></ul></nav>
+<nav class="is-vertical footer-nav wp-block-navigation is-layout-flex wp-container-core-navigation-is-layout-df256b8f wp-block-navigation-is-layout-flex" aria-label="Local and legal"><ul class="wp-block-navigation__container is-vertical footer-nav wp-block-navigation" aria-label="Local and legal"><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/porthcawl/"><span class="wp-block-navigation-item__label">Websites in Porthcawl</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/bridgend/"><span class="wp-block-navigation-item__label">Websites in Bridgend</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/website-cost/"><span class="wp-block-navigation-item__label">What a website costs</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/privacy/"><span class="wp-block-navigation-item__label">Privacy</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/terms/"><span class="wp-block-navigation-item__label">Terms</span></a></li></ul></nav></div>
+</div>
+<div class="contact-bar" data-contact-bar><a href="https://wa.me/447865606629?text=Hi%20Cole%2C%20I%27d%20like%20to%20talk%20about%20a%20website.">WhatsApp</a><a class="contact-bar__main" href="/contact/">Get a quote</a></div>
+</footer>
+</div>
+<script defer src="/js/site.js?v=2c653348"></script>
+<script defer src="/js/form.js?v=f7b935c4"></script>
+<script defer src="/js/chat.js?v=bb926eb7"></script>
+</body>
 </html>
