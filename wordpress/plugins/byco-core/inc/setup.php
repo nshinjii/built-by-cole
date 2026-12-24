@@ -210,16 +210,16 @@ function byco_update_home(): void {
 	kses_init();
 }
 
-// nshinjimedia.co.uk was rebuilt in December 2026. Swap the pictures and text of the old purple site for the new one, once.
+// nshinjimedia.co.uk was rebuilt in December 2026. Swap older pictures and text for the current ones, once.
 add_action( 'wp_loaded', 'byco_update_nshinji' );
 function byco_update_nshinji(): void {
-	if ( ! get_option( 'byco_setup_done' ) || '2' === get_option( 'byco_nshinji' ) ) {
+	if ( ! get_option( 'byco_setup_done' ) || '3' === get_option( 'byco_nshinji' ) ) {
 		return;
 	}
-	update_option( 'byco_nshinji', '2' );
+	update_option( 'byco_nshinji', '3' );
 	$post = get_page_by_path( 'nshinji-media', OBJECT, 'byco_project' );
 	$alt  = $post ? (string) get_post_meta( (int) get_post_thumbnail_id( $post ), '_wp_attachment_image_alt', true ) : '';
-	if ( ! str_contains( $alt, 'purple' ) ) {
+	if ( ! str_contains( $alt, 'purple' ) && ! str_contains( $alt, 'a black and white page' ) ) {
 		return;
 	}
 	require_once BYCO_DIR . 'seed/content.php';

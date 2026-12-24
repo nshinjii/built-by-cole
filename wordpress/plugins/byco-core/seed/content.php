@@ -103,7 +103,7 @@ function byco_seed_projects(): array {
 			'seo_title' => 'nshinji media website design | Byco',
 			'seo_desc'  => 'How Byco built nshinjimedia.co.uk: one page for a creator\'s videos, music and streams that updates itself every hour.',
 			'images'    => array(
-				'desktop' => array( 'img/nshinji-home-desktop.webp', 'nshinjimedia.co.uk on a desktop: a black and white page with a big headline beside a player for videos, music and streams' ),
+				'desktop' => array( 'img/nshinji-home-desktop.webp', 'nshinjimedia.co.uk on a desktop: a big headline beside a player for videos, music and streams' ),
 				'mobile'  => array( 'img/nshinji-home-mobile.webp', 'nshinjimedia.co.uk on a phone' ),
 				'full'    => array( 'img/nshinji-full-page.webp', 'The whole nshinji media page: a player, links to YouTube, Twitch and Spotify, a row of tracks, a short about section and questions' ),
 				'phone1'  => array( 'img/nshinji-music-mobile.webp', 'The music section on a phone, with track titles sliced like the logo' ),
@@ -165,7 +165,7 @@ function byco_case_nshinji( array $img ): string {
 				'Answers the usual questions, and copies a discount code or Discord name with one tap',
 			)
 		)
-		. byco_p( 'It\'s all black and white. The N in the logo is sliced on the same line as the B in Byco, and so are the headline, the video still and the track titles, so you can tell they\'re related.' )
+		. byco_p( 'It\'s mostly black and white, so the videos bring the colour. The N in the logo is sliced on the same line as the B in Byco, and so are the headline, the video still and the track titles, so you can tell they\'re related.' )
 	)
 	. byco_group( 'phones', byco_img( $img['mobile'], '', '' ) . byco_img( $img['phone1'], '', '' ) . byco_img( $img['phone2'], '', '' ), array( 'align' => 'wide' ) )
 	. byco_split(
