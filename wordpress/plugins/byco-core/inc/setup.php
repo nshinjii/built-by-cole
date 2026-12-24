@@ -186,3 +186,21 @@ function byco_update_palette(): void {
 		}
 	}
 }
+
+// Sites set up before 1.3: give the homepage its new layout, once. The old version stays in the page's revisions.
+add_action( 'wp_loaded', 'byco_update_home' );
+function byco_update_home(): void {
+	if ( ! get_option( 'byco_setup_done' ) || '3' === get_option( 'byco_home' ) ) {
+		return;
+	}
+	update_option( 'byco_home', '3' );
+	$home = get_post( (int) get_option( 'page_on_front' ) );
+	if ( ! $home || ! str_contains( $home->post_content, '"contentSize":"91rem"' ) ) {
+		return; // Already new, or rebuilt by hand.
+	}
+	require_once BYCO_DIR . 'seed/content.php';
+	wp_save_post_revision( $home->ID );
+	kses_remove_filters();
+	wp_update_post( wp_slash( array( 'ID' => $home->ID, 'post_content' => byco_seed_pages()['home']['content'] ) ) );
+	kses_init();
+}
