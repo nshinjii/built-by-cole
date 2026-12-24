@@ -9,6 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 // This plugin prints the sharing tags, so stop Jetpack printing a second set.
 add_filter( 'jetpack_enable_open_graph', '__return_false' );
+add_filter( 'jetpack_seo_meta_tags_enabled', '__return_false' );
 
 function byco_seo_id(): int {
 	return is_singular() ? (int) get_queried_object_id() : 0;
