@@ -218,9 +218,17 @@ function byco_handle_enquiry(): void {
 		true
 	);
 	$headers = is_email( $values['contact'] ) ? array( 'Reply-To: ' . sanitize_email( $values['contact'] ) ) : array();
-	$sent    = wp_mail( byco_enquiry_email(), 'New enquiry from ' . $values['name'], $body, $headers );
+	$error   = '';
+	$catch   = static function ( $e ) use ( &$error ) {
+		$error = $e->get_error_message();
+	};
+	add_action( 'wp_mail_failed', $catch );
+	$sent = wp_mail( byco_enquiry_email(), 'New enquiry from ' . $values['name'], $body, $headers );
 	if ( ! is_wp_error( $id ) ) {
 		update_post_meta( $id, '_byco_emailed', $sent ? '1' : '0' );
+		if ( $error ) {
+			update_post_meta( $id, '_byco_email_error', sanitize_text_field( $error ) );
+		}
 	}
 	if ( is_wp_error( $id ) && ! $sent ) {
 		$stop( array(), 'Your message did not send. Send it to me on WhatsApp instead.' );
@@ -296,3 +304,38 @@ add_action(
 	}
 );
 register_deactivation_hook( BYCO_FILE, static fn() => wp_clear_scheduled_hook( 'byco_tidy_enquiries' ) );
+
+// Tells connected tools whether recent enquiries were handed to the mail server. No visitor details are returned.
+add_action(
+	'wp_abilities_api_init',
+	static function () {
+		wp_register_ability(
+			'byco/check-enquiry-email',
+			array(
+				'label'               => 'Check enquiry email',
+				'description'         => 'For the last ten enquiries: when each arrived, whether the site could send its email, and any error. Names and messages are left out.',
+				'category'            => 'site',
+				'output_schema'       => array( 'type' => 'array' ),
+				'permission_callback' => static fn() => current_user_can( 'manage_options' ),
+				'execute_callback'    => static fn() => array_map(
+					static fn( $post ) => array(
+						'date'  => $post->post_date_gmt,
+						'sent'  => '1' === get_post_meta( $post->ID, '_byco_emailed', true ),
+						'error' => (string) get_post_meta( $post->ID, '_byco_email_error', true ),
+					),
+					get_posts(
+						array(
+							'post_type'   => 'byco_enquiry',
+							'post_status' => 'private',
+							'numberposts' => 10,
+						)
+					)
+				),
+				'meta'                => array(
+					'annotations' => array( 'readonly' => true, 'destructive' => false, 'idempotent' => true ),
+					'public'      => true,
+				),
+			)
+		);
+	}
+);
