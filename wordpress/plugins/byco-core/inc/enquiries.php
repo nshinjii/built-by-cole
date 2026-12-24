@@ -218,7 +218,7 @@ function byco_handle_enquiry(): void {
 		true
 	);
 	$headers = is_email( $values['contact'] ) ? array( 'Reply-To: ' . sanitize_email( $values['contact'] ) ) : array();
-	$sent    = wp_mail( byco_setting( 'email' ), 'New enquiry from ' . $values['name'], $body, $headers );
+	$sent    = wp_mail( byco_enquiry_email(), 'New enquiry from ' . $values['name'], $body, $headers );
 	if ( ! is_wp_error( $id ) ) {
 		update_post_meta( $id, '_byco_emailed', $sent ? '1' : '0' );
 	}

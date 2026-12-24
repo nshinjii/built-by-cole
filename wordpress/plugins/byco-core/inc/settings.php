@@ -11,6 +11,7 @@ defined( 'ABSPATH' ) || exit;
 function byco_defaults(): array {
 	return array(
 		'email'         => 'hello@byco.dev',
+		'notify'        => '',
 		'phone'         => '07865 606629',
 		'phone_intl'    => '447865606629',
 		'instagram'     => 'https://www.instagram.com/builtbycolewales',
@@ -82,6 +83,11 @@ function byco_setting( string $key ) {
 	return byco_settings()[ $key ] ?? '';
 }
 
+/** Where enquiries are emailed. Private: never print this on a public page. */
+function byco_enquiry_email(): string {
+	return byco_setting( 'notify' ) ? byco_setting( 'notify' ) : byco_setting( 'email' );
+}
+
 function byco_whatsapp_url( string $message = 'Hi Cole, I\'d like to talk about a website.' ): string {
 	return 'https://wa.me/' . preg_replace( '/\D/', '', (string) byco_setting( 'phone_intl' ) ) . '?text=' . rawurlencode( $message );
 }
@@ -96,6 +102,7 @@ function byco_sanitize_settings( $input ): array {
 	$email = sanitize_email( $input['email'] ?? '' );
 	$out   = array(
 		'email'         => $email ? $email : $d['email'],
+		'notify'        => sanitize_email( $input['notify'] ?? '' ),
 		'phone'         => sanitize_text_field( $input['phone'] ?? '' ),
 		'phone_intl'    => preg_replace( '/\D/', '', (string) ( $input['phone_intl'] ?? '' ) ),
 		'instagram'     => esc_url_raw( $input['instagram'] ?? '', array( 'https' ) ),
@@ -130,6 +137,44 @@ add_action(
 	}
 );
 
+// Lets an administrator's connected tools read or change where enquiries go, without opening the dashboard.
+add_action(
+	'wp_abilities_api_init',
+	static function () {
+		wp_register_ability(
+			'byco/set-enquiry-email',
+			array(
+				'label'               => 'Set enquiry email',
+				'description'         => 'Sets the private address that enquiries are emailed to. The email shown on the site does not change. An empty address goes back to the one shown on the site.',
+				'category'            => 'site',
+				'input_schema'        => array(
+					'type'                 => 'object',
+					'properties'           => array( 'email' => array( 'type' => 'string' ) ),
+					'required'             => array( 'email' ),
+					'additionalProperties' => false,
+				),
+				'output_schema'       => array(
+					'type'       => 'object',
+					'properties' => array( 'email' => array( 'type' => 'string' ) ),
+				),
+				'permission_callback' => static fn() => current_user_can( 'manage_options' ),
+				'execute_callback'    => static function ( $input ) {
+					$email = trim( $input['email'] );
+					if ( '' !== $email && ! is_email( $email ) ) {
+						return new WP_Error( 'byco_bad_email', 'That is not a full email address.' );
+					}
+					update_option( 'byco_settings', byco_sanitize_settings( array( 'notify' => $email ) + byco_settings() ) );
+					return array( 'email' => byco_enquiry_email() );
+				},
+				'meta'                => array(
+					'annotations' => array( 'readonly' => false, 'destructive' => false, 'idempotent' => true ),
+					'public'      => true,
+				),
+			)
+		);
+	}
+);
+
 add_action(
 	'admin_menu',
 	static function () {
@@ -143,7 +188,8 @@ function byco_settings_page(): void {
 	}
 	$s     = byco_settings();
 	$text  = array(
-		'email'      => 'Email enquiries go to',
+		'email'      => 'Email shown on the site',
+		'notify'     => 'Send enquiries to (private, leave empty to use the one above)',
 		'phone'      => 'Phone, as shown',
 		'phone_intl' => 'Phone with country code, digits only',
 		'instagram'  => 'Instagram link',
