@@ -8,11 +8,10 @@
 			"custom": false, "customGradient": false, "defaultGradients": false, "defaultPalette": false, "defaultDuotone": false,
 			"palette": [
 				{ "slug": "white", "name": "White", "color": "#FFFFFF" },
-				{ "slug": "ink", "name": "Ink", "color": "#16131F" },
-				{ "slug": "soft", "name": "Soft ink", "color": "#565163" },
-				{ "slug": "violet", "name": "Byco violet", "color": "#5B2BE0" },
-				{ "slug": "lilac", "name": "Lilac", "color": "#DDD2FF" },
-				{ "slug": "mist", "name": "Mist", "color": "#F3F1F9" }
+				{ "slug": "ink", "name": "Ink", "color": "#0B0B0C" },
+				{ "slug": "soft", "name": "Soft ink", "color": "#555555" },
+				{ "slug": "green", "name": "Forest green", "color": "#17573A" },
+				{ "slug": "mist", "name": "Mist", "color": "#F1F1F1" }
 			]
 		},
 		"layout": { "contentSize": "43rem", "wideSize": "91rem" },

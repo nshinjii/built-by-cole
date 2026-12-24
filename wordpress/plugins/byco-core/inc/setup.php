@@ -170,3 +170,19 @@ if ( defined( 'WP_CLI' ) && WP_CLI ) {
 		}
 	);
 }
+
+// Sites set up before the black, white and green palette: move the two starting project colours across, once.
+add_action( 'wp_loaded', 'byco_update_palette' );
+function byco_update_palette(): void {
+	if ( '2' === get_option( 'byco_palette' ) ) {
+		return;
+	}
+	update_option( 'byco_palette', '2' );
+	$swap = array( '#F2B544' => '#17573A', '#C9B4FF' => '#E9E9E9' );
+	foreach ( get_posts( array( 'post_type' => 'byco_project', 'post_status' => 'any', 'numberposts' => -1, 'fields' => 'ids' ) ) as $id ) {
+		$colour = strtoupper( (string) get_post_meta( $id, '_byco_colour', true ) );
+		if ( isset( $swap[ $colour ] ) ) {
+			update_post_meta( $id, '_byco_colour', $swap[ $colour ] );
+		}
+	}
+}

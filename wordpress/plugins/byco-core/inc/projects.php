@@ -107,7 +107,7 @@ function byco_sanitize_relation( $value ): string {
 function byco_project( int $id ): array {
 	$relation = byco_sanitize_relation( get_post_meta( $id, '_byco_relation', true ) );
 	$colour   = sanitize_hex_color( (string) get_post_meta( $id, '_byco_colour', true ) );
-	$colour   = $colour ? $colour : '#D9CCFF';
+	$colour   = $colour ? $colour : '#E9E9E9';
 	$terms    = get_the_terms( $id, 'byco_service' );
 	return array(
 		'id'       => $id,
@@ -136,7 +136,7 @@ function byco_ink_for( string $hex ): string {
 		$c    = hexdec( substr( $hex, $i * 2, 2 ) ) / 255;
 		$lum += $weight * ( $c <= 0.03928 ? $c / 12.92 : ( ( $c + 0.055 ) / 1.055 ) ** 2.4 );
 	}
-	return ( $lum + 0.05 ) / 0.058 > 1.05 / ( $lum + 0.05 ) ? '#16131F' : '#FFFFFF';
+	return ( $lum + 0.05 ) / 0.058 > 1.05 / ( $lum + 0.05 ) ? '#0B0B0C' : '#FFFFFF';
 }
 
 /** Published projects in menu order. */

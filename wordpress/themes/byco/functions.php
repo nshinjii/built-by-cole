@@ -64,23 +64,23 @@ add_action(
 	}
 );
 
-/** Gives each main page its own colour. The CSS does the rest. */
+/** Black or forest green top for each main page. The CSS does the rest. */
 add_filter(
 	'body_class',
 	static function ( array $classes ): array {
 		$tops = array(
-			'websites'     => 'lilac',
-			'prices'       => 'gold',
+			'websites'     => 'green',
+			'prices'       => 'ink',
 			'videos'       => 'ink',
-			'about'        => 'violet',
-			'contact'      => 'lilac',
-			'thumbnails'   => 'gold',
-			'porthcawl'    => 'violet',
-			'bridgend'     => 'gold',
-			'website-cost' => 'lilac',
+			'about'        => 'green',
+			'contact'      => 'ink',
+			'thumbnails'   => 'green',
+			'porthcawl'    => 'green',
+			'bridgend'     => 'ink',
+			'website-cost' => 'green',
 		);
 		if ( is_front_page() ) {
-			$classes[] = 'top-violet';
+			$classes[] = 'top-ink';
 		} elseif ( is_post_type_archive( 'byco_project' ) || is_404() ) {
 			$classes[] = 'top-ink';
 		} elseif ( is_page() ) {
