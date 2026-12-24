@@ -1,0 +1,243 @@
+# One reply per line: question | other words people use | answer | buttons
+# {starter.monthly} and similar are filled in from Settings > Byco, so prices never go out of date.
+# To change or add replies, use Chat replies in WordPress. No need to edit this file.
+
+## Hello
+Hello | hi hey hiya yo alright mate morning afternoon evening sup shwmae helo greetings | Hi! Ask me about prices, how it works, or what a site for your business could look like. | prices work
+How are you? | how you doing hows it going you ok you alright | All good, thanks. What can I help with? | prices contact
+Thank you | thanks cheers ta diolch nice one appreciated brilliant | No problem. If anything else comes up, just ask. | contact
+Goodbye | bye see you later cya laters im done thats all | See you. Your quote is a couple of lines away whenever you want it. | contact
+Okay | ok cool great sound fine alright then perfect lovely | Good stuff. Anything else you want to know? | prices contact
+Is this a real person? | robot bot ai human automatic are you real am i talking to cole automated chatbot | These replies are automatic. To get me, Cole, send a WhatsApp or call. | wa call
+Can I talk to Cole? | speak person human someone chat to talk to you directly real | Yes. WhatsApp is the easiest way to get me, or you can call. | wa call
+What can you help with? | help what can you do options menu what do i ask | Prices, plans, how long things take, what you need to send, videos, thumbnails, and what a site for your type of business would include. | prices websites videos
+That did not answer my question | wrong not helpful useless didnt help confused dont understand what | Sorry about that. Send me the question on WhatsApp and I'll answer it myself. | wa
+What is your name? | whats your name who am i speaking to | I'm Cole. Byco is short for Built by Cole. | about
+
+## About Byco
+Who are you? | who is cole who runs byco about you owner who is behind this | I'm Cole. I'm based in Porthcawl and I make websites and short videos for small businesses and creators. | about
+What does Byco mean? | byco name meaning stand for built by cole | It's short for Built by Cole. | about
+What do you do? | services offer what do you make what is this what does byco do | I design and build websites, host them and keep them up to date. I also make short videos and thumbnails. | websites videos
+Where are you based? | location where are you located address office from town | Porthcawl, in South Wales. | porthcawl
+Is it just you? | who made this site one person team staff agency company how many people solo freelancer | Just me. You message me, I build it, and I'm still the one who answers afterwards. | about
+Who will I deal with? | point of contact account manager who do i speak to | Me, from the first message to long after your site is live. | about contact
+Do you outsource? | subcontract someone else build abroad overseas who builds it | No. I build every site myself. | about
+What makes you different? | why choose you why byco better than others why should i pick you | The price is fixed before you pay, the web address is in your name, and updates are included every month. And you deal with one person. | work prices
+Are you an agency? | big company agency freelancer | No, I'm one person. You get my number instead of an account manager. | about
+Can I trust you? | legit scam safe real business genuine trustworthy reliable | Fair question. Have a click around the sites I've made, get your price in writing first, and don't pay anything until you say yes. | work sg0hann
+How long have you been doing this? | experience years started qualified how old is byco | Ask me directly and I'll tell you. My work is live, so you can also judge it for yourself. | wa work
+Are you on social media? | instagram facebook follow socials handle your | Yes, I'm @builtbycolewales on Instagram, TikTok and YouTube. | about
+Do you speak Welsh? | cymraeg welsh language bilingual siarad | Ask me about Welsh or bilingual pages on WhatsApp and I'll tell you what I can do for your site. | wa
+
+## Work
+Can I see your work? | see examples portfolio examples projects sites youve made previous show me samples case studies | Yes. Every site on the work page is live, so you can open it and look around. | work
+Who have you worked with? | clients customers who else | sg0hann, a Fortnite creator, is the client site on show. nshinji media is my own channel's site. | sg0hann nshinji
+Tell me about the sg0hann site | sgohann sg0hann fortnite creator website gaming | It's an official site for an OG Fortnite creator: videos, maps, community links and sponsors. It updates itself every hour. | sg0hann
+What is nshinji media? | nshinji media link in bio page music | It's my own gaming, music and streams channel. The site puts the videos, music and streams on one page. | nshinji
+Do you have reviews? | any reviews testimonials feedback ratings what do people say recommend google reviews trustpilot | sg0hann said: "Cole cooked. 100% worth it." You can see the site that's about. | sg0hann
+Have you worked with businesses like mine? | my industry similar business same trade sector | Tell me what you do and I'll tell you straight whether I've made one like it, and what I'd build for you. | wa work
+Can you make a site like that for me? | same as sg0hann like this one copy that style want one like | I can make something in that spirit that fits your business. Tell me which site you liked. | contact:website
+Will my site look like a template? | unique custom design template same as everyone generic | It's designed around your business: your photos, colours and what your customers look for. | work
+
+## Prices
+How much is a website? | whats the price prices cost price how much charge fee pricing quote rates expensive money website site | From £{starter.monthly} a month, plus £{starter.setup} to build it. Hosting and updates are included. Bigger sites are £{business.monthly} or £{pro.monthly} a month. | prices contact
+What plans do you have? | packages tiers options compare difference between plans | Three. Starter is one page at £{starter.monthly} a month, Business is up to 5 pages at £{business.monthly}, and Pro is up to 10 pages at £{pro.monthly}. Each has a one-off build cost. | prices
+How much is Starter? | starter plan cheapest basic one page single page small | £{starter.setup} to build, then £{starter.monthly} a month. You get one page with your services, prices, opening hours, a map and contact buttons. | quote:starter prices
+How much is Business? | business plan middle five pages 5 pages | £{business.setup} to build, then £{business.monthly} a month. Up to 5 pages, a booking or quote button, and local SEO. It's the one I suggest to most businesses. | quote:business prices
+How much is Pro? | pro plan biggest ten pages 10 pages top | £{pro.setup} to build, then £{pro.monthly} a month. Up to 10 pages, with a booking request form, a blog and monthly visitor stats. | quote:pro prices
+Which plan should I pick? | which plan best for me recommend right one help me choose what do i need | If people only need to find you and call, go Starter. If you have several services or want bookings, go Business. If you want a blog, stats and lots of pages, go Pro. | prices contact:not-sure
+What is your cheapest option? | cheap budget lowest low cost affordable least cant afford tight | Starter: £{starter.setup} to build, then £{starter.monthly} a month with hosting and updates included. | quote:starter
+Are there hidden costs? | hidden fees extra charges surprise catch anything else to pay | No. The price is agreed in writing first. The one thing on top is your web address, usually about £8 to £16 a year. | prices
+What does the setup fee cover? | setup fee build cost one off upfront why pay setup | Designing and building the site and putting it live. You pay it once. | prices
+What does the monthly price cover? | can i pay monthly monthly fee what for why monthly included upkeep subscription | Hosting, fixes, and update time each month: {starter.hours} hour on Starter, {business.hours} on Business and {pro.hours} on Pro. | prices
+Can I pay yearly? | annual yearly year upfront pay for the year | Yes, and you get 2 months free. The first year including the build is £{starter.yearly}, £{business.yearly} or £{pro.yearly}. | prices
+How much is it after the first year? | second year renew renewal next year after a year | If you pay yearly it's £{starter.renew}, £{business.renew} or £{pro.renew} a year after the first. Monthly stays at the monthly price. | prices
+Can I pay once and own it? | one off payment no monthly pay outright buy it no subscription | The plans are built around monthly care. If you'd rather not have that, tell me what you need and I'll tell you what's possible. | wa prices
+Can I pay in instalments? | installments split payments finance spread pay later stages klarna deposit | Custom sites are paid in stages as the work gets done. For the other plans, ask me and I'll see what works. | wa
+When do I pay? | when is payment due pay first before after upfront invoice | Nothing until you've said yes to a fixed price. Then the build cost, then the monthly price once your site is live. | prices terms
+How do I pay? | do you take card payment method bank transfer card cash paypal apple pay direct debit | I'll send the payment details with your invoice, once you've agreed the price. Ask me if you need to pay a certain way. | wa
+Do you charge VAT? | vat tax registered receipt invoice for accounts | Ask me before you order and I'll confirm how your invoice will look. | wa
+Is the quote free? | free quote cost to ask estimate obligation commit no strings | Yes, it's free and there's no obligation. You'll have a fixed price within 24 hours. | contact
+Can you do it cheaper? | discount deal haggle negotiate too expensive lower price mates rates student charity | Tell me your budget and I'll tell you honestly what fits it. | wa quote:starter
+Why should I pay when I can do it myself? | diy wix squarespace godaddy free builder myself canva | You can, if you have the time and an eye for it. People come to me because they'd rather it was done, looked after, and off their list. | cost
+How do your prices compare? | compare market average what do websites cost usually others charge | I wrote a page on what websites really cost, including doing it yourself and using an agency. | cost
+Is there an offer on? | offer deal promotion sale launch free months discount code voucher | {offer} | prices contact
+How does the launch offer work? | free 3 months first three months how offer works terms | You pay the build cost as normal. Your first 3 months of hosting and updates are free, so monthly payments start in month 4. Pay yearly and you get 15 months for the price of 12. | prices terms
+Do prices include hosting? | hosting included price extra host | Yes, on every plan. | prices
+Do you do refunds? | refund money back cancel order change my mind guarantee | If you cancel before I start, you get a full refund. Once work has started, the deposit covers time already spent. Your legal rights as a consumer aren't affected. | terms
+
+## Extras
+What extras can I add? | add ons addons extras optional upgrades | Things like an extra page, a logo, writing your text, or setting up your Google Business profile. They're all priced on the prices page. | prices
+How much is an extra page? | additional page more pages add a page | £20 a page. | prices
+Can you make me a logo? | logo design branding brand need a logo | Yes, a simple logo is £75. | contact:website prices
+Can you write the text? | copywriting words content write write it for me wording | Yes, it's £24 a page. You tell me the facts and I'll write it. | prices contact:website
+Can you set up Google Business? | google business profile google maps listing gmb my business | Yes, for £35. Help with it is also included in the Pro plan. | prices
+How much is an extra round of changes? | extra revision more revisions additional changes | £16 a round, on top of the ones your plan includes. | prices
+I need it fast. Do you do rush jobs? | urgent friday monday by the weekend need it by urgent rush quick asap express priority tomorrow deadline hurry | Yes. Rush delivery adds 30% to the build cost. Tell me your deadline first so I can say if it's doable. | wa prices
+What is Priority Care? | priority care faster replies more hours support upgrade | It's £12 a month on top of any plan. You get faster replies and double the update hours. | quote:care
+Can you take photos for me? | photography photographer photos pictures shoot take images | Send what you've got first, phone photos are often fine. If you need more, ask me and we'll work out the best way. | wa
+Can I use stock photos? | stock images no photos dont have any pictures | Real photos of your work or shop nearly always do better. If you don't have enough, tell me and we'll find a way round it. | wa
+
+## How it works
+How does it work? | process steps how do we start what happens | You tell me about your business, I send a fixed price within 24 hours, then I build it and you check it before it goes live. | contact websites
+How do I get started? | start begin sign up order next step i want one lets go ready book you | Fill in the short form or send me a WhatsApp. A couple of lines about your business is enough. | contact wa
+How long does a website take? | how long will it take when would it be ready how long how fast time turnaround when ready days weeks delivery live | About {starter.days} days for one page, {business.days} for up to 5 pages, and {pro.days} for up to 10. The clock starts once I have everything from you. | prices
+How fast do you reply? | response time reply when will i hear back answer quick | Within 24 hours. | contact
+What do I need to give you? | what do you need from me send provide information materials | Your logo if you have one, a few photos, your services and prices, and your opening hours. | contact
+I don't have a logo or photos | no logo no photos no content nothing ready start from scratch | That's fine. I can make a simple logo for £75 and write your text for £24 a page. Phone photos of your work are a good start. | prices contact
+Do I need to know about tech? | technical not technical dont understand computers complicated jargon old school | No. You tell me about your business and I handle the rest, in plain English. | contact
+Do we need to meet? | meeting meet in person come to see face to face visit zoom video call | Most of it works over WhatsApp, a call or email. If you'd rather meet, ask me and we'll see what we can do. | wa
+Can I see it before it goes live? | preview check approve look at first before launch | Yes, always. Nothing goes live until you've checked it. | websites
+What if I don't like it? | dont like design unhappy not happy hate change it | Tell me and I'll change it. Starter includes {starter.rev} rounds of changes, Business {business.rev} and Pro {pro.rev}. | prices
+How many changes can I have? | revisions amendments edits rounds number of changes | {starter.rev} rounds on Starter, {business.rev} on Business and {pro.rev} on Pro before launch. After that you have monthly update time. | prices
+What counts as a change? | revision mean counts as extra work new page scope | Changes to the design we agreed. New pages, new features or a completely new idea are quoted separately. | terms
+Can I choose the colours? | colours colors style pick fonts own design look my brand | Yes. Send me your colours, or a couple of sites you like, and I'll work from there. | contact
+Can I send you websites I like? | inspiration ideas examples i like reference similar to | Please do. It helps a lot. Put the links in the form. | contact
+What if I'm late sending things? | late delay havent got everything not ready slow | No drama. The delivery time starts when I have what I need, so it just moves back. | terms
+Is there a contract? | contract sign agreement paperwork terms and conditions legal | The terms are on the site in plain English, and your quote sets out what you're getting. | terms
+What happens after it goes live? | after launch once live then what ongoing afterwards | I host it, fix anything that breaks, and make your changes each month. | websites
+Can I start next month? | later future not yet when can you start availability busy waiting list | Tell me when you need it and I'll tell you honestly if I can fit it. | wa
+
+## Hosting, updates and care
+What is hosting? | hosting explain server mean what does hosting do | It's what keeps your site online so people can open it. It's included in every plan. | websites
+How do I get changes made? | update my site change something edit prices hours how to request | Message me with what's changed and I'll do it. New prices, photos and opening hours are all covered by your monthly time. | websites
+How many updates do I get? | update hours per month how many changes monthly included | {starter.hours} hour a month on Starter, {business.hours} on Business and {pro.hours} on Pro. Priority Care doubles it. | prices
+Do unused hours roll over? | roll over unused carry over save hours | No, they start fresh each month. | terms
+What if my site breaks? | broken down offline not working error fix problem crash | Message me and I'll fix it. That's what the monthly price is for. | wa
+Can I edit the site myself? | edit it myself login cms wordpress admin access change own content | Tell me what you'd want to change yourself and I'll tell you the best way to set it up. Otherwise just message me and I'll do it. | wa
+Can you look after a site someone else built? | maintain existing care plan only support my current site other developer | Send me the address and I'll tell you if I can take it on. Sometimes moving it over, from £48, is the better option. | wa contact:redesign
+Is my site backed up? | backup backups lose lost copy saved | Ask me and I'll explain how your site would be kept safe. | wa
+Will my site be secure? | security secure hacked https ssl padlock safe | I keep sites simple, which leaves less to go wrong, and fixes are part of your plan. Ask me if you have something specific in mind. | wa
+What is the minimum term? | minimum contract length tied in commitment how long 12 months locked in | 12 months on monthly plans. After that it's month to month. | terms prices
+How do I cancel? | cancel stop leave end subscription quit finish | After the first 12 months you can stop whenever you like. Leaving earlier means paying the rest of the 12 months. | terms
+Can I take my site with me if I leave? | take files leave move away own transfer keep website export | Yes. Your web address is already yours, and the site files are a one-off £79. | terms prices
+Can I change plan later? | upgrade downgrade switch plan add more pages later grow | Yes, tell me what you need and I'll price the change. An extra page on its own is £20. | wa prices
+What if I stop paying? | miss payment stop paying what happens dont pay cancel hosting | The site's hosting is part of the plan, so it would come offline. Your web address stays yours. Talk to me first if money's tight. | wa terms
+
+## Domains and email
+Do I need a domain? | domain web address url .com .co.uk need a name buy | You'll want one, like yourbusiness.co.uk. I'll set it up for you, in your name. | websites
+How much is a domain? | domain cost price web address yearly | Usually about £8 to £16 a year. | cost
+Who owns the domain? | do i own my domain own domain my name whose is it ownership | You do. It's in your name from day one. | prices
+I already have a domain | already own domain got a web address existing godaddy namecheap use my domain | Good, we'll use it. I'll tell you what needs changing, and it stays in your name. | contact
+What domain should I pick? | domain name ideas choose which .wales .cymru .co.uk or .com | Short, easy to say out loud, and close to your business name. Send me a few ideas and I'll tell you which I'd go for. | wa
+Can I get a business email? | email address info@ professional email mailbox hello@ | Ask me about this one. It depends on your domain and what you use now. | wa
+Will my email stop working if I move? | existing email lose email moving domain change | It shouldn't, as long as the email settings are kept. Tell me what you use and I'll check before anything moves. | wa
+
+## Features
+Will it work on phones? | mobile phone friendly responsive tablet iphone android | Yes. I design for phones first, because that's where most people will look you up. | work
+Can people book online? | booking bookings appointments calendar schedule reserve system | Business has a booking or quote button, and Pro has a booking request form that goes straight to your email. If you already use a booking app, I can link to it. | prices
+Can I sell things online? | shop ecommerce online store sell products checkout cart shopify | Tell me what you sell and how many products you have. A shop is a bigger job, so I'll price it for you. | contact:custom
+Can I take payments on the site? | payments stripe paypal card deposits take money | It's possible, but it changes the price. Tell me what you'd be taking payment for. | contact:custom
+Can I have a contact form? | form enquiry form quote form messages | Yes. Business has a quote button and Pro has a booking request form. Every site has call, WhatsApp and email buttons. | prices
+Can you add a WhatsApp button? | whatsapp button chat link tap to message | Yes, it's on every plan along with call and email buttons. | prices
+Can you add a chat like this? | live chat chatbot this chat widget on my site | Yes, ask me about it. I built this one, and I can price one for your site. | wa
+Can you add a map? | google map directions location find us | Yes, opening hours and a Google Map are part of every plan. | prices
+Can I have a gallery? | gallery photos pictures show my work before after | Yes. A gallery or reviews page comes with Business and Pro. | prices
+Can I show my reviews? | show reviews testimonials on my site google reviews display | Yes, on Business and Pro. Only real ones, though. | prices
+Can I have a blog? | blog news articles posts write updates | Yes, a blog or news section comes with Pro. | quote:pro
+Can I see how many visitors I get? | analytics stats traffic visitors how many people numbers | Yes, Pro includes monthly visitor stats. | quote:pro
+Can I add videos to my site? | embed video youtube on my website clip | Yes. I can also make you a short one for £30 with any website plan. | videos
+Can you link my Instagram or Facebook? | social links instagram feed facebook connect | Yes, I'll link your accounts so people can find you there too. | websites
+Can you show a menu? | menu food drinks price list pdf | Yes, and as a proper page people can read on a phone, not a PDF they have to pinch at. | contact:website
+Can I have a members area? | login members portal accounts password area customers sign in | That's a custom job. Tell me what members would do there and I'll price it. | contact:custom
+Can you build an app? | app mobile app ios android application software | I make websites and videos. A good mobile site covers most of what people want an app for, so tell me the idea and I'll be honest about it. | wa
+Can the site update itself? | automatic update auto refresh live data feed | Sometimes, yes. The sg0hann site picks up new videos and stats every hour. | sg0hann
+Can I have more than ten pages? | more than 10 pages big website large lots of pages custom | Yes, that's a custom site. They start at £1,200 and are paid in stages. | contact:custom
+How much is a custom site? | custom bespoke big project own design complex | From £1,200, paid in stages as the work is done. | contact:custom
+Do I need more than one page? | one page enough how many pages do i need single or multi | If you do one main thing locally, one page is often plenty. If you have several services people search for separately, go for more. | prices
+Will it be accessible? | accessibility disabled screen reader readable large text | I aim for clear text, good contrast and pages that work with a keyboard. Tell me if your customers have particular needs. | wa
+Can you do a landing page? | landing page campaign ads single page event page | Yes, that's what a one-page Starter site is good at. | quote:starter
+Can you make a link in bio page? | linktree link in bio one link instagram bio | Yes. One page with your links and contact details. My own channel's site is one page too. | nshinji quote:starter
+
+## Google
+Will I show up on Google? | google search found seo ranking rank appear find me | Every site is set up so Google can read it, and Business and Pro add local SEO. Nobody can honestly promise you the top spot. | prices
+What is local SEO? | local seo explain meaning nearby search near me | It means setting your pages up so people searching nearby, like "barber in Bridgend", are more likely to find you. | prices
+Can you get me to number one? | number one top of google first page guarantee rank 1 | Nobody can promise that, and I'd be wary of anyone who does. I can give you a site that's set up properly. | cost
+How long until Google finds me? | how long google show up index appear weeks | It varies. New sites often take a few days to a few weeks to appear, and longer to climb. | contact
+Do you run Google Ads? | ads adwords google ads facebook ads ppc advertising paid | No, I don't run ads. I make the site and videos you'd send people to. | websites videos
+Do I need a website if I have Facebook? | facebook page enough instagram only why website need one | Not everyone uses Facebook, and it's hard to find prices and hours on there. A site gives people one clear place to check you and get in touch. | cost
+Do I need a website at all? | is it worth it worth having point of website benefit why | If people look you up before they call, yes. If all your work comes from regulars and you're full, maybe not yet. | cost contact:not-sure
+
+## Redesigns
+Can you redo my website? | hate my current website redesign rebuild old website update refresh new version existing improve better | Yes. Send me the address and tell me what bugs you about it. I'll rebuild it on one of the plans. | contact:redesign
+How much is a redesign? | redesign cost rebuild price redo how much | You pay for the plan that fits, and moving an existing site over starts from £48. I'll give you one fixed price. | contact:redesign prices
+Can you move my website? | move transfer migrate switch from wix host change provider | Yes, from £48. | contact:redesign
+My website is slow | slow loading speed takes ages fast performance | That usually costs you visitors, because people don't wait. Send me the link and I'll take a look. | contact:redesign
+I've lost touch with my web designer | old developer disappeared cant contact ghosted designer gone access | It happens a lot. Find out who the web address is registered with, then message me and we'll work out what you can get back. | wa
+Will I lose my Google ranking if I redesign? | lose ranking seo old links redirect | There's always some movement, but I can point your old addresses at the new pages so people and Google still get there. | contact:redesign
+Can you check my website? | audit review look at my site feedback opinion | Send me the link and I'll tell you what I'd change. | wa contact:redesign
+
+## Videos
+Do you make videos? | do you do tiktoks video videos short form reels shorts tiktok clips content | Yes, vertical videos up to a minute long for TikTok, Reels and Shorts. | videos
+How much is a video? | video cost price reel tiktok how much per video | £40 for one, or £140 a month for 4. | videos quote:one-video
+What is the monthly video pack? | 4 videos a month pack monthly videos subscription four | 4 videos a month for £140, so you have one to post each week. | quote:video-pack
+Can I get a video with my website? | launch video website and video both together bundle | Yes. A 60-second launch video is £30 with any website plan, instead of £40. | quote:launch-video
+How long are the videos? | video length seconds minute duration | Up to a minute. | videos
+What kind of videos do you make? | types video ideas what sort showcase event | Website walkthroughs, videos about your business, and event highlights. | videos
+Can I see your videos? | video examples samples showreel | I post them on Instagram, TikTok and YouTube as @builtbycolewales. | about videos
+Do you film it? | filming come and film shoot footage camera location | Tell me what you want to show and where. I'll tell you if it's best that I film or you send me clips. | wa
+Can I send my own footage? | own clips footage edit my video editing editor | Ask me about this. Send a couple of clips on WhatsApp and tell me what you want them to do. | wa
+Will you post the videos for me? | post manage social media run my accounts schedule management | No, I don't run accounts. You get the finished video ready to post. | videos
+Who owns the video? | own video rights use anywhere licence | You can post it on your own accounts or use it however you like. | videos
+Will my video go viral? | viral views guarantee followers how many views | I can't promise that, and nobody can. I start with the most interesting bit so people don't scroll straight past. | videos
+Can you film my event? | event wedding gig match launch party highlights | Event highlights are something I do. Send me the date and place first so I can check. | wa videos
+Do you make long videos? | youtube video long form documentary horizontal longer | I do short vertical videos up to a minute. If you need something longer, ask me and I'll be honest about it. | wa
+Can you edit in captions? | captions subtitles text on screen music sound | Tell me how you want it to feel, captions and music included, and I'll put it in your quote. | wa quote:one-video
+
+## Thumbnails
+Do you make thumbnails? | thumbnail thumbnails youtube cover custom thumb | Yes, for YouTube, Shorts, TikTok and Instagram. | thumbnails
+How much is a thumbnail? | youtube thumbnail price thumbnail price cost each pack | £12 for one, £31 for 3, or £92 for 10. A cover for a Short, TikTok or Reel is £6. | thumbnails
+How long does a thumbnail take? | thumbnail time fast ready hours | 48 hours for one, 24 hours for a cover, and 4 days for a pack of 3. Within 24 hours is 50% on top. | thumbnails
+What do you need for a thumbnail? | thumbnail send need title screenshot | The video title or topic, any photos or screenshots, and a link to thumbnails you like. | quote:thumbnails
+Can you match my channel style? | match style channel consistent same look thumbnails brand | Yes. Send me a few past thumbnails and I'll keep it consistent. | quote:thumbnails
+Who owns the thumbnail? | own thumbnail rights | You do, once it's paid for. | terms
+Can I get two versions of a thumbnail? | a/b test two versions second thumbnail compare | Yes, a second version to test is £8. | thumbnails
+What size are the thumbnails? | thumbnail size dimensions 1280 720 1080 resolution | 1280 × 720 for YouTube, 1080 × 1920 for Shorts and TikTok, and 1080 × 1350 for Instagram. | thumbnails
+How many changes do I get on a thumbnail? | thumbnail revisions changes edits | 2 on a single thumbnail and 1 on a cover. Extra ones are £4. | thumbnails
+
+## Where
+Do you only work in Porthcawl? | porthcawl area cover where do you work local | No. I work with businesses all over South Wales, and creators anywhere in the UK. | porthcawl bridgend
+Do you cover Bridgend? | bridgend pencoed maesteg pyle kenfig hill cornelly brackla | Yes, all of Bridgend county: the town, Pencoed, Maesteg, Pyle and Kenfig Hill too. | bridgend
+Do you cover Cardiff? | cardiff barry penarth vale glamorgan cowbridge llantwit | Yes. I'm in Porthcawl, so it's all South Wales to me. | contact
+Do you cover Swansea? | swansea neath port talbot gower mumbles llanelli | Yes. I'm just along the coast in Porthcawl. | contact
+Do you cover the Valleys? | valleys rhondda merthyr caerphilly pontypridd aberdare tonypandy | Yes, anywhere in South Wales. | contact
+Do you cover Newport? | newport cwmbran monmouth chepstow gwent torfaen | Yes, anywhere in South Wales. | contact
+Do you work outside Wales? | england scotland uk outside wales remote anywhere london abroad international | I mostly work with South Wales businesses, and with creators anywhere in the UK. If you're further away, ask me. | wa
+
+## Kinds of business
+I'm a plumber or electrician | plumber electrician heating gas engineer sparky boiler | One page usually does it: what you fix, the areas you cover, any registrations you hold, and a big call button. Look at Starter. | quote:starter
+I'm a builder | builder roofer plasterer construction joiner carpenter bricklayer tiler extension | Lead with photos of finished jobs, then your areas and a quote button. Business gives you room for a gallery. | quote:business
+I'm a cleaner | cleaner cleaning domestic window oven carpet | What you clean, where you go, roughly what it costs, and a WhatsApp button. Starter covers that. | quote:starter
+I'm a gardener | gardener landscaper landscaping tree surgeon fencing garden | Before and after photos do the selling. Add your areas and a quick way to ask for a price. | quote:starter quote:business
+I'm a painter or decorator | painter decorator painting decorating wallpaper | Photos of finished rooms, the areas you cover and a quote button. Starter is a good place to start. | quote:starter
+I have a barber shop | cut hair barber barbers barbershop fades haircut | Prices, opening hours, photos of cuts and a booking link. That fits on one page. | quote:starter
+I have a salon | cut hair do nails salon hairdresser hair beauty nails lashes brows aesthetics beautician | A clear price list, photos of your work and a booking button. Business gives each treatment room to breathe. | quote:business
+I have a café | cafe coffee shop tearoom bakery cake cakes baker | Menu, opening hours, a map and a few good photos. People checking on their phone want those four things fast. | quote:business
+I have a restaurant or takeaway | restaurant takeaway pub bar food chippy pizza street food catering | A menu people can read on a phone, opening hours, a map and a button to call or book. | quote:business
+I have a B&B or holiday let | b&b bnb guest house hotel holiday let airbnb caravan accommodation rental | Photos of the rooms, what's nearby, prices, and a way to ask about dates. | quote:business
+I run a gym or I'm a coach | gym coach personal trainer pt fitness yoga pilates classes bootcamp | Your classes or sessions, prices, who it's for, and one easy way to try the first one. | quote:business
+I run a surf school | surf school lessons watersports paddleboard sup beach activity | Lesson types, prices, what to bring, and a booking request. Plenty of people will find you on their phone the same day. | quote:business
+I'm a tutor | tutor tutoring teacher lessons music driving instructor school maths | What you teach, who for, your prices, and how to ask about a slot. Starter does that well. | quote:starter
+I'm a photographer | photographer photography weddings portraits | Big photos first, then your packages and a way to check a date. Business has the gallery page. | quote:business
+I'm a creator or streamer | creator streamer youtuber gamer influencer twitch kick musician artist band dj | One home for your videos, socials, sponsors and links. That's what I built for sg0hann. | sg0hann quote:website
+I have a shop | shop retail store boutique florist flowers gift butcher | Opening hours, what you stock, a map and photos. If you want to sell online too, tell me and I'll price it. | quote:business
+I run a garage | garage mechanic mot car valeting detailing tyres vehicle mobile mechanic | What you do, your prices where you can show them, opening hours and a call button. | quote:starter quote:business
+I have a dog grooming or pet business | dog groomer grooming walker kennels pet vet cattery | Services by size of dog, prices, photos and a booking link. | quote:starter quote:business
+I'm an accountant or consultant | accountant solicitor consultant bookkeeper finance professional services adviser | Who you help, what you do for them, and an easy way to book a first call. Separate pages for each service work well. | quote:business
+I run a charity or club | charity club community group church sports team non profit | What you do, when you meet, how to join or give, and who to contact. Tell me your budget and I'll be straight with you. | wa quote:starter
+I'm a childminder or nursery | childminder nursery childcare preschool babysitter | Hours, ages, fees, and what a day looks like. Any registration details you have should be easy to find. | quote:starter quote:business
+I'm just starting out | new business startup start up starting just started side hustle | Then keep it small. One page with what you do, what it costs and how to reach you is enough to start, and we can add to it later. | quote:starter
+My type of business isn't listed | other business something else different type | Tell me what you do and I'll tell you what I'd put on the site. | wa contact:website
+
+## Contact and privacy
+What's your number? | phone number call ring telephone mobile | It's {phone}. | call wa
+What's your email? | email address mail contact email | It's {email}. | contact
+What are your opening hours? | open hours available weekend sunday evening closed time | I reply within 24 hours. WhatsApp me whenever suits you. | wa
+How do I send you photos or files? | send files upload attach pictures documents | WhatsApp or email is easiest. | wa
+What happens to my details? | do you store my data privacy data gdpr personal information share sell details | If you use the form, it's emailed to me and kept privately on the site for up to 12 months. I never sell it. This chat doesn't save what you type. | privacy
+Does this chat save what I type? | chat history recorded store saved log private | No. It works in your browser and nothing you type here is sent to me. If you want me to see it, use WhatsApp or the form. | wa contact
+Where are your terms? | terms conditions small print legal policy | They're here, in plain English. | terms
+Are you hiring? | job jobs work for you hiring vacancy apprentice placement career | It's just me at the moment. | about
+Can I sell you something? | sales pitch partnership collaborate marketing agency guest post backlinks seo services | Email me, and keep it short. | contact
+I have a complaint | complaint complain unhappy problem issue bad service | I want to know about it. Message or call me and I'll sort it with you directly. | wa call
+Can I recommend you to someone? | refer referral recommend friend commission | Please do. Send them here or give them my number. | contact
