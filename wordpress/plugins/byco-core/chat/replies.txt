@@ -33,7 +33,7 @@ Do you speak Welsh? | cymraeg welsh language bilingual siarad | Ask me about Wel
 Can I see your work? | see examples portfolio examples projects sites youve made previous show me samples case studies | Yes. Every site on the work page is live, so you can open it and look around. | work
 Who have you worked with? | clients customers who else | sg0hann, a Fortnite creator, is the client site on show. nshinji media is my own channel's site. | sg0hann nshinji
 Tell me about the sg0hann site | sgohann sg0hann fortnite creator website gaming | It's an official site for an OG Fortnite creator: videos, maps, community links and sponsors. It updates itself every hour. | sg0hann
-What is nshinji media? | nshinji media link in bio page brick | It's my own gaming, music and streams channel. The site puts everything behind one link. | nshinji
+What is nshinji media? | nshinji media link in bio page music | It's my own gaming, music and streams channel. The site puts the videos, music and streams on one page. | nshinji
 Do you have reviews? | any reviews testimonials feedback ratings what do people say recommend google reviews trustpilot | sg0hann said: "Cole cooked. 100% worth it." You can see the site that's about. | sg0hann
 Have you worked with businesses like mine? | my industry similar business same trade sector | Tell me what you do and I'll tell you straight whether I've made one like it, and what I'd build for you. | wa work
 Can you make a site like that for me? | same as sg0hann like this one copy that style want one like | I can make something in that spirit that fits your business. Tell me which site you liked. | contact:website
@@ -147,7 +147,7 @@ How much is a custom site? | custom bespoke big project own design complex | Fro
 Do I need more than one page? | one page enough how many pages do i need single or multi | If you do one main thing locally, one page is often plenty. If you have several services people search for separately, go for more. | prices
 Will it be accessible? | accessibility disabled screen reader readable large text | I aim for clear text, good contrast and pages that work with a keyboard. Tell me if your customers have particular needs. | wa
 Can you do a landing page? | landing page campaign ads single page event page | Yes, that's what a one-page Starter site is good at. | quote:starter
-Can you make a link in bio page? | linktree link in bio one link instagram bio | Yes. Have a look at the one I made for my own channel. | nshinji quote:starter
+Can you make a link in bio page? | linktree link in bio one link instagram bio | Yes. One page with your links and contact details. My own channel's site is one page too. | nshinji quote:starter
 
 ## Google
 Will I show up on Google? | google search found seo ranking rank appear find me | Every site is set up so Google can read it, and Business and Pro add local SEO. Nobody can honestly promise you the top spot. | prices

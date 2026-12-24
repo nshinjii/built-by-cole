@@ -40,7 +40,9 @@ add_action(
 add_action(
 	'wp_head',
 	static function () {
-		echo '<link rel="preload" href="' . esc_url( get_theme_file_uri( 'assets/fonts/archivo-latin.woff2' ) ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
+		foreach ( array( 'archivo', 'rubik' ) as $font ) {
+			echo '<link rel="preload" href="' . esc_url( get_theme_file_uri( "assets/fonts/$font-latin.woff2" ) ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
+		}
 		echo '<meta name="theme-color" content="#ffffff">' . "\n";
 		if ( ! has_site_icon() ) {
 			echo '<link rel="icon" href="' . esc_url( get_theme_file_uri( 'assets/img/favicon.svg' ) ) . '" type="image/svg+xml">' . "\n";
@@ -64,7 +66,7 @@ add_action(
 	}
 );
 
-/** Black or forest green top for each main page. The CSS does the rest. */
+/** Black or forest green panel at the top of each main page. The CSS does the rest. */
 add_filter(
 	'body_class',
 	static function ( array $classes ): array {
@@ -79,9 +81,7 @@ add_filter(
 			'bridgend'     => 'ink',
 			'website-cost' => 'green',
 		);
-		if ( is_front_page() ) {
-			$classes[] = 'top-ink';
-		} elseif ( is_post_type_archive( 'byco_project' ) || is_404() ) {
+		if ( is_post_type_archive( 'byco_project' ) || is_404() ) {
 			$classes[] = 'top-ink';
 		} elseif ( is_page() ) {
 			$slug = get_post_field( 'post_name', get_queried_object_id() );

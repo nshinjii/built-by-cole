@@ -129,7 +129,7 @@ function byco_check_enquiry( array $v ): array {
 	if ( ! array_key_exists( $v['need'], byco_needs() ) ) {
 		$errors['need'] = 'Choose what you need. "Not sure yet" is fine.';
 	}
-	if ( mb_strlen( $v['message'] ) < 10 ) {
+	if ( mb_strlen( $v['message'] ) < 3 ) {
 		$errors['message'] = 'Tell me a little about your business. A sentence is enough.';
 	} elseif ( mb_strlen( $v['message'] ) > 3000 ) {
 		$errors['message'] = 'That message is too long. Keep it under 3,000 characters.';

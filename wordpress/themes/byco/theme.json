@@ -9,12 +9,12 @@
 			"palette": [
 				{ "slug": "white", "name": "White", "color": "#FFFFFF" },
 				{ "slug": "ink", "name": "Ink", "color": "#0B0B0C" },
-				{ "slug": "soft", "name": "Soft ink", "color": "#555555" },
+				{ "slug": "soft", "name": "Soft ink", "color": "#4D4D4D" },
 				{ "slug": "green", "name": "Forest green", "color": "#17573A" },
 				{ "slug": "mist", "name": "Mist", "color": "#F1F1F1" }
 			]
 		},
-		"layout": { "contentSize": "43rem", "wideSize": "91rem" },
+		"layout": { "contentSize": "43rem", "wideSize": "72rem" },
 		"spacing": { "units": [ "rem", "vw", "%" ], "defaultSpacingSizes": false, "spacingSizes": [
 			{ "slug": "20", "name": "Small", "size": "1rem" },
 			{ "slug": "40", "name": "Medium", "size": "2.25rem" },
@@ -26,26 +26,29 @@
 			"fontFamilies": [ {
 				"slug": "archivo", "name": "Archivo", "fontFamily": "Archivo, \"Helvetica Neue\", Arial, sans-serif",
 				"fontFace": [ { "fontFamily": "Archivo", "fontWeight": "100 900", "fontStretch": "62% 125%", "fontStyle": "normal", "fontDisplay": "swap", "src": [ "file:./assets/fonts/archivo-latin.woff2" ] } ]
+			}, {
+				"slug": "rubik", "name": "Rubik", "fontFamily": "Rubik, Archivo, Arial, sans-serif",
+				"fontFace": [ { "fontFamily": "Rubik", "fontWeight": "300 900", "fontStyle": "normal", "fontDisplay": "swap", "src": [ "file:./assets/fonts/rubik-latin.woff2" ] } ]
 			} ],
 			"fontSizes": [
 				{ "slug": "small", "name": "Small", "size": "0.95rem", "fluid": false },
 				{ "slug": "base", "name": "Body", "size": "1.125rem", "fluid": false },
-				{ "slug": "large", "name": "Lead", "size": "1.5rem", "fluid": { "min": "1.25rem", "max": "1.5rem" } },
-				{ "slug": "title", "name": "Section title", "size": "3.5rem", "fluid": { "min": "2.125rem", "max": "3.5rem" } },
-				{ "slug": "display", "name": "Page title", "size": "6rem", "fluid": { "min": "2.75rem", "max": "6rem" } }
+				{ "slug": "large", "name": "Lead", "size": "1.3rem", "fluid": { "min": "1.15rem", "max": "1.3rem" } },
+				{ "slug": "title", "name": "Section title", "size": "3rem", "fluid": { "min": "1.95rem", "max": "3rem" } },
+				{ "slug": "display", "name": "Page title", "size": "4.75rem", "fluid": { "min": "2.5rem", "max": "4.75rem" } }
 			]
 		}
 	},
 	"styles": {
 		"color": { "background": "var(--wp--preset--color--white)", "text": "var(--wp--preset--color--ink)" },
-		"spacing": { "blockGap": "1.25rem", "padding": { "left": "clamp(1.25rem, 4.5vw, 4.5rem)", "right": "clamp(1.25rem, 4.5vw, 4.5rem)" } },
+		"spacing": { "blockGap": "1.25rem", "padding": { "left": "clamp(1.5rem, 4.5vw, 4.5rem)", "right": "clamp(1.5rem, 4.5vw, 4.5rem)" } },
 		"typography": { "fontFamily": "var(--wp--preset--font-family--archivo)", "fontSize": "var(--wp--preset--font-size--base)", "lineHeight": "1.6" },
 		"elements": {
 			"link": { "color": { "text": "inherit" } },
 			"h1": { "typography": { "fontSize": "var(--wp--preset--font-size--display)" } },
 			"h2": { "typography": { "fontSize": "var(--wp--preset--font-size--title)" } },
 			"h3": { "typography": { "fontSize": "1.5rem" } },
-			"heading": { "typography": { "fontWeight": "760", "lineHeight": "1.02", "letterSpacing": "-0.03em" } }
+			"heading": { "typography": { "fontFamily": "var(--wp--preset--font-family--rubik)", "fontWeight": "700", "lineHeight": "1.08", "letterSpacing": "-0.025em" } }
 		}
 	},
 	"templateParts": [

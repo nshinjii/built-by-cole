@@ -6,7 +6,7 @@
  * Description: Ends a page with the quote form and contact links.
  */
 ?>
-<!-- wp:group {"align":"full","className":"ask","backgroundColor":"green","textColor":"white","layout":{"type":"constrained","contentSize":"91rem"}} -->
+<!-- wp:group {"align":"full","className":"ask","backgroundColor":"green","textColor":"white","layout":{"type":"constrained","contentSize":"72rem"}} -->
 <div class="wp-block-group alignfull ask has-white-color has-green-background-color has-text-color has-background"><!-- wp:group {"className":"ask__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group ask__grid"><!-- wp:group {"className":"ask__text","layout":{"type":"default"}} -->
 <div class="wp-block-group ask__text"><!-- wp:heading -->
