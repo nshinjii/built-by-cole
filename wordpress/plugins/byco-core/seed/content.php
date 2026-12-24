@@ -22,13 +22,12 @@ function byco_group( string $class, string $inner, array $more = array() ): stri
 	$attr  = array( 'className' => $class ) + $more + array( 'layout' => array( 'type' => 'default' ) );
 	$align = isset( $more['align'] ) ? ' align' . $more['align'] : '';
 	$tag   = $more['tagName'] ?? 'div';
-	$color = isset( $more['textColor'] ) ? " has-{$more['textColor']}-color has-text-color" : '';
 	$id    = isset( $more['anchor'] ) ? ' id="' . $more['anchor'] . '"' : '';
 	unset( $attr['anchor'] ); // The editor reads the anchor from the id attribute.
-	return '<!-- wp:group ' . wp_json_encode( $attr ) . " -->\n<$tag$id class=\"wp-block-group$align $class$color\">" . trim( $inner ) . "</$tag>\n<!-- /wp:group -->\n\n";
+	return '<!-- wp:group ' . wp_json_encode( $attr ) . " -->\n<$tag$id class=\"wp-block-group$align $class\">" . trim( $inner ) . "</$tag>\n<!-- /wp:group -->\n\n";
 }
-function byco_section( string $class, string $inner, array $more = array() ): string {
-	return byco_group( $class, $inner, $more + array( 'tagName' => 'section', 'align' => 'full', 'layout' => array( 'type' => 'constrained', 'contentSize' => '72rem' ) ) );
+function byco_section( string $class, string $inner ): string {
+	return byco_group( $class, $inner, array( 'tagName' => 'section', 'align' => 'full', 'layout' => array( 'type' => 'constrained', 'contentSize' => '91rem' ) ) );
 }
 function byco_ul( array $items ): string {
 	$out = "<!-- wp:list {\"className\":\"tick-list\"} -->\n<ul class=\"wp-block-list tick-list\">";
@@ -176,23 +175,19 @@ function byco_case_nshinji( array $img ): string {
 }
 
 function byco_seed_pages(): array {
-	$home  = byco_group(
+	$home  = byco_section(
 		'hero',
-		byco_group(
-			'hero__grid',
-			byco_group(
-				'hero__say',
-				"<!-- wp:byco/cut-heading {\"line1\":\"Your website,\",\"line2\":\"sorted.\"} /-->\n\n"
-				. byco_p( 'I design and build websites for small businesses in Porthcawl and across South Wales, then host them and keep them up to date for you.', 'hero__lead' )
-				. byco_group( 'hero__me', byco_p( '<strong>I\'m Cole.</strong> You message me, I build it, and I\'m still the one who answers when your opening hours change.' ) )
-				. "<!-- wp:byco/offer /-->\n\n"
+		"<!-- wp:byco/cut-heading {\"line1\":\"Your website,\",\"line2\":\"sorted.\"} /-->\n\n"
+		. byco_group(
+			'hero__row',
+			byco_p( 'I\'m Cole. I design and build websites for small businesses in Porthcawl and across South Wales, then host them and keep them up to date for you.', 'hero__lead' )
+			. byco_group(
+				'hero__side',
+				"<!-- wp:html -->\n<p class=\"actions\"><a class=\"btn\" href=\"/contact/\">Start a project</a> <a class=\"btn btn--line\" href=\"/prices/\">See prices</a></p>\n<!-- /wp:html -->\n\n<!-- wp:byco/offer /-->\n\n"
 			)
-			. "<!-- wp:byco/enquiry-form {\"steps\":true} /-->\n\n"
-		),
-		array( 'tagName' => 'section', 'align' => 'full' )
+		)
 	);
-	$home .= byco_section( 'work-title', byco_h( 'Sites I\'ve built', 2, 'section__title' ) . byco_p( 'Both are real and live. Open one to see how it was made.' ) );
-	$home .= "<!-- wp:byco/projects {\"level\":3} /-->\n\n";
+	$home .= "<!-- wp:byco/projects /-->\n\n";
 	$row   = static fn( $url, $name, $what, $price ) => byco_group( 'offers__row', byco_h( "<a href=\"$url\">$name</a>", 3 ) . byco_p( $what ) . byco_p( $price, 'offers__price' ) );
 	$home .= byco_section(
 		'section',
@@ -205,23 +200,13 @@ function byco_seed_pages(): array {
 			. $row( '/videos/', 'Short videos', 'Videos up to a minute long for TikTok, Reels and Shorts. Get one, or four a month so there\'s always something to post.', 'From £40 each, or 4 for £140 a month' )
 		)
 	);
-	$step  = static fn( $h, $p, $when ) => byco_group( 'step', byco_h( $h, 3 ) . byco_p( $p ) . byco_p( $when, 'when' ) );
-	$home .= byco_section(
-		'band',
-		byco_h( 'How it works', 2, 'section__title' )
-		. byco_group(
-			'steps',
-			$step( 'Tell me about your business', 'Fill in the form or send me a WhatsApp. A couple of lines is enough. You don\'t need a logo, any text, or to know what hosting means.', 'Takes about 2 minutes' )
-			. $step( 'Get a fixed price', 'I\'ll reply with what I\'d build and exactly what it costs. You don\'t pay anything until you say yes.', 'Within 24 hours' )
-			. $step( 'Your site goes live', 'Send your photos and details. I build it, you check it, and it goes live. After that I keep it updated.', 'One page takes about 3 days, five pages about 10' )
-		)
-	);
 	$fact  = static fn( $h, $p ) => byco_group( 'fact', byco_h( $h, 3 ) . byco_p( $p ) );
 	$home .= byco_section(
 		'section why',
-		byco_group(
+		byco_h( 'Why work with Byco', 2, 'section__title' )
+		. byco_group(
 			'why__grid',
-			byco_group( 'why__say', byco_h( 'Why work with Byco', 2, 'section__title' ) . byco_p( 'Byco is just me. I make videos and run my own channel too, so I spend a lot of time on what makes someone stop, look and tap.' ) )
+			byco_group( 'why__say', byco_p( 'Byco is me, Cole. You message me, I build it, and I\'m still the one who answers when your opening hours change.' ) . byco_p( 'I make videos and run my own channel too, so I spend a lot of time on what makes someone stop, look and tap.' ) )
 			. byco_group(
 				'facts',
 				$fact( 'The price is fixed', 'You get it in writing before you pay anything.' )
@@ -231,20 +216,19 @@ function byco_seed_pages(): array {
 			)
 		)
 	);
+	$step  = static fn( $h, $p, $when ) => byco_group( 'step', byco_h( $h, 3 ) . byco_p( $p ) . byco_p( $when, 'when' ) );
+	$steps = byco_group(
+		'steps',
+		$step( 'Tell me about your business', 'Fill in the form or send me a WhatsApp. A couple of lines is enough. You don\'t need a logo, any text, or to know what hosting means.', 'Takes about 2 minutes' )
+		. $step( 'Get a fixed price', 'I\'ll reply with what I\'d build and exactly what it costs. You don\'t pay anything until you say yes.', 'Within 24 hours' )
+		. $step( 'Your site goes live', 'Send your photos and details. I build it, you check it, and it goes live. After that I keep it updated.', 'One page takes about 3 days, five pages about 10' )
+	);
+	$home .= byco_section( 'section', byco_h( 'How it works', 2, 'section__title' ) . $steps );
 	$home .= byco_section(
 		'review',
 		"<!-- wp:quote -->\n<blockquote class=\"wp-block-quote\">" . trim( byco_p( '“Cole cooked. 100% worth it.”' ) ) . "<cite>sg0hann, video creator. <a href=\"/work/sg0hann/\">See their site</a></cite></blockquote>\n<!-- /wp:quote -->"
 	);
-	$home .= byco_section( 'section home-faq', byco_h( 'What people usually ask', 2, 'section__title' ) . byco_group( 'faqs', byco_faq( byco_faqs( array( 'need', 'monthly', 'domain', 'google', 'leave' ) ) ) ) );
-	$home .= byco_section(
-		'ask ask--short',
-		byco_group(
-			'ask__grid',
-			byco_group( 'ask__text', byco_h( 'Have a project in mind?' ) . byco_p( 'Tell me what you do. I\'ll send a fixed price within 24 hours, and you don\'t pay anything until you say yes.' ) )
-			. "<!-- wp:html -->\n<p class=\"actions\"><a class=\"btn btn--line\" href=\"#enquiry\">Get my price</a> <a href=\"/prices/\">See prices</a></p>\n<!-- /wp:html -->\n\n"
-		),
-		array( 'textColor' => 'white' )
-	);
+	$home .= byco_ask();
 
 	$pages = array();
 

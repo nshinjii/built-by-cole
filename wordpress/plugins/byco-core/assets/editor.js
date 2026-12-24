@@ -5,7 +5,6 @@
 	const options = {
 		'cut-heading': [ text( 'line1', 'First line' ), text( 'line2', 'Second line' ) ],
 		projects: [ { key: 'limit', label: 'How many projects (0 shows all)', type: 'number' }, { key: 'level', label: 'Heading level (2 or 3)', type: 'number' } ],
-		'enquiry-form': [ { key: 'steps', label: 'Ask one question at a time', type: 'toggle' } ],
 		plans: [ { key: 'detail', label: 'Show everything that is included', type: 'toggle' } ],
 	};
 	const titles = {

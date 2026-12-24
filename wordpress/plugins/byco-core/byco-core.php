@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Byco Core
  * Description:       Projects, prices, enquiries and search settings for byco.dev. Kept apart from the theme so nothing is lost if the design changes.
- * Version:           1.3.2
+ * Version:           1.4.0
  * Requires at least: 6.6
  * Requires PHP:      8.0
  * Author:            Built by Cole
@@ -14,7 +14,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BYCO_VERSION', '1.3.2' );
+define( 'BYCO_VERSION', '1.4.0' );
 define( 'BYCO_FILE', __FILE__ );
 define( 'BYCO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'BYCO_URL', plugin_dir_url( __FILE__ ) );

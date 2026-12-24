@@ -192,16 +192,16 @@ function byco_update_palette(): void {
 	}
 }
 
-// Sites set up before 1.3: give the homepage its new layout, once. The old version stays in the page's revisions.
+// Sites that had the 1.3 homepage go back to the sliced one, once. The other version stays in the page's revisions.
 add_action( 'wp_loaded', 'byco_update_home' );
 function byco_update_home(): void {
-	if ( ! get_option( 'byco_setup_done' ) || '3' === get_option( 'byco_home' ) ) {
+	if ( ! get_option( 'byco_setup_done' ) || '4' === get_option( 'byco_home' ) ) {
 		return;
 	}
-	update_option( 'byco_home', '3' );
+	update_option( 'byco_home', '4' );
 	$home = get_post( (int) get_option( 'page_on_front' ) );
-	if ( ! $home || ! str_contains( $home->post_content, '"contentSize":"91rem"' ) ) {
-		return; // Already new, or rebuilt by hand.
+	if ( ! $home || ! str_contains( $home->post_content, 'hero__say' ) ) {
+		return; // Already sliced, or rebuilt by hand.
 	}
 	require_once BYCO_DIR . 'seed/content.php';
 	wp_save_post_revision( $home->ID );

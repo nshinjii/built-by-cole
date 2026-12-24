@@ -31,7 +31,7 @@ add_action(
 			'offer'          => array( 'Launch offer', array() ),
 			'contact'        => array( 'Contact links', array() ),
 			'contact-bar'    => array( 'Phone contact bar', array() ),
-			'enquiry-form'   => array( 'Enquiry form', array( 'steps' => array( 'type' => 'boolean', 'default' => false ) ) ),
+			'enquiry-form'   => array( 'Enquiry form', array() ),
 		);
 		foreach ( $blocks as $name => $block ) {
 			register_block_type(
@@ -67,7 +67,7 @@ function byco_block_logo(): string {
 function byco_block_cut_heading( array $a ): string {
 	$one  = esc_html( $a['line1'] );
 	$two  = esc_html( $a['line2'] );
-	return '<h1 class="cut-heading"><span class="screen-reader-text">' . "$one $two" . '</span><span class="cut-heading__line" aria-hidden="true">' . $one . '</span><span class="cut-heading__cut" aria-hidden="true">' . str_repeat( '<span class="cut-heading__slice">' . $two . '</span>', 2 ) . '</span></h1>';
+	return '<h1 class="cut-heading"><span class="screen-reader-text">' . "$one $two" . '</span><span class="cut-heading__line" aria-hidden="true">' . $one . '</span><span class="cut-heading__cut" aria-hidden="true">' . str_repeat( '<span class="cut-heading__slice">' . $two . '</span>', 4 ) . '</span></h1>';
 }
 
 /**
@@ -79,7 +79,7 @@ function byco_cut_shot( array $p, bool $first = false ): string {
 		return '';
 	}
 	$attr = array(
-		'sizes'   => '(min-width: 1250px) 740px, (min-width: 900px) 58vw, 88vw',
+		'sizes'   => '(min-width: 1500px) 1200px, 88vw',
 		'loading' => $first ? 'eager' : 'lazy',
 	);
 	if ( $first ) {
@@ -98,7 +98,7 @@ function byco_phone_shot( array $p, bool $first = false ): string {
 	if ( ! $p['mobile'] ) {
 		return '';
 	}
-	return '<div class="phone">' . wp_get_attachment_image( $p['mobile'], 'full', false, array( 'sizes' => '(min-width: 900px) 180px, 27vw', 'loading' => $first ? 'eager' : 'lazy' ) ) . '</div>';
+	return '<div class="phone">' . wp_get_attachment_image( $p['mobile'], 'full', false, array( 'sizes' => '(min-width: 900px) 270px, 34vw', 'loading' => $first ? 'eager' : 'lazy' ) ) . '</div>';
 }
 
 function byco_stage_style( array $p ): string {
@@ -216,7 +216,7 @@ function byco_block_contact_bar(): string {
 	return '<div class="contact-bar" data-contact-bar><a href="' . esc_url( byco_whatsapp_url() ) . '">WhatsApp</a><a class="contact-bar__main" href="' . esc_url( home_url( '/contact/' ) ) . '">Get a quote</a></div>';
 }
 
-function byco_block_enquiry_form( array $a = array() ): string {
+function byco_block_enquiry_form(): string {
 	$s   = byco_form_state();
 	$v   = $s['values'];
 	$err = $s['errors'];
@@ -228,21 +228,29 @@ function byco_block_enquiry_form( array $a = array() ): string {
 
 	ob_start();
 	?>
-	<form class="enquiry" id="enquiry"<?php echo empty( $a['steps'] ) ? '' : ' data-steps'; ?> method="post" action="<?php echo esc_url( home_url( '/contact/#enquiry' ) ); ?>" novalidate>
+	<form class="enquiry" id="enquiry" method="post" action="<?php echo esc_url( home_url( '/contact/#enquiry' ) ); ?>" novalidate>
 		<?php if ( $s['notice'] ) : ?>
 			<div class="enquiry__notice" role="alert" tabindex="-1" data-focus><p><?php echo esc_html( $s['notice'] ); ?></p>
 			<?php if ( ! $err ) : ?>
 				<p><a href="<?php echo esc_url( byco_whatsapp_url( "Hi Cole, I'm {$v['name']}. {$v['message']}" ) ); ?>">Send it on WhatsApp</a></p>
 			<?php endif; ?></div>
 		<?php endif; ?>
-		<?php if ( ! empty( $a['steps'] ) ) : ?>
-			<div class="enquiry__head"><h2>Get a fixed price</h2><p>Three quick questions. It's free, and I reply within 24 hours.</p></div>
-		<?php endif; ?>
 		<?php if ( $v['topic'] ) : ?>
 			<p class="enquiry__topic">You picked: <strong><?php echo esc_html( byco_topics()[ $v['topic'] ] ); ?></strong></p>
 		<?php elseif ( $v['like'] ) : ?>
 			<p class="enquiry__topic">You liked: <strong><?php echo esc_html( $v['like'] ); ?></strong></p>
 		<?php endif; ?>
+		<div class="field">
+			<label for="byco-name">Your name</label>
+			<input id="byco-name" name="byco_name" autocomplete="name" maxlength="100" required value="<?php echo esc_attr( $v['name'] ); ?>"<?php echo $bad( 'name' ); // phpcs:ignore ?>>
+			<?php echo $msg( 'name' ); // phpcs:ignore ?>
+		</div>
+		<div class="field">
+			<label for="byco-contact">Email or phone number</label>
+			<input id="byco-contact" name="byco_contact" autocomplete="email" maxlength="200" required value="<?php echo esc_attr( $v['contact'] ); ?>"<?php echo $bad( 'contact', 'byco-contact-hint' ); // phpcs:ignore ?>>
+			<p class="field__hint" id="byco-contact-hint">Whichever you'd rather I reply to.</p>
+			<?php echo $msg( 'contact' ); // phpcs:ignore ?>
+		</div>
 		<fieldset class="field"<?php echo $bad( 'need' ); // phpcs:ignore ?>>
 			<legend>What do you need?</legend>
 			<div class="choices">
@@ -257,17 +265,6 @@ function byco_block_enquiry_form( array $a = array() ): string {
 			<textarea id="byco-message" name="byco_message" rows="4" maxlength="3000" required<?php echo $bad( 'message', 'byco-message-hint' ); // phpcs:ignore ?>><?php echo esc_textarea( $v['message'] ); ?></textarea>
 			<p class="field__hint" id="byco-message-hint">What you do and where. Add a link if you already have a site.</p>
 			<?php echo $msg( 'message' ); // phpcs:ignore ?>
-		</div>
-		<div class="field">
-			<label for="byco-name">Your name</label>
-			<input id="byco-name" name="byco_name" autocomplete="name" maxlength="100" required value="<?php echo esc_attr( $v['name'] ); ?>"<?php echo $bad( 'name' ); // phpcs:ignore ?>>
-			<?php echo $msg( 'name' ); // phpcs:ignore ?>
-		</div>
-		<div class="field">
-			<label for="byco-contact">Email or phone number</label>
-			<input id="byco-contact" name="byco_contact" autocomplete="email" maxlength="200" required value="<?php echo esc_attr( $v['contact'] ); ?>"<?php echo $bad( 'contact', 'byco-contact-hint' ); // phpcs:ignore ?>>
-			<p class="field__hint" id="byco-contact-hint">Whichever you'd rather I reply to.</p>
-			<?php echo $msg( 'contact' ); // phpcs:ignore ?>
 		</div>
 		<div class="enquiry__trap" aria-hidden="true"><label>Leave this empty <input name="byco_website_confirm" tabindex="-1" autocomplete="off"></label></div>
 		<input type="hidden" name="byco_topic" value="<?php echo esc_attr( $v['topic'] ); ?>">
