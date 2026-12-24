@@ -160,8 +160,6 @@ body.admin-bar header.wp-block-template-part { top: 32px; }
 .shot--two .shot__bottom { clip-path: polygon(0 calc(var(--at) + 12.2%), 100% calc(var(--at) - 10.8%), 100% 100%, 0 100%); }
 .shot.is-live { transition: none; }
 @media (hover: hover) { .stage:hover .shot--two { --at: var(--pointer, 28%); } }
-/* The nshinji media screenshots are of its old purple look. Grey until the new ones are in. */
-:is(.next-project[href*="nshinji-media"], .stages .stage:has(a[href*="nshinji-media"])) img { filter: grayscale(1) contrast(1.08); }
 .phone { position: absolute; right: 0; bottom: 0; width: 21%; z-index: 2; border-radius: clamp(12px, 1.9vw, 26px); padding: clamp(3px, 0.4vw, 6px); background: var(--ink); box-shadow: 0 0 0 1px rgb(255 255 255 / 0.3); }
 .phone img { display: block; width: 100%; border-radius: clamp(9px, 1.6vw, 21px); }
 .stages .stage:nth-child(even) .phone { right: auto; left: 0; }

@@ -122,6 +122,11 @@ function byco_add_project( array $project, int $order ): void {
 	if ( ! $id || is_wp_error( $id ) ) {
 		return;
 	}
+	byco_fill_project( $id, $project );
+}
+
+/** Puts the starting images, text and details into a project. */
+function byco_fill_project( int $id, array $project ): void {
 	$images = array();
 	foreach ( $project['images'] as $key => $image ) {
 		$images[ $key ] = byco_add_image( $image[0], $image[1], $id );
@@ -203,4 +208,29 @@ function byco_update_home(): void {
 	kses_remove_filters();
 	wp_update_post( wp_slash( array( 'ID' => $home->ID, 'post_content' => byco_seed_pages()['home']['content'] ) ) );
 	kses_init();
+}
+
+// nshinjimedia.co.uk was rebuilt in December 2026. Swap the pictures and text of the old purple site for the new one, once.
+add_action( 'wp_loaded', 'byco_update_nshinji' );
+function byco_update_nshinji(): void {
+	if ( ! get_option( 'byco_setup_done' ) || '2' === get_option( 'byco_nshinji' ) ) {
+		return;
+	}
+	update_option( 'byco_nshinji', '2' );
+	$post = get_page_by_path( 'nshinji-media', OBJECT, 'byco_project' );
+	$alt  = $post ? (string) get_post_meta( (int) get_post_thumbnail_id( $post ), '_wp_attachment_image_alt', true ) : '';
+	if ( ! str_contains( $alt, 'purple' ) ) {
+		return;
+	}
+	require_once BYCO_DIR . 'seed/content.php';
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+	require_once ABSPATH . 'wp-admin/includes/file.php';
+	foreach ( byco_seed_projects() as $project ) {
+		if ( 'nshinji-media' === $project['slug'] ) {
+			$project['status'] = $post->post_status;
+			kses_remove_filters();
+			byco_fill_project( $post->ID, $project );
+			kses_init();
+		}
+	}
 }

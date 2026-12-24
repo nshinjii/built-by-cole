@@ -99,16 +99,16 @@ function byco_seed_projects(): array {
 			'relation'  => 'own',
 			'url'       => 'https://nshinjimedia.co.uk/',
 			'colour'    => '#0B0B0C',
-			'summary'   => 'The home for my own gaming videos, music and streams, with the latest video at the top.',
+			'summary'   => 'The home for my own videos, music and streams. Pick one and it plays on the page.',
 			'services'  => array( 'Website design', 'Website build', 'Automatic updates' ),
 			'seo_title' => 'nshinji media website design | Byco',
 			'seo_desc'  => 'How Byco built nshinjimedia.co.uk: one page for a creator\'s videos, music and streams that updates itself every hour.',
 			'images'    => array(
-				'desktop' => array( 'img/nshinji-home-desktop.webp', 'nshinjimedia.co.uk on a desktop: a white page with a big headline beside the latest gaming video' ),
+				'desktop' => array( 'img/nshinji-home-desktop.webp', 'nshinjimedia.co.uk on a desktop: a black and white page with a big headline beside a player for videos, music and streams' ),
 				'mobile'  => array( 'img/nshinji-home-mobile.webp', 'nshinjimedia.co.uk on a phone' ),
-				'full'    => array( 'img/nshinji-full-page.webp', 'The whole nshinji media page: latest video, a red music section, Twitch, a short about section and social links' ),
-				'phone1'  => array( 'img/nshinji-music-mobile.webp', 'The red music section on a phone, with seven tracks and their lengths' ),
-				'phone2'  => array( 'img/nshinji-find-mobile.webp', 'Social links and a discount code on a phone' ),
+				'full'    => array( 'img/nshinji-full-page.webp', 'The whole nshinji media page: a player, links to YouTube, Twitch and Spotify, a row of tracks, a short about section and questions' ),
+				'phone1'  => array( 'img/nshinji-music-mobile.webp', 'The music section on a phone, with track titles sliced like the logo' ),
+				'phone2'  => array( 'img/nshinji-questions-mobile.webp', 'Quick answers on a phone, including how to get in touch' ),
 			),
 			'content'   => 'byco_case_nshinji',
 		),
@@ -155,18 +155,18 @@ function byco_case_nshinji( array $img ): string {
 		byco_p( 'This is my own channel. I post gaming videos, stream on Twitch and release music, and each of those lives on a different app.' )
 		. byco_p( 'It used to be a page of links. I rebuilt it as a proper site, so someone who finds one of those things can see the rest.' )
 	)
-	. byco_img( $img['full'], 'The whole page. It opens with the latest video, then music, streams, a bit about me and where to find me.' )
+	. byco_img( $img['full'], 'The whole page. It opens with a player, then where to follow, the music, a bit about me and quick answers.' )
 	. byco_split(
 		byco_h( 'What it does' ),
 		byco_ul(
 			array(
-				'Puts the newest video at the top, and checks YouTube for a new one every hour',
-				'Plays videos, music and streams on the page, so nobody has to leave',
+				'Puts the newest video in the player, and checks YouTube for another every hour',
+				'Switches between videos, music and the stream in one place, so nobody has to leave',
 				'Only loads YouTube, Spotify and Twitch when you press play, so the page stays quick',
-				'Copies a discount code or Discord name with one tap',
+				'Answers the usual questions, and copies a discount code or Discord name with one tap',
 			)
 		)
-		. byco_p( 'White page, black text and one red. The three marks in the logo are a play button, sound bars and a live dot, for videos, music and streams.' )
+		. byco_p( 'It\'s all black and white. The N in the logo is sliced on the same line as the B in Byco, and so are the headline, the video still and the track titles, so you can tell they\'re related.' )
 	)
 	. byco_group( 'phones', byco_img( $img['mobile'], '', '' ) . byco_img( $img['phone1'], '', '' ) . byco_img( $img['phone2'], '', '' ), array( 'align' => 'wide' ) )
 	. byco_split(
