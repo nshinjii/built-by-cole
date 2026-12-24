@@ -1,0 +1,172 @@
+<?php
+/**
+ * First-run setup: adds the pages, projects and images the theme expects.
+ * It only ever adds. A page already using one of the addresses is kept as a draft, never deleted.
+ *
+ * Runs once when the plugin is switched on. Also: wp byco setup
+ *
+ * @package Byco
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+register_activation_hook( BYCO_FILE, 'byco_run_setup' );
+
+function byco_run_setup(): void {
+	if ( get_option( 'byco_setup_done' ) ) {
+		return;
+	}
+	byco_register_projects();
+	byco_register_enquiries();
+	require_once BYCO_DIR . 'seed/content.php';
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+	require_once ABSPATH . 'wp-admin/includes/file.php';
+
+	foreach ( byco_seed_projects() as $order => $project ) {
+		byco_add_project( $project, $order + 1 );
+	}
+	$private = BYCO_DIR . 'seed/private/projects.php';
+	if ( is_readable( $private ) ) {
+		foreach ( (array) require $private as $project ) {
+			byco_add_project( $project, 90 );
+		}
+	}
+	foreach ( byco_seed_pages() as $slug => $page ) {
+		$id = byco_add_page( $slug, $page );
+		if ( 'home' === $slug && $id ) {
+			update_option( 'show_on_front', 'page' );
+			update_option( 'page_on_front', $id );
+		}
+		if ( 'privacy' === $slug && $id ) {
+			update_option( 'wp_page_for_privacy_policy', $id );
+		}
+	}
+	if ( ! get_option( 'permalink_structure' ) ) {
+		global $wp_rewrite;
+		$wp_rewrite->set_permalink_structure( '/%postname%/' );
+	}
+	update_option( 'byco_setup_done', BYCO_VERSION );
+	flush_rewrite_rules();
+}
+
+function byco_add_page( string $slug, array $page ): int {
+	$old = get_page_by_path( $slug );
+	if ( $old ) {
+		wp_update_post(
+			array(
+				'ID'          => $old->ID,
+				'post_status' => 'draft',
+				'post_name'   => $slug . '-before-rebuild',
+				'post_title'  => $old->post_title . ' (before rebuild)',
+			)
+		);
+	}
+	$id = wp_insert_post(
+		wp_slash(
+			array(
+				'post_type'      => 'page',
+				'post_status'    => 'publish',
+				'post_name'      => $slug,
+				'post_title'     => $page['title'],
+				'post_excerpt'   => $page['lead'] ?? '',
+				'post_content'   => $page['content'],
+				'comment_status' => 'closed',
+				'ping_status'    => 'closed',
+				'page_template'  => $page['template'] ?? '',
+				'meta_input'     => array(
+					'_byco_seo_title' => $page['seo_title'],
+					'_byco_seo_desc'  => $page['seo_desc'],
+				),
+			)
+		)
+	);
+	return is_wp_error( $id ) ? 0 : $id;
+}
+
+function byco_add_image( string $file, string $alt, int $parent ): int {
+	$source = BYCO_DIR . 'seed/' . $file;
+	if ( ! is_readable( $source ) ) {
+		return 0;
+	}
+	$upload = wp_upload_bits( basename( $file ), null, (string) file_get_contents( $source ) ); // phpcs:ignore
+	if ( ! empty( $upload['error'] ) ) {
+		return 0;
+	}
+	$id = wp_insert_attachment(
+		array(
+			'post_mime_type' => 'image/webp',
+			'post_title'     => sanitize_text_field( pathinfo( $file, PATHINFO_FILENAME ) ),
+			'post_status'    => 'inherit',
+		),
+		$upload['file'],
+		$parent
+	);
+	wp_update_attachment_metadata( $id, wp_generate_attachment_metadata( $id, $upload['file'] ) );
+	update_post_meta( $id, '_wp_attachment_image_alt', $alt );
+	return (int) $id;
+}
+
+function byco_add_project( array $project, int $order ): void {
+	if ( get_page_by_path( $project['slug'], OBJECT, 'byco_project' ) ) {
+		return;
+	}
+	$id = wp_insert_post(
+		array(
+			'post_type'   => 'byco_project',
+			'post_status' => 'draft',
+			'post_name'   => $project['slug'],
+			'post_title'  => $project['title'],
+			'menu_order'  => $order,
+		)
+	);
+	if ( ! $id || is_wp_error( $id ) ) {
+		return;
+	}
+	$images = array();
+	foreach ( $project['images'] as $key => $image ) {
+		$images[ $key ] = byco_add_image( $image[0], $image[1], $id );
+	}
+	wp_update_post(
+		wp_slash(
+			array(
+				'ID'           => $id,
+				'post_status'  => $project['status'],
+				'post_name'    => $project['slug'],
+				'post_excerpt' => $project['summary'],
+				'post_content' => call_user_func( $project['content'], $images ),
+			)
+		)
+	);
+	set_post_thumbnail( $id, $images['desktop'] );
+	$meta = array(
+		'_byco_relation'  => $project['relation'],
+		'_byco_url'       => $project['url'],
+		'_byco_colour'    => $project['colour'],
+		'_byco_mobile'    => $images['mobile'] ?? 0,
+		'_byco_alt_shot'  => $images['second'] ?? 0,
+		'_byco_seo_title' => $project['seo_title'],
+		'_byco_seo_desc'  => $project['seo_desc'],
+	);
+	foreach ( $meta as $key => $value ) {
+		update_post_meta( $id, $key, $value );
+	}
+	$terms = array();
+	foreach ( $project['services'] as $name ) {
+		$term = term_exists( $name, 'byco_service' );
+		$term = $term ? $term : wp_insert_term( $name, 'byco_service' );
+		if ( ! is_wp_error( $term ) ) {
+			$terms[] = (int) $term['term_id'];
+		}
+	}
+	wp_set_object_terms( $id, $terms, 'byco_service' );
+}
+
+if ( defined( 'WP_CLI' ) && WP_CLI ) {
+	WP_CLI::add_command(
+		'byco setup',
+		static function () {
+			byco_run_setup();
+			WP_CLI::success( 'Byco pages and projects are in place.' );
+		}
+	);
+}

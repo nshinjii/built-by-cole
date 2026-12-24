@@ -10,3 +10,7 @@ config.local.*
 node_modules/
 .DS_Store
 Thumbs.db
+
+# Draft case studies that are not public yet
+wordpress/plugins/byco-core/seed/private/
+wordpress/dist/
